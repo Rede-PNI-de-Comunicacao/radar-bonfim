@@ -22,7 +22,7 @@ Cada proposição exibida linka a publicação oficial de onde foi coletada.
 
 - **Pauta não é aprovação nem presença.** Expediente/Ordem do Dia é a pauta prévia da sessão.
 - A Câmara não publica, nas fontes conferidas em 21/12/2026, lista de presença nem boletim de votação nominal preenchidos. "Aprovado por unanimidade dos presentes" não é placar.
-- A lista de vereadores do site oficial está desatualizada; por isso a página não exibe partido/foto até haver lista oficial atual confiável.
+- Fotos dos cartões: site oficial da Câmara (fichas e página de vereadores). A de Josemário Rocha, ainda sem ficha na Câmara, é a foto oficial de candidatura de 2024 publicada pelo TSE (resultados.tse.jus.br). Todos os 17 cartões têm foto desde 21/12/2026.
 - Mesma régua para todos os vereadores, de todos os partidos. Sem nota, sem opinião: só o dado oficial, com link para a fonte.
 
 ## Como atualizar
