@@ -7,6 +7,7 @@ Desenvolvido por André Luís Miranda.
 ## Fonte oficial
 
 - **Câmara Municipal de Senhor do Bonfim** — pautas (Expediente e Ordem do Dia) e resumos das sessões: https://www.camarasenhordobonfim.ba.gov.br/
+- **Portal de transparência da Câmara** — licitações, contratos e aditivos: https://portal.io.org.br/ba/camarasenhordobonfim/
 
 Cada proposição exibida linka a publicação oficial de onde foi coletada.
 
@@ -15,6 +16,7 @@ Cada proposição exibida linka a publicação oficial de onde foi coletada.
 - Mandato atual, de janeiro de 2025 a 21/12/2026, no que a Câmara publicou: **696 proposições** (350 de 2025 e 346 de 2026) — 442 pedidos de melhoria, 120 homenagens, 95 propostas de lei, 5 cobranças e 34 outros.
 - Lacunas de publicação declaradas na página: sem pauta/resumo localizado de janeiro a 10/03/2025, entre 10/12/2025 e 25/02/2026 e de 11 a 21/12/2026.
 - Classificação automática, com margem de erro declarada. Mesma proposição em pauta e resumo conta uma única vez, pela primeira aparição.
+- Dinheiro (janeiro de 2025 a 21/12/2026, coletado item a item do portal de transparência): **356 licitações** (281 em 2025 e 75 em 2026, 342 dispensas; valores estimados somam R$ 3.477.568,25, soma nossa, com valor homologado publicado como R$ 0,00), **44 contratos** (36 em 2025 e 8 em 2026; valores assinados somam R$ 1.975.298,42) e **19 aditivos** (16 em 2025 e 3 em 2026). Valor de contrato é o valor assinado, não prova de pagamento: despesas/pagamentos, folha, diárias, receitas e orçamento estão vazios ou zerados no portal, e a página declara isso.
 
 ## Lacunas declaradas (não inventamos dado)
 
