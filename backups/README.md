@@ -30,3 +30,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-8/` — mesma coleta, com a metodologia "De onde vêm os números" em 12 cartões separados.
 - `2026-12-21-9/` — mesma coleta, com os cartões de Netinho do Táxi e Jeorge Catatau em tons de cinza e a situação de cada um informada.
 - `2026-12-21-10/` — mesma coleta, sem a linha "O que propôs até agora · N no total" nos cartões de vereador.
+- `2026-12-21-11/` — mesma coleta, com os 703 votos de 2024 e a suplência de Anna Bonfim no cartão dela.
