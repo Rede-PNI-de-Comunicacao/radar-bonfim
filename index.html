@@ -10,7 +10,7 @@
 <link rel="icon" href="data:,">
 <title>Radar Bonfim — o que os vereadores pediram por Senhor do Bonfim</title>
 <style>
-:root{--ink:#24313c;--mut:#5d6d7a;--line:#d9e4ec;--bg:#fff;--soft:#eef4f8;--accent:#0b6e99;--blue:#0b6e99;--pink:#c2185b;--orange:#c25100;--green:#067a52;--grey:#5f6b7a}
+:root{--nameblue:#0a54b8;--ink:#24313c;--mut:#5d6d7a;--line:#d9e4ec;--bg:#fff;--soft:#eef4f8;--accent:#0b6e99;--blue:#0b6e99;--pink:#c2185b;--orange:#c25100;--green:#067a52;--grey:#5f6b7a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:"Open Sans",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 .wrap{max-width:1320px;margin:0 auto;padding:22px clamp(16px,3vw,40px) 70px}
@@ -48,6 +48,7 @@ h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-s
 .item{border:1px solid var(--line);border-radius:16px;padding:16px;margin:10px 0;background:#fff}
 .item p{margin:0 0 8px;font-weight:600;line-height:1.55}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--mut);font-size:13px}
+.author{color:var(--nameblue);font-weight:800}
 .tag{border-radius:999px;padding:3px 10px;font-weight:700;font-size:12px}
 .t-melhoria{background:#e2eff6;color:var(--blue)}.t-homenagem{background:#ffe1ef;color:var(--pink)}
 .t-cobranca{background:#ffe9d6;color:var(--orange)}.t-lei{background:#dcf5ea;color:var(--green)}.t-outros{background:#e8edf2;color:var(--grey)}
@@ -73,7 +74,7 @@ h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-s
 .people{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
 .person{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
 .person header{padding:18px;background:var(--soft)}
-.person h3{margin:0;font-size:24px;letter-spacing:-.02em}
+.person h3{margin:0;font-size:24px;letter-spacing:-.02em;color:var(--nameblue);font-weight:800}
 .person header p{margin:4px 0 0;color:var(--mut);font-size:14px;line-height:1.4}
 .person .body{padding:16px 18px}
 .person .total{font-size:15px;color:var(--mut);margin-bottom:10px}.person .total b{color:var(--ink);font-size:22px}
@@ -186,23 +187,23 @@ function topRows(list,key,n){
  var m={};list.forEach(function(i){var k=key(i);if(k)m[k]=(m[k]||0)+1;});
  return Object.keys(m).map(function(k){return[k,m[k]];}).sort(function(a,b){return b[1]-a[1];}).slice(0,n||5);
 }
-function rankHTML(rows,color){
+function rankHTML(rows,color,cls){
  if(!rows.length)return '<p class="note">Nada aqui neste recorte.</p>';
  var max=rows[0][1];
- return rows.map(function(r){return '<div class="rank"><span>'+esc(r[0])+'</span><b>'+r[1]+'</b></div><div class="bar"><i style="width:'+Math.round(r[1]/max*100)+'%;background:'+(color||'#0b6e99')+'"></i></div>';}).join('');
+ return rows.map(function(r){return '<div class="rank"><span'+(cls?' class="'+cls+'"':'')+'>'+esc(r[0])+'</span><b>'+r[1]+'</b></div><div class="bar"><i style="width:'+Math.round(r[1]/max*100)+'%;background:'+(color||'#0b6e99')+'"></i></div>';}).join('');
 }
 function itemHTML(i){
- return '<article class="item"><p>'+esc(i.e)+'</p><div class="meta"><span class="tag t-'+i.c+'">'+CL[i.c][0]+'</span><span>'+esc(i.t)+' nº '+esc(i.n)+'</span><span>'+fmtDate(i.d)+'</span><span>'+(i.k==='pauta'?'na pauta oficial':'no resumo oficial')+'</span><span><strong>'+esc(i.a)+'</strong></span><a class="src" href="'+links[i.l]+'" target="_blank" rel="noopener">Abrir na Câmara ↗</a></div></article>';
+ return '<article class="item"><p>'+esc(i.e)+'</p><div class="meta"><span class="tag t-'+i.c+'">'+CL[i.c][0]+'</span><span>'+esc(i.t)+' nº '+esc(i.n)+'</span><span>'+fmtDate(i.d)+'</span><span>'+(i.k==='pauta'?'na pauta oficial':'no resumo oficial')+'</span><span><strong class="author">'+esc(i.a)+'</strong></span><a class="src" href="'+links[i.l]+'" target="_blank" rel="noopener">Abrir na Câmara ↗</a></div></article>';
 }
 function render(){
  var list=filtered();
  document.getElementById('count').textContent=list.length;
  var label='proposições desde o início do mandato, no que foi publicado';
- if(state.q)label='proposições citando “'+state.q+'”';
- if(state.autor)label='proposições de '+state.autor;
+ if(state.q)label='proposições citando “'+esc(state.q)+'”';
+ if(state.autor)label='proposições de <span class="author">'+esc(state.autor)+'</span>';
  if(state.classe)label=CL[state.classe][0].toLowerCase()+' desde o início do mandato';
- document.getElementById('countLabel').textContent=label;
- document.getElementById('topAuthors').innerHTML=rankHTML(topRows(list,function(i){return i.a;}),'#0b6e99');
+ document.getElementById('countLabel').innerHTML=label;
+ document.getElementById('topAuthors').innerHTML=rankHTML(topRows(list,function(i){return i.a;}),'#0b6e99','author');
  document.getElementById('topThemes').innerHTML=rankHTML(topRows(list,function(i){return i.th;}),'#067a52');
  document.getElementById('topTypes').innerHTML=rankHTML(topRows(list,function(i){return CL[i.c][0];}),'#c2185b');
  document.getElementById('listTitle').textContent=list.length?'Mostrando '+Math.min(state.shown,list.length)+' de '+list.length+' — das mais recentes para as mais antigas':'Nenhuma proposição encontrada neste recorte das pautas coletadas.';
