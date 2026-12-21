@@ -75,6 +75,11 @@ h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-s
 .barra{display:flex;height:14px;border-radius:99px;overflow:hidden;margin:16px 0}
 .barra i{display:block;height:100%}
 .cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.cats7{grid-template-columns:repeat(12,1fr)}
+.cats7>.cat{grid-column:span 3;height:100%}
+.cats7>.cat:nth-child(n+5){grid-column:span 4}
+@media(max-width:900px){.cats7{grid-template-columns:1fr 1fr}.cats7>.cat,.cats7>.cat:nth-child(n+5){grid-column:auto}}
+@media(max-width:560px){.cats7{grid-template-columns:1fr}}
 .cat{border:0;border-radius:18px;padding:18px;text-align:left;cursor:pointer;width:100%}
 .cat b{font-size:40px;font-weight:800;letter-spacing:-.02em;display:block}
 .cat h3{margin:4px 0 8px;font-size:17px}
@@ -350,7 +355,7 @@ TERMO.vereadores.forEach(function(v,i){
 
 <h3 style="margin:34px 0 8px;font-size:22px">O que a Câmara não publica</h3>
 <p class="lede" style="margin-bottom:14px">Conferimos o portal em 21 de dezembro de 2026. Estas páginas estão vazias ou zeradas:</p>
-<div class="cats">
+<div class="cats cats7">
 <div class="cat" style="background:#ffe9d6;cursor:default"><b style="color:var(--orange)">R$ 0</b><h3>Despesas e pagamentos</h3><p>Empenhos, liquidações e pagamentos: nenhum dado, tudo zerado. Não dá para saber o que foi pago, nem para quem.</p></div>
 <div class="cat" style="background:#ffe1ef;cursor:default"><b style="color:var(--pink)">0</b><h3>Folha e salários</h3><p>Folha de pagamento e servidores: nenhum registro em 2025 e 2026.</p></div>
 <div class="cat" style="background:#e2eff6;cursor:default"><b style="color:var(--blue)">0</b><h3>Diárias</h3><p>Página vazia, sem atualização desde março de 2023.</p></div>
