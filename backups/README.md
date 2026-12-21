@@ -29,3 +29,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-7/` — mesma coleta, com foto do vereador ao lado do autor na lista principal e filtros das popups em carrossel deslizável.
 - `2026-12-21-8/` — mesma coleta, com a metodologia "De onde vêm os números" em 12 cartões separados.
 - `2026-12-21-9/` — mesma coleta, com os cartões de Netinho do Táxi e Jeorge Catatau em tons de cinza e a situação de cada um informada.
+- `2026-12-21-10/` — mesma coleta, sem a linha "O que propôs até agora · N no total" nos cartões de vereador.
