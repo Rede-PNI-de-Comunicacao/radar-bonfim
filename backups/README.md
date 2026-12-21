@@ -26,3 +26,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-4/` — mesma coleta, com a grade 4+3 dos cartões de "O que a Câmara não publica".
 - `2026-12-21-5/` — mesma coleta, com link do Instagram do autor no rodapé, aviso de uso dos dados e marca registrada.
 - `2026-12-21-6/` — mesma coleta, com a bandeira de Senhor do Bonfim ao lado do título.
+- `2026-12-21-7/` — mesma coleta, com foto do vereador ao lado do autor na lista principal e filtros das popups em carrossel deslizável.

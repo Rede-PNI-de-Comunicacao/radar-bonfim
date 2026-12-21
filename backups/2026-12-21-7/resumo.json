@@ -1,0 +1,37 @@
+{
+  "backup_data": "2026-12-21",
+  "copia_gerada_em": "2026-12-21T13:20:14.950687-03:00",
+  "pagina": "https://fiscaliza.portaldopiemonte.com/",
+  "ultima_conferencia_na_pagina": "2026-12-21T12:36:00-03:00",
+  "cobertura": "janeiro de 2025 a 21/12/2026, no que a Câmara publicou",
+  "contagens": {
+    "proposicoes": 696,
+    "por_categoria": {
+      "melhoria": 442,
+      "homenagem": 120,
+      "lei": 95,
+      "cobranca": 5,
+      "outros": 34
+    },
+    "publicacoes_oficiais_linkadas": 98,
+    "licitacoes": 356,
+    "contratos": 44,
+    "aditivos": 19,
+    "vereadores_nos_cartoes": 17,
+    "termometro_cartoes": 15,
+    "termometro_com_percentual": 6
+  },
+  "fontes": [
+    "https://www.camarasenhordobonfim.ba.gov.br/ (pautas e resumos)",
+    "https://portal.io.org.br/ba/camarasenhordobonfim/ (licitações, contratos, aditivos)",
+    "fichas oficiais dos vereadores no site da Câmara; foto de Josemário Rocha: TSE 2024",
+    "Termômetro: posts públicos de terceiros no Instagram, só agregados"
+  ],
+  "privacidade": "Sem textos de comentários, sem autores de comentários, sem dados pessoais. Contatos apenas os oficiais publicados nas fichas da Câmara, já exibidos na página.",
+  "sha256_index_html": "e313108c1b563fa9bcc205aa4a77d2ae0ce4a650e146bb47d595f53200086d03",
+  "copia": "2026-12-21-7",
+  "gerado_em": "2026-12-21T13:20:14.950687-03:00",
+  "index_html_bytes": 1005116,
+  "index_html_sha256": "e313108c1b563fa9bcc205aa4a77d2ae0ce4a650e146bb47d595f53200086d03",
+  "mudanca": "Foto redonda do vereador ao lado do autor na lista principal de proposicoes e filtros das popups de categoria em carrossel horizontal deslizavel (setas, fade nas bordas, arrastar/toque). Mesma coleta de dados da copia anterior."
+}
