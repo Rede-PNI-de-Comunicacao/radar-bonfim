@@ -35,3 +35,9 @@ Cada proposição exibida linka a publicação oficial de onde foi coletada.
 Abra uma issue neste repositório. Se a Câmara corrigir o registro oficial, o número daqui muda na atualização seguinte.
 
 Projeto do Portal do Piemonte / Rede PNI de Comunicação.
+
+## Termômetro das redes
+
+Clima nos comentários públicos do Instagram sobre cada vereador, janela móvel de 90 dias (primeira rodada: 22/09 a 21/12/2026, coleta em 21/12/2026). Entram posts de terceiros que citam o vereador; comentários no perfil do próprio vereador ficam fora. Cada comentário lido é classificado como positivo, neutro ou negativo; percentual só com pelo menos 10 comentários classificados, sem ranking. **Não é pesquisa de opinião nem mede aprovação da cidade: mede o que comentou quem comentou.**
+
+Na primeira rodada, as rotas públicas sem conta conectada mostraram os posts e a contagem de comentários, mas não o texto individual dos comentários. Sem ler, nenhum sentimento foi classificado e nenhum percentual foi publicado: todos os vereadores aparecem como "sem amostra suficiente neste período", com os posts-fonte linkados em cada cartão.
