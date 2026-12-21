@@ -53,3 +53,7 @@ Contatos usados são somente os publicados nas fichas oficiais dos vereadores no
 Ao tocar em um grupo (pedidos de melhoria nos bairros, homenagens, propostas de lei, perguntas e cobranças e outros), abre um popup com cabeçalho na cor da categoria, filtros em pílulas por subcategoria e a lista de cartões da mais recente para a mais antiga, cada um com ementa, subcategoria, data, tipo/número, autor e link para a publicação oficial.
 
 As subcategorias são automáticas: nos pedidos de melhoria, pelo tema já classificado; nas demais categorias, por palavras-chave da ementa. A soma das subcategorias fecha com o total de cada categoria (442 + 120 + 95 + 5 + 34 = 696). Não há selo de "aprovado": a página não tem esse dado item a item, e estar na pauta não prova aprovação.
+
+## Selo "Ao vivo" e carimbo de conferência
+
+No topo da página há o selo "Ao vivo · dados conferidos há X horas". O cálculo usa a constante `ULTIMA_CONFERENCIA` no fim do `index.html`. **Toda rotina de atualização deve atualizar esse carimbo a cada conferência** (terça/quinta pós-sessão, quarta/sexta conferência do resumo, segunda Termômetro das redes), mesmo quando não houver novidade — o selo diz "dados conferidos", não "dados alterados".

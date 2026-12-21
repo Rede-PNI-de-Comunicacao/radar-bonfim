@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="icon" href="data:,">
 <title>Fiscaliza Bonfim — Portal do Piemonte</title>
 <meta name="description" content="Fiscaliza Bonfim, do Portal do Piemonte: raio-X de Senhor do Bonfim-BA, com o que cada vereador fez desde a posse a partir das publicações oficiais da Câmara. fiscaliza.portaldopiemonte.com">
@@ -19,7 +19,11 @@
 <style>
 :root{--nameblue:#0a54b8;--ink:#24313c;--mut:#5d6d7a;--line:#d9e4ec;--bg:#fff;--soft:#eef4f8;--accent:#0b6e99;--blue:#0b6e99;--pink:#c2185b;--orange:#c25100;--green:#067a52;--grey:#5f6b7a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:"Poppins",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);font-size:15.5px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+body{margin:0;font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);font-size:15.5px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,.logo,.big,.stat b,.card .n,.cat b,.cover b,.salary .val,.modal h3{font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif}
+.livepill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;color:var(--ink);box-shadow:0 1px 4px rgba(36,49,60,.06)}
+.livedot{width:9px;height:9px;border-radius:50%;background:#d92323;box-shadow:0 0 0 0 rgba(217,35,35,.45);animation:livepulse 2s infinite}
+@keyframes livepulse{0%{box-shadow:0 0 0 0 rgba(217,35,35,.45)}70%{box-shadow:0 0 0 7px rgba(217,35,35,0)}100%{box-shadow:0 0 0 0 rgba(217,35,35,0)}}
 .wrap{max-width:1320px;margin:0 auto;padding:22px clamp(16px,3vw,40px) 70px}
 button,input,select{font:inherit;min-height:44px}
 a{color:var(--blue)}
@@ -203,7 +207,7 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:v
 </head>
 <body>
 <main class="wrap">
-<span class="pill"><span class="dot"></span> Mandato 2025–2028 · dados coletados em 21 de dezembro de 2026</span>
+<span class="livepill"><span class="livedot"></span> Ao vivo · <span id="liveWhen">dados conferidos agora</span></span> <span class="pill">Mandato 2025–2028</span>
 <h1 class="logo">Fiscaliza Bonfim</h1>
 <p class="sub"><strong>Raio-X de Senhor do Bonfim-BA.</strong> O que cada vereador fez desde a posse, contado a partir das publicações oficiais da Câmara. Um produto do <a href="https://portaldopiemonte.com.br/" target="_blank" rel="noopener">Portal do Piemonte</a>.</p>
 
@@ -904,6 +908,26 @@ function sum(a,f){return a.reduce(function(s,x){return s+f(x);},0);}
   }
  });
  fillMods();mrender();
+})();
+</script>
+<script>
+// Carimbo da última conferência dos dados. As rotinas de atualização
+// (ter/qui pós-sessão, qua/sex resumo, seg Termômetro) devem atualizar
+// este valor a cada conferência, mesmo sem novidade.
+const ULTIMA_CONFERENCIA = "2026-12-21T12:36:00-03:00";
+(function(){
+  var el=document.getElementById("liveWhen"); if(!el) return;
+  function txt(){
+    var diff=Date.now()-new Date(ULTIMA_CONFERENCIA).getTime();
+    if(diff<0) diff=0;
+    var min=Math.floor(diff/60000), h=Math.floor(min/60), d=Math.floor(h/24);
+    var t;
+    if(min<60) t="dados conferidos há menos de 1 hora";
+    else if(h<24) t="dados conferidos há "+h+(h===1?" hora":" horas");
+    else t="dados conferidos há "+d+(d===1?" dia":" dias");
+    el.textContent=t;
+  }
+  txt(); setInterval(txt,60000);
 })();
 </script>
 </body>
