@@ -21,3 +21,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 ## Cópias existentes
 
 - `2026-12-21/` — primeira cópia, no lançamento: 696 proposições, 356 licitações, 44 contratos, 19 aditivos, 17 cartões de vereadores com foto e Termômetro com 15 cartões.
+- `2026-12-21-2/` — mesma coleta, com o bloco "Projeto independente" e contribuição via Pix.
