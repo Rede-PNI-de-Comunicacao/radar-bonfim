@@ -57,3 +57,7 @@ As subcategorias são automáticas: nos pedidos de melhoria, pelo tema já class
 ## Selo "Ao vivo" e carimbo de conferência
 
 No topo da página há o selo "Ao vivo · dados conferidos há X horas". O cálculo usa a constante `ULTIMA_CONFERENCIA` no fim do `index.html`. **Toda rotina de atualização deve atualizar esse carimbo a cada conferência** (terça/quinta pós-sessão, quarta/sexta conferência do resumo, segunda Termômetro das redes), mesmo quando não houver novidade — o selo diz "dados conferidos", não "dados alterados".
+
+## Backup dos dados
+
+Cópias datadas do que foi coletado das fontes oficiais ficam em [`backups/`](backups/), uma subpasta por coleta, com a página publicada, os dados estruturados, um resumo com contagens e a lista de fontes. É a preservação do dado público: se algo sair do ar ou mudar na fonte, a cópia do que foi coletado continua aqui, com fonte e data. Cópias antigas nunca são apagadas nem sobrescritas; toda atualização com mudança gera uma cópia nova. Detalhes e regras em [`backups/README.md`](backups/README.md).

@@ -1,0 +1,23 @@
+# Backup dos dados — Fiscaliza Bonfim
+
+Esta pasta guarda cópias datadas do que o Fiscaliza Bonfim coletou das fontes oficiais, para preservar dado público: se uma pauta, um resumo, uma licitação, um contrato ou uma ficha sair do ar ou for alterado na fonte, fica aqui a cópia do que foi coletado, com a fonte e a data da coleta.
+
+## Como está organizado
+
+Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
+
+- `index.html` — cópia exata da página publicada naquela data (com as fotos embutidas).
+- `dados.json` — dados estruturados embutidos na página: proposições, licitações, contratos, aditivos, vereadores, contatos oficiais publicados e o Termômetro das redes só em agregados.
+- `resumo.json` — contagens, cobertura, fontes e a impressão digital (SHA-256) do `index.html` da cópia.
+- `fontes.md` — lista das URLs oficiais coletadas, com data/hora da cópia e o que cada fonte continha em resumo.
+
+## Regras
+
+- **Toda atualização ou conferência com mudança gera uma cópia datada nova** nesta pasta, no mesmo commit que atualiza a página (rotinas: terça/quinta pós-sessão, quarta/sexta conferência do resumo, segunda Termômetro das redes). Se já existir cópia da data, a nova coleta entra como `AAAA-MM-DD-2`, `-3` etc. — nunca sobrescreve.
+- **Cópias antigas nunca são apagadas nem editadas.** Correção de erro entra na cópia seguinte, com a correção declarada; a cópia antiga fica como registro do que foi publicado naquela data.
+- **Privacidade:** backup público não contém textos de comentários, autores de comentários nem dados pessoais. Do Termômetro das redes entram só os agregados por vereador e os posts-fonte. Contatos só os oficiais já publicados nas fichas da Câmara e exibidos na página.
+- Existe ainda um espelho local fora do GitHub, mantido pela rotina de atualização, para não depender de um único lugar.
+
+## Cópias existentes
+
+- `2026-12-21/` — primeira cópia, no lançamento: 696 proposições, 356 licitações, 44 contratos, 19 aditivos, 17 cartões de vereadores com foto e Termômetro com 15 cartões.
