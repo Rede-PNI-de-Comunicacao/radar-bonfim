@@ -40,7 +40,7 @@ Projeto do Portal do Piemonte / Rede PNI de Comunicação.
 
 Clima nos comentários públicos do Instagram sobre cada vereador, janela móvel de 90 dias (primeira rodada: 22/09 a 21/12/2026, coleta em 21/12/2026). Entram posts de terceiros que citam o vereador; comentários no perfil do próprio vereador ficam fora. Cada comentário lido é classificado como positivo, neutro ou negativo; percentual só com pelo menos 10 comentários classificados, sem ranking. **Não é pesquisa de opinião nem mede aprovação da cidade: mede o que comentou quem comentou.**
 
-Rodada de 21/12/2026 com comentários lidos um a um: percentuais publicados para Ary Urbano, Babão, Cleiton Vieira, Idailton Galeguinho e Weslen Aquino; os demais sem amostra suficiente no período. Jeorge Catatau e Netinho do Táxi não entram no Termômetro por não serem mais vereadores, mas permanecem no restante da página.
+Rodada de 21/12/2026 com comentários lidos um a um: 15 cartões (incluídos Anna Bonfim e Josemário Rocha, o Dr. Marinho); percentuais publicados para Ary Urbano, Babão, Cleiton Vieira, Idailton Galeguinho, Josemário Rocha e Weslen Aquino; os demais sem amostra suficiente no período. Jeorge Catatau e Netinho do Táxi não entram no Termômetro por não serem mais vereadores, mas permanecem no restante da página.
 
 ## O problema que não some — ver pedidos e cobrar
 
