@@ -1,0 +1,37 @@
+{
+  "backup_data": "2026-12-21",
+  "copia_gerada_em": "2026-12-21T13:34:41.560303-03:00",
+  "pagina": "https://fiscaliza.portaldopiemonte.com/",
+  "ultima_conferencia_na_pagina": "2026-12-21T12:36:00-03:00",
+  "cobertura": "janeiro de 2025 a 21/12/2026, no que a Câmara publicou",
+  "contagens": {
+    "proposicoes": 696,
+    "por_categoria": {
+      "melhoria": 442,
+      "homenagem": 120,
+      "lei": 95,
+      "cobranca": 5,
+      "outros": 34
+    },
+    "publicacoes_oficiais_linkadas": 98,
+    "licitacoes": 356,
+    "contratos": 44,
+    "aditivos": 19,
+    "vereadores_nos_cartoes": 17,
+    "termometro_cartoes": 15,
+    "termometro_com_percentual": 6
+  },
+  "fontes": [
+    "https://www.camarasenhordobonfim.ba.gov.br/ (pautas e resumos)",
+    "https://portal.io.org.br/ba/camarasenhordobonfim/ (licitações, contratos, aditivos)",
+    "fichas oficiais dos vereadores no site da Câmara; foto de Josemário Rocha: TSE 2024",
+    "Termômetro: posts públicos de terceiros no Instagram, só agregados"
+  ],
+  "privacidade": "Sem textos de comentários, sem autores de comentários, sem dados pessoais. Contatos apenas os oficiais publicados nas fichas da Câmara, já exibidos na página.",
+  "sha256_index_html": "0f473ca89444ffe3b4c59a2037d3d03daba838e8a1762b9aec1be69ea539b18e",
+  "copia": "2026-12-21-9",
+  "gerado_em": "2026-12-21T13:34:41.560303-03:00",
+  "index_html_bytes": 1007683,
+  "index_html_sha256": "0f473ca89444ffe3b4c59a2037d3d03daba838e8a1762b9aec1be69ea539b18e",
+  "mudanca": "Cartoes de Netinho do Taxi (falecido em 9 de fevereiro de 2026) e Jeorge Catatau (perdeu o mandato em 6 de outubro de 2026) em tons de cinza, com selo e nota de situacao; historico e proposicoes preservados. Mesma coleta de dados da copia anterior."
+}
