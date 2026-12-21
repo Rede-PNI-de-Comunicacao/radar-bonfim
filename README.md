@@ -41,3 +41,9 @@ Projeto do Portal do Piemonte / Rede PNI de Comunicação.
 Clima nos comentários públicos do Instagram sobre cada vereador, janela móvel de 90 dias (primeira rodada: 22/09 a 21/12/2026, coleta em 21/12/2026). Entram posts de terceiros que citam o vereador; comentários no perfil do próprio vereador ficam fora. Cada comentário lido é classificado como positivo, neutro ou negativo; percentual só com pelo menos 10 comentários classificados, sem ranking. **Não é pesquisa de opinião nem mede aprovação da cidade: mede o que comentou quem comentou.**
 
 Rodada de 21/12/2026 com comentários lidos um a um: percentuais publicados para Ary Urbano, Babão, Cleiton Vieira, Idailton Galeguinho e Weslen Aquino; os demais sem amostra suficiente no período. Jeorge Catatau e Netinho do Táxi não entram no Termômetro por não serem mais vereadores, mas permanecem no restante da página.
+
+## O problema que não some — ver pedidos e cobrar
+
+Os cartões de locais com pedidos repetidos abrem um popup com os pedidos um por um (ementa, categoria, data, número, autor e link para a publicação oficial) e um bloco "Cobre uma resposta": mensagem pronta e editável para o vereador que mais pediu para aquele local, com envio por e-mail, compartilhamento no WhatsApp (grupo do bairro) e copiar mensagem.
+
+Contatos usados são somente os publicados nas fichas oficiais dos vereadores no site da Câmara, conferidas em 21/12/2026. Só três fichas publicam e-mail/telefone: Cleiton Vieira, Biro Biro e Jeorge Catatau (este último apenas para pedidos históricos). Para os demais, a página declara que a Câmara não divulga e-mail nem WhatsApp do gabinete na ficha oficial — nenhum número é inventado e nenhum contato pessoal de rede social é usado. WhatsApp de gabinete não é divulgado em nenhuma ficha conferida; o botão de WhatsApp compartilha a mensagem para o grupo do bairro.
