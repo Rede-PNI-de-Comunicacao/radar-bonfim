@@ -47,3 +47,9 @@ Rodada de 21/12/2026 com comentários lidos um a um: percentuais publicados para
 Os cartões de locais com pedidos repetidos abrem um popup com os pedidos um por um (ementa, categoria, data, número, autor e link para a publicação oficial) e um bloco "Cobre uma resposta": mensagem pronta e editável para o vereador que mais pediu para aquele local, com envio por e-mail, compartilhamento no WhatsApp (grupo do bairro) e copiar mensagem.
 
 Contatos usados são somente os publicados nas fichas oficiais dos vereadores no site da Câmara, conferidas em 21/12/2026. Só três fichas publicam e-mail/telefone: Cleiton Vieira, Biro Biro e Jeorge Catatau (este último apenas para pedidos históricos). Para os demais, a página declara que a Câmara não divulga e-mail nem WhatsApp do gabinete na ficha oficial — nenhum número é inventado e nenhum contato pessoal de rede social é usado. WhatsApp de gabinete não é divulgado em nenhuma ficha conferida; o botão de WhatsApp compartilha a mensagem para o grupo do bairro.
+
+## Homenagem ou trabalho? — popup por categoria
+
+Ao tocar em um grupo (pedidos de melhoria nos bairros, homenagens, propostas de lei, perguntas e cobranças e outros), abre um popup com cabeçalho na cor da categoria, filtros em pílulas por subcategoria e a lista de cartões da mais recente para a mais antiga, cada um com ementa, subcategoria, data, tipo/número, autor e link para a publicação oficial.
+
+As subcategorias são automáticas: nos pedidos de melhoria, pelo tema já classificado; nas demais categorias, por palavras-chave da ementa. A soma das subcategorias fecha com o total de cada categoria (442 + 120 + 95 + 5 + 34 = 696). Não há selo de "aprovado": a página não tem esse dado item a item, e estar na pauta não prova aprovação.

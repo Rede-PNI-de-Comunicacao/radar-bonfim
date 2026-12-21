@@ -174,6 +174,31 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:v
 .cobre .contactline{margin:12px 0 0;font-size:13.5px;color:var(--mut)}
 .cobre .contactline a{font-weight:700;word-break:break-all}
 .pedtitle{font-size:12.5px;letter-spacing:.08em;font-weight:800;color:var(--mut);text-transform:uppercase;margin:18px 0 4px}
+
+/* homenagem ou trabalho: popup refinado por categoria */
+.modal header.cathead{border-bottom:0;padding:20px 22px 16px}
+.modal header.cathead .mclose{background:#fff;border-color:transparent;box-shadow:0 1px 6px rgba(20,50,80,.12)}
+.cattitle{display:flex;gap:14px;align-items:center}
+.cattitle .cic{flex:none;width:52px;height:52px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center}
+.cattitle .cic svg{width:28px;height:28px}
+.subpills{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin:0 -2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.subpills::-webkit-scrollbar{display:none}
+.subpill{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-weight:600;font-size:14px;cursor:pointer;min-height:40px;color:var(--ink)}
+.subpill small{color:var(--mut);font-weight:600;margin-left:5px}
+.subpill.on{background:#24313c;border-color:#24313c;color:#fff}
+.subpill.on small{color:#c9d4dd}
+.catcount{color:var(--mut);font-size:13.5px;margin:0 0 4px}
+.pcard{display:flex;gap:14px;border:1px solid var(--line);border-radius:16px;padding:16px;margin:10px 0;background:#fff}
+.pcard .pic{flex:none;width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center}
+.pcard .pic svg{width:24px;height:24px}
+.pcard .pbody{flex:1;min-width:0}
+.pcard p{margin:0 0 9px;font-weight:600;line-height:1.55;text-align:left}
+.pcard .meta{row-gap:6px}
+.pauthor{display:inline-flex;align-items:center;gap:7px}
+.pauthor img{width:26px;height:26px;border-radius:50%;object-fit:cover}
+.pauthor .ini{width:26px;height:26px;border-radius:50%;background:var(--soft);color:var(--accent);display:inline-flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800}
+.pcard .src{margin-left:auto;font-weight:700;text-decoration:none;white-space:nowrap}
+@media(max-width:560px){.pcard{gap:10px;padding:14px}.pcard .pic{width:38px;height:38px}.pcard .src{margin-left:0}}
 </style>
 </head>
 <body>
@@ -390,6 +415,7 @@ function render(){
 /* popup generico */
 var modalBg=document.getElementById('modalBg');
 function openPopup(title,sub,html){
+ var hd=document.querySelector('.modal header');hd.className='';hd.style.background='';
  document.getElementById('modalTitle').innerHTML=title;
  document.getElementById('modalSub').textContent=sub||'';
  document.getElementById('modalBody').innerHTML=html||'<p class="note">Nada aqui.</p>';
@@ -428,7 +454,7 @@ Array.prototype.forEach.call(document.querySelectorAll('[data-pop]'),function(el
  el.onclick=function(){
   var c=el.getAttribute('data-pop');
   if(c==='todas')popupItems('Todas as propostas até agora',items);
-  else popupItems(CL[c][0]+' até agora',items.filter(function(i){return i.c===c;}));
+  else if(typeof openCatPopup==='function')openCatPopup(c);else popupItems(CL[c][0]+' até agora',items.filter(function(i){return i.c===c;}));
  };
 });
 
@@ -575,8 +601,117 @@ function nomeV(a){return NOMES[a]||a;}
   var n=items.filter(function(i){return i.c===c;}).length;
   return '<button class="cat" data-classe="'+c+'" style="background:'+bg[c]+'"><span class="ic">'+icons[c]+'</span><b style="color:'+CL[c][1]+'">'+n+'</b><h3>'+CL[c][0]+' <span style="font-weight:500;color:var(--mut);font-size:14px">até agora</span></h3><p>'+desc[c]+'</p><span class="go" style="color:'+CL[c][1]+'">Ver todas →</span></button>';
  }).join('');
+ /* popup refinado: subcategorias automaticas por tema/palavras-chave da ementa */
+ var TIT={melhoria:'Pedidos de melhoria nos bairros',cobranca:'Perguntas e cobranças',homenagem:'Homenagens',lei:'Propostas de lei',outros:'Outros'};
+ function subDe(i){
+  var e=norm(i.e),t=norm(i.t);
+  if(i.c==='melhoria')return i.th||'Outros pedidos';
+  if(i.c==='homenagem'){
+   if(t.indexOf('pesar')>=0||e.indexOf('falecimento')>=0)return 'Moções de pesar';
+   if(t.indexOf('aplauso')>=0||t.indexOf('reconhecimento')>=0||e.indexOf('paraben')>=0)return 'Parabéns e aplausos';
+   if(e.indexOf('titulo de cidada')>=0||e.indexOf('medalha')>=0)return 'Títulos e medalhas';
+   if(e.indexOf('denominac')>=0||e.indexOf('denomina')>=0)return 'Nomes de rua e prédio';
+   if(/calendario|semana|\bdia\b|\bmes\b/.test(e))return 'Datas comemorativas';
+   return 'Outros';
+  }
+  if(i.c==='cobranca')return /embasa|agua|tarifa/.test(e)?'Água e Embasa':'Saúde';
+  if(i.c==='outros'){
+   if(t.indexOf('emenda')>=0)return 'Emendas a projetos';
+   if(t.indexOf('resolucao')>=0)return 'Projeto de resolução';
+   return 'Dispensa de parecer';
+  }
+  var regras=[
+   ['Utilidade pública',/utilidade publica/],
+   ['Saúde',/saude|doenca|cancer|renal|hospital|ubs|vacina|mental|medicamento|menstrual|feridas|fisioterapia|fonoaudiologia|albergue|paciente/],
+   ['Educação',/escola|educacao|aluno|libras|ensino|professor/],
+   ['Meio ambiente e animais',/animal|ambiente|arvore|arborizacao|castracao|nascente|caes|gatos|residuos/],
+   ['Cultura, esporte e lazer',/cultura|esporte|desport|voleibol|musica|festejo|patrimonio|ginastica|poeta|carreata|artesanato|festival/],
+   ['Trânsito e mobilidade',/transito|veiculo|transporte|pedestre|carga e descarga|fechamento da rua|iluminacao publica|recipientes de vidro/],
+   ['Inclusão e direitos',/deficiencia|inclus|mulher|violencia|idoso|idosa|crianca|adolescente|pedofilia|maria da penha|igualdade racial|mae acolhida|selo lilas/],
+   ['Trabalho e economia',/emprego|trabalho|empresa|feira|comercio|agricult|artista|personal trainer|economia solidaria/],
+   ['Água, luz e contas',/embasa|coelba|esgotamento|iptu|tarifa/],
+   ['Servidores e Câmara',/servidor|vereador|indicacoes|reajuste|reposicao inflacionaria/]
+  ];
+  for(var r=0;r<regras.length;r++)if(regras[r][1].test(e))return regras[r][0];
+  return 'Outros';
+ }
+ var SUBICON={
+  'Pavimentação e ruas':'<path d="M4 20L9 4M20 20L15 4M12 17v-3M12 11V8"/>',
+  'Trânsito e mobilidade':'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>',
+  'Limpeza e poda':'<path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14zM5 19c3-5 7-9 11-11"/>',
+  'Praças e lazer':'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
+  'Iluminação':'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 4 10c-.7.6-1 1.4-1 2H9c0-.6-.3-1.4-1-2a6 6 0 0 1 4-10z"/>',
+  'Saúde':'<path d="M12 20s-7-4.6-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.4-9 9-9 9z"/>',
+  'Educação':'<path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 1 2-2h14"/>',
+  'Água e esgoto':'<path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/>',
+  'Água e Embasa':'<path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/>',
+  'Água, luz e contas':'<path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/>',
+  'Segurança':'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/>',
+  'Títulos e medalhas':'<circle cx="12" cy="14" r="5"/><path d="M8.5 9.5L6 3h4l2 4 2-4h4l-2.5 6.5"/>',
+  'Parabéns e aplausos':'<path d="M12 3l2.7 5.6 6.1.8-4.4 4.2 1 6.1L12 16.9 6.6 19.7l1-6.1L3.2 9.4l6.1-.8z"/>',
+  'Datas comemorativas':'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  'Nomes de rua e prédio':'<path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/>',
+  'Moções de pesar':'<path d="M12 20s-7-4.6-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.4-9 9-9 9z"/>',
+  'Utilidade pública':'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
+  'Meio ambiente e animais':'<path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14zM5 19c3-5 7-9 11-11"/>',
+  'Cultura, esporte e lazer':'<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3.5 9h17M3.5 15h17"/>',
+  'Inclusão e direitos':'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M16 5.5a3.5 3.5 0 0 1 0 5.8M18.5 15.4c1.5.7 2.5 2.2 2.5 4.6"/>',
+  'Trabalho e economia':'<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+  'Servidores e Câmara':'<path d="M4 21h16M6 21V10M10 21V10M14 21V10M18 21V10M3 10l9-6 9 6z"/>',
+  'Emendas a projetos':'<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+  'Dispensa de parecer':'<path d="M6 2h9l5 5v15H6z"/><path d="M9 12h7M9 16h7"/>',
+  'Projeto de resolução':'<path d="M6 2h9l5 5v15H6z"/><path d="M9 12h7M9 16h7"/>'
+ };
+ function subIcon(sub,cor){
+  var d=SUBICON[sub]||'<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>';
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="'+cor+'" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+d+'</svg>';
+ }
+ var MESESC=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+ function dataCurta(d){var p=d.split('-');return (+p[2])+' '+MESESC[+p[1]-1]+' '+p[0];}
+ function siglaCat(t){
+  var m={'Indicação':'IND','Requerimento':'REQ','Projeto de Lei do Legislativo':'PLL','Projeto de Lei do Executivo':'PLE','Projeto de Decreto Legislativo':'PDL','Projeto de Resolução':'PR','Moção de Reconhecimento e Aplausos':'MOÇÃO','Moção de Pesar':'MOÇÃO','Emenda Aditiva':'EMENDA','Emenda Modificativa':'EMENDA'};
+  return m[t]||t;
+ }
+ function autorHTML(a){
+  var inf=(typeof INFO!=='undefined')?INFO[a]:null;
+  var foto=inf&&inf.foto?'<img src="'+inf.foto+'" alt="">':'';
+  if(!foto&&inf){var ini=nomeV(a).split(/\s+/).filter(function(w){return w.length>2;}).slice(0,2).map(function(w){return w[0];}).join('').toUpperCase();foto='<span class="ini">'+esc(ini)+'</span>';}
+  return '<span class="pauthor">'+foto+'<strong class="author">'+esc(nomeV(a))+'</strong></span>';
+ }
+ function cardHTML(i,c){
+  var sub=subDe(i);
+  return '<article class="pcard"><span class="pic" style="background:'+bg[c]+'">'+subIcon(sub,CL[c][1])+'</span><div class="pbody"><p>'+esc(i.e)+'</p>'
+   +'<div class="meta"><span class="tag t-'+c+'">'+esc(sub)+'</span><span>'+dataCurta(i.d)+' · '+esc(siglaCat(i.t))+' '+esc(i.n)+'</span>'
+   +autorHTML(i.a)
+   +'<a class="src" href="'+links[i.l]+'" target="_blank" rel="noopener">Abrir na Câmara ↗</a></div></div></article>';
+ }
+ window.openCatPopup=function(c){
+  var list=items.filter(function(i){return i.c===c;}).sort(function(a,b){return b.d<a.d?-1:1;});
+  var subs=topRows(list,function(i){return subDe(i);},99);
+  var pills='<button class="subpill on" data-sub="">Tudo<small>'+list.length+'</small></button>'
+   +subs.map(function(r){return '<button class="subpill" data-sub="'+esc(r[0])+'">'+esc(r[0])+'<small>'+r[1]+'</small></button>';}).join('');
+  openPopup('<span class="cattitle"><span class="cic">'+icons[c]+'</span><span>'+TIT[c]+'</span></span>',
+   list.length+' de todos os vereadores até agora',
+   '<div class="subpills" role="tablist">'+pills+'</div><p class="catcount" id="catCount"></p><div id="catList"></div>'
+   +'<p class="note" style="margin-top:14px">Subcategorias automáticas, pelo tema e pelas palavras da ementa — podem errar de vez em quando. Confira no link oficial de cada cartão.</p>');
+  var hd=document.querySelector('.modal header');hd.className='cathead';hd.style.background=bg[c];
+  var box=document.getElementById('catList'),cnt=document.getElementById('catCount');
+  function mostra(sub){
+   var sel=sub?list.filter(function(i){return subDe(i)===sub;}):list;
+   cnt.textContent='Mostrando '+sel.length+' de '+list.length+' — da mais recente para a mais antiga.';
+   box.innerHTML=sel.map(function(i){return cardHTML(i,c);}).join('');
+   document.getElementById('modalBody').scrollTop=0;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.subpill'),function(b){
+   b.onclick=function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.subpill'),function(x){x.classList.remove('on');});
+    b.classList.add('on');mostra(b.getAttribute('data-sub'));
+   };
+  });
+  mostra('');
+ };
  Array.prototype.forEach.call(document.querySelectorAll('[data-classe]'),function(el){
-  el.onclick=function(){var c=el.getAttribute('data-classe');popupItems(CL[c][0]+' até agora',items.filter(function(i){return i.c===c;}));};
+  el.onclick=function(){openCatPopup(el.getAttribute('data-classe'));};
  });
 })();
 /* vereadores */
