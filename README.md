@@ -2,8 +2,6 @@
 
 O que os vereadores de Senhor do Bonfim-BA pedem pelo seu bairro, rua ou povoado — só com dados oficiais.
 
-Inspirado no [Radar PTlândia](https://radarptlandia.org/) (Hortolândia-SP) e no manual "Como criar o Radar da sua cidade", de Gabriel Damasceno.
-
 ## Fontes oficiais
 
 - **Câmara Municipal de Senhor do Bonfim** — pautas (Expediente e Ordem do Dia) e resumos das sessões: https://www.camarasenhordobonfim.ba.gov.br/
