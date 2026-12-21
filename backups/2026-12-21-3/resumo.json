@@ -1,0 +1,37 @@
+{
+  "backup_data": "2026-12-21",
+  "copia_gerada_em": "2026-12-21T13:03:03-03:00",
+  "pagina": "https://fiscaliza.portaldopiemonte.com/",
+  "ultima_conferencia_na_pagina": "2026-12-21T12:36:00-03:00",
+  "cobertura": "janeiro de 2025 a 21/12/2026, no que a Câmara publicou",
+  "contagens": {
+    "proposicoes": 696,
+    "por_categoria": {
+      "melhoria": 442,
+      "homenagem": 120,
+      "lei": 95,
+      "cobranca": 5,
+      "outros": 34
+    },
+    "publicacoes_oficiais_linkadas": 98,
+    "licitacoes": 356,
+    "contratos": 44,
+    "aditivos": 19,
+    "vereadores_nos_cartoes": 17,
+    "termometro_cartoes": 15,
+    "termometro_com_percentual": 6
+  },
+  "fontes": [
+    "https://www.camarasenhordobonfim.ba.gov.br/ (pautas e resumos)",
+    "https://portal.io.org.br/ba/camarasenhordobonfim/ (licitações, contratos, aditivos)",
+    "fichas oficiais dos vereadores no site da Câmara; foto de Josemário Rocha: TSE 2024",
+    "Termômetro: posts públicos de terceiros no Instagram, só agregados"
+  ],
+  "privacidade": "Sem textos de comentários, sem autores de comentários, sem dados pessoais. Contatos apenas os oficiais publicados nas fichas da Câmara, já exibidos na página.",
+  "sha256_index_html": "ef11c13c73334a3dde1786ae08baf03302b1997e3c18007ed23c44e4c24bf228",
+  "copia": "2026-12-21-3",
+  "gerado_em": "2026-12-21T13:05:58.422767-03:00",
+  "index_html_bytes": 994169,
+  "index_html_sha256": "ef11c13c73334a3dde1786ae08baf03302b1997e3c18007ed23c44e4c24bf228",
+  "mudanca": "Metodologia: bloco explicando a coleta do Termometro das redes (Instagram) em De onde vem os numeros. Mesma coleta de dados da copia anterior."
+}
