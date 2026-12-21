@@ -6,13 +6,13 @@
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="icon" href="data:,">
 <title>Radar Bonfim — o que os vereadores pediram por Senhor do Bonfim</title>
 <style>
 :root{--nameblue:#0a54b8;--ink:#24313c;--mut:#5d6d7a;--line:#d9e4ec;--bg:#fff;--soft:#eef4f8;--accent:#0b6e99;--blue:#0b6e99;--pink:#c2185b;--orange:#c25100;--green:#067a52;--grey:#5f6b7a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:"Open Sans",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+body{margin:0;font-family:"Poppins",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);font-size:15.5px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 .wrap{max-width:1320px;margin:0 auto;padding:22px clamp(16px,3vw,40px) 70px}
 button,input,select{font:inherit;min-height:44px}
 a{color:var(--blue)}
@@ -87,7 +87,7 @@ h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-s
 .linkcard h3{margin:0 0 6px;font-size:17px}.linkcard p{margin:0;color:var(--mut);line-height:1.45;font-size:14px}
 .linkcard span{color:var(--blue);font-weight:700;display:block;margin-top:10px}
 .method{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,3vw,32px);line-height:1.65}
-.method li{margin:8px 0}
+.method p{margin:0 0 14px}.method p:last-child{margin-bottom:0}
 footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut);font-size:14.5px;line-height:1.65;text-align:justify;hyphens:auto}
 @media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.people{grid-template-columns:1fr}}
 </style>
@@ -101,7 +101,7 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:v
 <section class="cover">
 <small>Cobertura desta versão — leia antes dos números</small>
 <b>696 proposições</b>
-<p>Encontradas nas pautas oficiais (“Expediente e Ordem do Dia”) e nos resumos de sessão publicados no site da Câmara, de <strong>11 de março de 2025 a 10 de dezembro de 2026</strong> — o mandato atual desde o início, na medida do que a Câmara publicou, conferido até <strong>21 de dezembro de 2026</strong>. Onde não há publicação oficial localizada, a lacuna está declarada na metodologia, com datas. E pauta não é prova de aprovação: é o que estava previsto para a sessão.</p>
+<p>É o que encontramos nas pautas e resumos oficiais da Câmara, de <strong>março de 2025 a dezembro de 2026</strong>, conferido até <strong>21 de dezembro de 2026</strong>. Onde a Câmara não publicou, a gente não inventa.</p>
 </section>
 
 <div class="stats">
@@ -110,10 +110,10 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:v
 <div class="stat"><b style="color:var(--green)">95</b><span>propostas de lei de vereadores</span></div>
 <div class="stat"><b style="color:var(--orange)">5</b><span>requerimentos de cobrança/audiência nas pautas</span></div>
 </div>
-<p class="note">Mais 34 itens classificados como “outros” (emendas a projetos do Executivo, um projeto de resolução e requerimentos de dispensa de parecer). A classificação é automática, a partir do tipo e da ementa oficiais — confira cada item na fonte. <a href="#metodologia">Como contamos</a>.</p>
+<p class="note">Mais 34 itens em “outros”. <a href="#metodologia">Como contamos</a>.</p>
 
 <h2>O que pediram pelo seu bairro?</h2>
-<p class="lede">Digite o bairro, a rua, o povoado ou o distrito. Sem nada digitado, você vê a cidade inteira desde o início do mandato, no que foi publicado.</p>
+<p class="lede">Digite seu bairro, sua rua ou seu povoado e veja o que pediram por aí.</p>
 <div class="search"><input id="q" type="search" placeholder="Digite seu bairro, sua rua ou povoado" aria-label="Buscar bairro, rua ou povoado"></div>
 <div class="chips" id="chips"></div>
 <div class="panel">
@@ -129,39 +129,34 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:v
 <button class="more" id="moreBtn">Mostrar mais</button>
 
 <h2>O problema que não some</h2>
-<p class="lede">Quando o mesmo pedido volta para a mesma rua, vale olhar de perto. Atenção: <strong>pedido repetido não prova que a Prefeitura ignorou</strong> — pode ser outro trecho da rua, outro serviço ou reforço do pedido. Abra os pedidos e leia.</p>
+<p class="lede">Pedidos que voltam para o mesmo lugar. Repetir não quer dizer que foi ignorado — pode ser outro trecho ou um reforço. Abra e leia.</p>
 <div class="grid" id="repeats"></div>
 
 <h2>Homenagem ou trabalho?</h2>
-<p class="lede">São 696 proposições desde o início do mandato, no que foi publicado. Toque em um grupo para ler cada uma. A separação segue o tipo oficial: indicação é pedido de melhoria; medalha, nome de rua, data comemorativa e moção de aplausos/pesar são homenagem.</p>
+<p class="lede">Toque em um grupo para ler cada proposição.</p>
 <div class="barra" aria-hidden="true">
 <i style="background:var(--blue);width:63.5%"></i><i style="background:var(--pink);width:17.2%"></i><i style="background:var(--green);width:13.6%"></i><i style="background:var(--grey);width:4.9%"></i><i style="background:var(--orange);width:0.7%"></i>
 </div>
 <div class="cats" id="cats"></div>
 
 <h2>Um por um: quem aparece nas pautas</h2>
-<p class="lede">São <strong>17 nomes</strong> de vereadores nas proposições coletadas desde janeiro de 2025 — mais que as 15 cadeiras, porque houve trocas de titularidade no mandato: Netinho do Táxi aparece até novembro de 2025 e Anna Bonfim tomou posse em 26 de fevereiro de 2026; Jeorge Catatau aparece até setembro de 2026 e Josemário Rocha a partir de novembro de 2026. A lista de vereadores do site da Câmara está desatualizada/misturada com legislaturas anteriores, então <strong>não mostramos partido nem foto</strong> até haver lista oficial atual confiável. Mesma régua para todos, sem nota e sem ranking de opinião: só o dado, com link para a fonte.</p>
+<p class="lede">São <strong>17 nomes</strong> — mais que as 15 cadeiras, porque houve trocas no mandato. Mesma régua para todos: só o dado, com link para a fonte.</p>
 <div class="filters">
 <input id="pq" type="search" placeholder="Buscar por nome — ex.: Serjão, Sarah, Tavinho" aria-label="Buscar vereador por nome">
 <select id="psort" aria-label="Ordenar vereadores"><option value="nome">Nome (A–Z)</option><option value="total">Mais proposições no mandato</option></select>
 </div>
 <p class="note" id="pcount"></p>
-<p class="note">Reconciliação: 656 proposições têm autor individual nos cartões abaixo; 26 são de autoria coletiva (Mesa Diretora, 11; todos os vereadores, 13; comissão ou presidência da Câmara, 2) e 14 não trazem autor identificado na publicação — estão no total de 696 e na busca por bairro, mas não entram em nenhum cartão individual. Quando há coautoria, a proposição conta uma vez, pelo primeiro nome citado na publicação.</p>
+<p class="note">Dos 696, 656 têm autor individual. Os outros 40 são coletivos ou sem autor na publicação, por isso não estão nos cartões abaixo.</p>
 <div class="people" id="people"></div>
-<p class="note" style="margin-top:14px"><strong>Presença e voto:</strong> as pautas e resumos coletados não publicam lista de presença, faltas nem voto nominal de forma sistemática. Os resumos falam em aprovação “por unanimidade dos presentes” — isso <strong>não</strong> é placar de 15 a 0, e dado ausente não é falta. Nas pautas e resumos aparecem ofícios justificando ausência; contamos só essas justificativas registradas, sem transformar isso em presença.</p>
+<p class="note" style="margin-top:14px">A Câmara não publica presença nem o voto de cada vereador. Então aqui também não tem.</p>
 
 <h2 id="metodologia">De onde vêm os números</h2>
 <div class="method">
-<ul>
-<li><strong>Só fonte oficial.</strong> Site da Câmara de Senhor do Bonfim (<a href="https://www.camarasenhordobonfim.ba.gov.br/" target="_blank" rel="noopener">camarasenhordobonfim.ba.gov.br</a>): pautas (“Expediente e Ordem do Dia”) e resumos de sessão. As tabelas de <a href="https://www.camarasenhordobonfim.ba.gov.br/processos-legislativos/" target="_blank" rel="noopener">processos legislativos</a> da própria Câmara servem de conferência. Nada de print, boato ou reportagem como fonte de número.</li>
-<li><strong>Período e lacunas:</strong> mandato atual, de janeiro de 2025 a 21/12/2026, coletado em 21/12/2026. As publicações de pauta/resumo localizadas vão de 11/03/2025 a 10/12/2026 (98 publicações com proposição nova; as demais só repetiam matéria já contada). Lacunas declaradas: de 01/01 a 10/03/2025 não localizamos pauta nem resumo de sessão ordinária no site (só o convite da sessão extraordinária de 14/01/2025 e a audiência de prestação de contas de 27/02/2025) — proposição desse início só entra se reaparecer em pauta posterior; sessões cuja numeração indica existência sem publicação correspondente (por exemplo, a 11ª e a 24ª do 1º semestre de 2025) não entram; entre 10/12/2025 e 25/02/2026 não há pauta/resumo publicado localizado (a primeira pauta de 2026 é a de 26/02); e de 11/12 a 21/12/2026 nenhuma pauta ou resumo novo foi localizado. Recessos sem sessão não são lacuna de dado: são ausência de sessão.</li>
-<li><strong>Sem duplicar:</strong> o mesmo item aparece no expediente e na ordem do dia, na pauta e no resumo, e às vezes em sessões seguidas. Contamos uma vez, pela primeira publicação em que aparece, com autor e ementa como publicados — inclusive quando pauta e resumo reformulam a ementa: mesma chave tipo + número/ano + autor na pauta e no resumo é a mesma proposição, qualquer que seja a redação (foi assim com o Requerimento nº 014/2026, de Ary Urbano, e com o Projeto de Lei do Legislativo nº 030/2026, de Otávio Xisto, contado pela pauta de 13/08/2026). O mesmo vale para o item que volta na pauta seguinte com a ementa ajustada, como o Projeto de Lei do Legislativo nº 012/2026, de Jeorge Catatau. Já a numeração oficial nem sempre é única: há número reaproveitado para assunto diferente (indicações numeradas por gabinete e, por exemplo, dois Projetos de Lei do Legislativo nº 030/2025 com autores e ementas diferentes); nesses casos são itens distintos, e quem separa um do outro é a ementa. Em coautoria, conta o primeiro nome citado. Por ano, são 350 proposições de 2025 e 346 de 2026.</li>
-<li><strong>Pauta não é resultado.</strong> Estar na pauta não prova presença nem aprovação. Quando o resumo diz “aprovado por unanimidade dos presentes”, mostramos assim, sem inventar placar.</li>
-<li><strong>Classificação automática:</strong> melhoria, homenagem, proposta de lei, cobrança e outros seguem o tipo oficial e palavras da ementa. Pode errar em casos de fronteira — por isso cada cartão linka a fonte.</li>
-<li><strong>Troca de titularidade:</strong> proposição é atribuída a quem assina na pauta. Não transferimos proposta de um vereador para outro.</li>
-<li><strong>Contato:</strong> só canal público de gabinete/institucional. Câmara: Av. Antônio Carlos Magalhães, 135 – Centro · (74) 3541-8500 · camara@camarasenhordobonfim.ba.gov.br (contato institucional publicado pela Câmara).</li>
-</ul>
-<p><strong>Achou um erro?</strong> Correção com link para a fonte oficial é bem-vinda: <a href="mailto:camara@camarasenhordobonfim.ba.gov.br?subject=Corre%C3%A7%C3%A3o%20Radar%20Bonfim">camara@camarasenhordobonfim.ba.gov.br</a>. Quem publica o dado oficial é a Câmara; o Radar só conta e organiza. Dado que a Câmara não publica — presença, voto nominal, atas completas — pode ser pedido a ela pela Lei de Acesso à Informação.</p>
+<p>Tudo vem do <a href="https://www.camarasenhordobonfim.ba.gov.br/" target="_blank" rel="noopener">site oficial da Câmara de Senhor do Bonfim</a>: as pautas e os resumos das sessões. Cada cartão tem o link para você conferir na fonte.</p>
+<p>Contamos o mandato atual, de janeiro de 2025 a 21 de dezembro de 2026: 696 proposições. Em alguns períodos a Câmara não publicou pauta nem resumo — aí a gente não inventa número, só conta o que foi publicado.</p>
+<p>A mesma proposição pode aparecer na pauta e no resumo. Aqui ela conta uma vez só.</p>
+<p>Estar na pauta não quer dizer que foi aprovado, nem que o vereador estava presente. A Câmara não publica presença nem o voto de cada um, então a gente também não inventa.</p>
+<p>A separação entre pedido de melhoria, homenagem, proposta de lei e cobrança é automática e pode errar de vez em quando. Achou um erro? Confira no link oficial de cada cartão e avise a gente.</p>
 </div>
 
 <footer>Radar Bonfim — primeira versão, feita a partir das publicações oficiais da Câmara Municipal de Senhor do Bonfim-BA. Sem partido, sem nota, sem opinião: o dado, com a fonte ao lado. Desenvolvido por André Luís Miranda.</footer>
