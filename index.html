@@ -103,9 +103,12 @@ h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-s
 .linkcard{border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none;color:var(--ink);display:block}
 .linkcard h3{margin:0 0 6px;font-size:17px}.linkcard p{margin:0;color:var(--mut);line-height:1.45;font-size:14px}
 .linkcard span{color:var(--blue);font-weight:700;display:block;margin-top:10px}
-.method{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,3vw,32px);line-height:1.65}
-.method p{margin:0 0 14px}.method p:last-child{margin-bottom:0}
-.method h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;font-size:1.15rem;margin:22px 0 10px;color:var(--ink)}
+.mcards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mcard{border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--soft)}
+.mcard h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;font-size:17px;font-weight:800;margin:0 0 8px;color:var(--ink);letter-spacing:-.01em}
+.mcard p{margin:0;line-height:1.55;font-size:14.5px;color:#33454f}
+@media(max-width:1020px){.mcards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.mcards{grid-template-columns:1fr}}
 
 .indep{margin-top:56px;border:2px solid #d92323;border-radius:20px;padding:28px 30px;background:linear-gradient(180deg,#fff5f5,#fff)}
 .indep .selo{display:inline-block;background:#d92323;color:#fff;font-family:"Bricolage Grotesque","Public Sans",sans-serif;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:13px;padding:6px 14px;border-radius:999px}
@@ -379,19 +382,20 @@ TERMO.vereadores.forEach(function(v,i){
 <p class="note">Dado que a Câmara não publica pode ser pedido a ela pela Lei de Acesso à Informação.</p>
 
 <h2 id="metodologia">De onde vêm os números</h2>
-<div class="method">
-<p>Tudo vem do <a href="https://www.camarasenhordobonfim.ba.gov.br/" target="_blank" rel="noopener">site oficial da Câmara de Senhor do Bonfim</a>: as pautas e os resumos das sessões. Cada cartão tem o link para você conferir na fonte.</p>
-<p>Contamos o mandato atual, de janeiro de 2025 a 21 de dezembro de 2026: 696 proposições. Em alguns períodos a Câmara não publicou pauta nem resumo — aí a gente não inventa número, só conta o que foi publicado.</p>
-<p>A mesma proposição pode aparecer na pauta e no resumo. Aqui ela conta uma vez só.</p>
-<p>Estar na pauta não quer dizer que foi aprovado, nem que o vereador estava presente. A Câmara não publica presença nem o voto de cada um, então a gente também não inventa.</p>
-<p>O salário é estimativa pela Lei Municipal nº 1.773/2024: R$ 13.202,55 em janeiro de 2025 e R$ 13.909,85 por mês a partir de fevereiro de 2025, rateado por dia para as 15 cadeiras, com provisão de 13º e terço de férias. Em abril de 2026 entrou na pauta um projeto de reajuste para servidores e vereadores, mas não localizamos lei publicada com novo valor — então a conta segue pela lei de 2024. Se o valor mudar, a gente corrige.</p>
-<p>Partido e votos vêm do resultado oficial das eleições de 2024 (TSE). As fotos vêm do site oficial da Câmara; a de Josemário Rocha, que ainda não tem ficha na Câmara, é a foto oficial de candidatura de 2024 publicada pelo TSE. Mostramos os 17 nomes que propuseram no mandato: os 15 eleitos em 2024, Anna Bonfim (suplente empossada em 26 de fevereiro de 2026, segundo o resumo oficial da Câmara) e Josemário Ferreira Rocha Filho, o Dr. Marinho Rocha (PL, 384 votos), que aparece propondo nas pautas a partir de novembro de 2026. Quem saiu continua no histórico — ninguém é apagado.</p>
-<p>Os valores vêm do <a href="https://portal.io.org.br/ba/camarasenhordobonfim/" target="_blank" rel="noopener">portal de transparência da Câmara</a>, coletados em 21 de dezembro de 2026. As somas são nossas; cada item tem link para a fonte.</p>
-<p>A separação entre pedido de melhoria, homenagem, proposta de lei e cobrança é automática e pode errar de vez em quando. Achou um erro? Confira no link oficial de cada cartão e avise a gente.</p>
-<h3>E o Termômetro das redes?</h3>
-<p>Toda segunda-feira, a gente busca no Instagram os posts públicos de terceiros que citam cada vereador em exercício — páginas de notícia local e outros perfis, sempre nos últimos 90 dias. Os comentários no perfil do próprio vereador e nos nossos perfis ficam de fora, para não medir a torcida de cada um.</p>
-<p>Aí lemos os comentários públicos desses posts e classificamos cada um que fala do vereador: positivo, neutro ou negativo. Comentário repetido da mesma pessoa conta uma vez só. O percentual só aparece quando há pelo menos 10 comentários classificados; abaixo disso, o cartão diz “sem amostra suficiente neste período”, sem chute.</p>
-<p>Não publicamos nomes de quem comentou nem prints — só os percentuais, a quantidade analisada e os links dos posts-fonte, para qualquer um conferir. A mesma régua vale para todos, em ordem alfabética e sem ranking: é o clima de quem comentou, não pesquisa de opinião nem aprovação da cidade. A data da última coleta está na seção do Termômetro.</p>
+<p class="lede">Tudo sai das publicações oficiais da Câmara de Senhor do Bonfim. Quando a Câmara não publica, a gente diz — não inventa.</p>
+<div class="mcards">
+<div class="mcard" style="background:#e2eff6"><h3>De onde vem</h3><p>Tudo sai das <a href="https://www.camarasenhordobonfim.ba.gov.br/" target="_blank" rel="noopener">publicações oficiais da Câmara</a>: pautas e resumos das sessões. Cada cartão tem o link para você conferir na fonte. Partido e votos vêm do TSE; as fotos, do site da Câmara (a de Josemário Rocha, da candidatura de 2024 no TSE).</p></div>
+<div class="mcard" style="background:#dcf5ea"><h3>Período contado</h3><p>Contamos o mandato atual, de janeiro de 2025 a 21 de dezembro de 2026: 696 proposições. Em alguns períodos a Câmara não publicou pauta nem resumo — aí a gente não inventa número. Mostramos os 17 nomes que propuseram no mandato, incluindo Anna Bonfim e Josemário Rocha (Dr. Marinho); quem saiu continua no histórico.</p></div>
+<div class="mcard" style="background:#ffe9d6"><h3>Conta uma vez só</h3><p>A mesma proposição pode aparecer na pauta e no resumo da sessão. Aqui ela conta uma vez só, para o número não inflar.</p></div>
+<div class="mcard" style="background:#ffe1ef"><h3>Pauta não é aprovação</h3><p>Estar na pauta não quer dizer que foi aprovado, nem que o vereador estava presente. É só o que entrou para discussão.</p></div>
+<div class="mcard" style="background:#e8edf2"><h3>Presença e voto</h3><p>A Câmara não publica presença nem o voto de cada vereador. Então a gente também não inventa. Se um dia publicar, esse dado entra aqui.</p></div>
+<div class="mcard" style="background:#e2eff6"><h3>Homenagem ou trabalho</h3><p>A separação entre pedido de melhoria, homenagem, proposta de lei e cobrança é automática, pelo tipo e pelas palavras do texto oficial, com a mesma regra para todos. Pode errar de vez em quando — confira no link de cada cartão.</p></div>
+<div class="mcard" style="background:#dcf5ea"><h3>Pedido não é obra feita</h3><p>Um pedido de melhoria é só um pedido. Pelas publicações da Câmara, não dá para saber se a Prefeitura atendeu.</p></div>
+<div class="mcard" style="background:#ffe9d6"><h3>Salário</h3><p>É estimativa pela Lei Municipal nº 1.773/2024: R$ 13.202,55 em janeiro de 2025 e R$ 13.909,85 por mês desde fevereiro de 2025, para as 15 cadeiras, com provisão de 13º e terço de férias. Um projeto de reajuste entrou na pauta em abril de 2026, mas não localizamos lei publicada com novo valor.</p></div>
+<div class="mcard" style="background:#ffe1ef"><h3>Dinheiro da Câmara</h3><p>Licitações, contratos e aditivos vêm do <a href="https://portal.io.org.br/ba/camarasenhordobonfim/" target="_blank" rel="noopener">portal de transparência da Câmara</a>, coletados em 21 de dezembro de 2026. As somas são nossas e cada item tem link para a fonte. Valor assinado não é pagamento — e despesas e folha não são publicadas.</p></div>
+<div class="mcard" style="background:#e8edf2"><h3>Termômetro das redes</h3><p>Toda segunda, buscamos posts públicos de terceiros no Instagram que citam cada vereador, nos últimos 90 dias — fora o perfil do próprio vereador, para não medir torcida. Classificamos os comentários em positivo, neutro ou negativo; percentual só com pelo menos 10, sem nomes nem prints. É o clima de quem comentou, não pesquisa de opinião.</p></div>
+<div class="mcard" style="background:#e2eff6"><h3>Backup dos dados</h3><p>A cada atualização, guardamos uma <a href="https://github.com/Rede-PNI-de-Comunicacao/radar-bonfim/tree/main/backups" target="_blank" rel="noopener">cópia datada dos dados</a>, com as fontes. Se algo for apagado ou alterado na Câmara, a cópia do que foi coletado continua aqui.</p></div>
+<div class="mcard" style="background:#dcf5ea"><h3>Achou um erro?</h3><p>Confira no link oficial do cartão e avise a gente pelo <a href="https://www.instagram.com/oandreluismiranda/" target="_blank" rel="noopener">Instagram @oandreluismiranda</a>. Se a Câmara corrigir o registro, o número daqui muda na atualização seguinte.</p></div>
 </div>
 
 
