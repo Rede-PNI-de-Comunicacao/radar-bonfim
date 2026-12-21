@@ -117,7 +117,7 @@ h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-s
 .indep button:hover{background:#b91c1c}
 .indep .pixnote{font-size:13.5px;color:var(--mut);margin-top:10px}
 @media(max-width:640px){.indep{padding:22px 20px}.indep .pixkey{font-size:20px}}
-footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut);font-size:14.5px;line-height:1.65;text-align:justify;hyphens:auto}
+footer a.autor{color:#d92323;font-weight:800;text-decoration:none}footer a.autor:hover{text-decoration:underline}footer .uso{margin-top:10px}footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut);font-size:14.5px;line-height:1.65;text-align:justify;hyphens:auto}
 .mfilters{grid-template-columns:2fr 1fr 1fr}
 @media(max-width:760px){.mfilters{grid-template-columns:1fr}}@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.people{grid-template-columns:1fr}}
 
@@ -227,7 +227,7 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:v
 <main class="wrap">
 <span class="livepill"><span class="livedot"></span> Ao vivo · <span id="liveWhen">dados conferidos agora</span></span> <span class="pill">Mandato 2025–2028</span>
 <h1 class="logo">Fiscaliza Bonfim</h1>
-<p class="sub"><strong>Raio-X de Senhor do Bonfim-BA.</strong> O que cada vereador fez desde a posse, contado a partir das publicações oficiais da Câmara. Um produto do <a href="https://portaldopiemonte.com.br/" target="_blank" rel="noopener">Portal do Piemonte</a>.</p>
+<p class="sub"><strong>Raio-X de Senhor do Bonfim-BA.</strong> O que cada vereador fez desde a posse, contado a partir das publicações oficiais da Câmara. Um produto do <a href="https://portaldopiemonte.com.br/" target="_blank" rel="noopener">Portal do Piemonte®</a>.</p>
 
 <section class="salary" aria-label="Salário estimado dos vereadores desde a posse">
 <small>Salário pago aos 15 vereadores desde a posse</small>
@@ -387,12 +387,13 @@ TERMO.vereadores.forEach(function(v,i){
 <section class="indep" aria-label="Projeto independente">
 <span class="selo">Projeto independente</span>
 <h2>Sem dinheiro público. Mantido por você.</h2>
-<p>O Fiscaliza Bonfim é um projeto independente do Portal do Piemonte. Não recebemos dinheiro público e não temos contratos com nenhum órgão público. Quem mantém este trabalho é você, leitor. Se ele te ajuda a acompanhar a Câmara, considere contribuir com qualquer valor.</p>
+<p>O Fiscaliza Bonfim é um projeto independente do Portal do Piemonte®. Não recebemos dinheiro público e não temos contratos com nenhum órgão público. Quem mantém este trabalho é você, leitor. Se ele te ajuda a acompanhar a Câmara, considere contribuir com qualquer valor.</p>
 <div class="pixlabel">Contribua via Pix — chave CNPJ</div>
 <div class="pixrow"><span class="pixkey" id="pixKey">60.676.829/0001-30</span><button type="button" id="pixCopy">Copiar chave Pix</button></div>
-<p class="pixnote">Rede PNI de Comunicação — Portal do Piemonte &amp; Folha do Piemonte. Confira o nome do recebedor antes de confirmar o envio.</p>
+<p class="pixnote">Rede PNI de Comunicação — Portal do Piemonte® &amp; Folha do Piemonte. Confira o nome do recebedor antes de confirmar o envio.</p>
 </section>
-<footer>Fiscaliza Bonfim — primeira versão, feita a partir das publicações oficiais da Câmara Municipal de Senhor do Bonfim-BA. Sem partido, sem nota, sem opinião: o dado, com a fonte ao lado. Desenvolvido por André Luís Miranda.</footer>
+<footer>Fiscaliza Bonfim — primeira versão, feita a partir das publicações oficiais da Câmara Municipal de Senhor do Bonfim-BA. Sem partido, sem nota, sem opinião: o dado, com a fonte ao lado. Desenvolvido por <a class="autor" href="https://www.instagram.com/oandreluismiranda/" target="_blank" rel="noopener">André Luís Miranda</a>.
+<p class="uso">Os dados desta página podem ser copiados e republicados, desde que a fonte seja citada: <strong>Fiscaliza Bonfim, do Portal do Piemonte®</strong> — <a href="https://fiscaliza.portaldopiemonte.com/">fiscaliza.portaldopiemonte.com</a>. Portal do Piemonte® é marca registrada no INPI.</p></footer>
 </main>
 <div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
 <div class="modal">

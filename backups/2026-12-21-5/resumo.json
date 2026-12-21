@@ -1,0 +1,37 @@
+{
+  "backup_data": "2026-12-21",
+  "copia_gerada_em": "2026-12-21T13:12:47.559729-03:00",
+  "pagina": "https://fiscaliza.portaldopiemonte.com/",
+  "ultima_conferencia_na_pagina": "2026-12-21T12:36:00-03:00",
+  "cobertura": "janeiro de 2025 a 21/12/2026, no que a Câmara publicou",
+  "contagens": {
+    "proposicoes": 696,
+    "por_categoria": {
+      "melhoria": 442,
+      "homenagem": 120,
+      "lei": 95,
+      "cobranca": 5,
+      "outros": 34
+    },
+    "publicacoes_oficiais_linkadas": 98,
+    "licitacoes": 356,
+    "contratos": 44,
+    "aditivos": 19,
+    "vereadores_nos_cartoes": 17,
+    "termometro_cartoes": 15,
+    "termometro_com_percentual": 6
+  },
+  "fontes": [
+    "https://www.camarasenhordobonfim.ba.gov.br/ (pautas e resumos)",
+    "https://portal.io.org.br/ba/camarasenhordobonfim/ (licitações, contratos, aditivos)",
+    "fichas oficiais dos vereadores no site da Câmara; foto de Josemário Rocha: TSE 2024",
+    "Termômetro: posts públicos de terceiros no Instagram, só agregados"
+  ],
+  "privacidade": "Sem textos de comentários, sem autores de comentários, sem dados pessoais. Contatos apenas os oficiais publicados nas fichas da Câmara, já exibidos na página.",
+  "sha256_index_html": "04cda0fceb5dd8459ac13f7d0e5c44c572e1d32ecdf31d725c908f6abbd6980e",
+  "copia": "2026-12-21-5",
+  "gerado_em": "2026-12-21T13:12:47.559729-03:00",
+  "index_html_bytes": 995047,
+  "index_html_sha256": "04cda0fceb5dd8459ac13f7d0e5c44c572e1d32ecdf31d725c908f6abbd6980e",
+  "mudanca": "Rodape: link do Instagram de Andre Luis Miranda em destaque, aviso de uso dos dados com citacao da fonte e Portal do Piemonte com simbolo de marca registrada. Mesma coleta de dados da copia anterior."
+}

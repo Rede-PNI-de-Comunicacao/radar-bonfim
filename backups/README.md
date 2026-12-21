@@ -24,3 +24,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-2/` — mesma coleta, com o bloco "Projeto independente" e contribuição via Pix.
 - `2026-12-21-3/` — mesma coleta, com a explicação do método do Termômetro das redes na metodologia.
 - `2026-12-21-4/` — mesma coleta, com a grade 4+3 dos cartões de "O que a Câmara não publica".
+- `2026-12-21-5/` — mesma coleta, com link do Instagram do autor no rodapé, aviso de uso dos dados e marca registrada.
