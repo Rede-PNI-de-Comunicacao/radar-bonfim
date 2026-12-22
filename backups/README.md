@@ -33,3 +33,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-11/` — mesma coleta, com os 703 votos de 2024 e a suplência de Anna Bonfim no cartão dela.
 - `2026-12-21-fase2-publicada/` — Fase 2 publicada (contratos, fornecedores e transparência), com correção dos contadores da Fase 1: 39 contratos únicos (44 registros, 5 rescisões), R$ 1.851.643,42 assinados, 356 procedimentos, 19 aditivos, 33 fornecedores.
 - `2026-12-21-fase2-abertura-humanizada/` — mesma Fase 2, com abertura humanizada e sem a frase central entre aspas, a pedido de Andre.
+- `2026-12-21-fase2-ajustes-visuais/` — Fase 2 com gráficos desembolados, cards à esquerda e lei sem perguntas, a partir de prints de Andre.

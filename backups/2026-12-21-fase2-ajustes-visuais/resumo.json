@@ -1,0 +1,34 @@
+{
+  "backup_data": "2026-12-21",
+  "copia": "2026-12-21-fase2-ajustes-visuais",
+  "copia_gerada_em": "2026-12-21T23:07:00-03:00",
+  "pagina": "https://fiscaliza.portaldopiemonte.com/",
+  "ultima_conferencia_na_pagina": "2026-12-21T22:58:00-03:00",
+  "cobertura": "janeiro de 2025 a 21/12/2026, no que a Câmara publicou",
+  "contagens": {
+    "proposicoes": 696,
+    "licitacoes_procedimentos": 356,
+    "contratos_registros": 44,
+    "contratos_unicos": 39,
+    "rescisoes": 5,
+    "contratos_valores_assinados_unicos_brl": 1851643.42,
+    "aditivos": 19,
+    "fornecedores_contratos_unicos": 33,
+    "vereadores_nos_cartoes": 17,
+    "termometro_cartoes": 15,
+    "termometro_com_percentual": 6
+  },
+  "mudanca": "Terceira atualização da Fase 2 em 21/12/2026, a partir de prints de Andre: gráficos por modalidade desembolados (nome e números em linha própria acima da barra de largura total), textos dos cards alinhados à esquerda (Fase 1 e Fase 2) e seção \"O que diz a lei?\" só com fatos, sem linhas \"Pergunte:\". Mesma coleta e mesmos números.",
+  "fontes": [
+    "https://www.camarasenhordobonfim.ba.gov.br/ (pautas e resumos)",
+    "https://portal.io.org.br/ba/camarasenhordobonfim/ (licitações, contratos, aditivos, Diário Oficial)",
+    "PNCP (links por procedimento/contrato na página)",
+    "Lei nº 14.133/2021 e Lei nº 4.320/1964 (Planalto)",
+    "fichas oficiais dos vereadores no site da Câmara; foto de Josemário Rocha: TSE 2024",
+    "Termômetro: posts públicos de terceiros no Instagram, só agregados"
+  ],
+  "privacidade": "Sem textos de comentários, sem autores de comentários, sem dados pessoais. Contatos apenas os oficiais publicados nas fichas da Câmara, já exibidos na página.",
+  "index_html_bytes": 1053379,
+  "index_html_sha256": "e5a08f91ae04394dd104ae411b30f9f55951e1f39ae79c4e08542248e029a3ec",
+  "sha256_index_html": "e5a08f91ae04394dd104ae411b30f9f55951e1f39ae79c4e08542248e029a3ec"
+}
