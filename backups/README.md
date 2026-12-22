@@ -36,3 +36,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-fase2-ajustes-visuais/` — Fase 2 com gráficos desembolados, cards à esquerda e lei sem perguntas, a partir de prints de Andre.
 - `2026-12-21-fase2-fatos-orcamento-email/` — Fase 2 com escrita focada nos fatos, PPA/LDO/LOA da Prefeitura e correção por e-mail.
 - `2026-12-21-fase2-neutra/` — página pública como registro factual neutro, sem selos de alerta nem valores preliminares (21/12/2026).
+- `2026-12-21-fase2-sem-destaques/` — Fase 2 sem as seções especiais de fornecedor/tema (RMA, combustível, consultorias, veículo), a pedido de Andre; contratos nas fichas gerais e na lista completa (21/12/2026).

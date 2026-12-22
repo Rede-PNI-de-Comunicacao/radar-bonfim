@@ -354,7 +354,7 @@ TERMO.vereadores.forEach(function(v,i){
 <p class="note">Valor estimado não é gasto, e valor de contrato é o que foi assinado — não prova que foi pago. Pagamento a Câmara não publica (veja abaixo). Licitação, contrato e aditivo são etapas da mesma compra: não some os três.</p>
 <p class="note">Um detalhe: no contador da página de licitações do portal aparecem 282 em 2025 e 74 em 2026; na lista item a item são 281 e 75. Aqui mostramos a lista. E o valor homologado está <strong>R$ 0,00 em todas as 356</strong> — é assim que o portal publica.</p>
 
-<p class="note"><strong>Correção de 21/12/2026:</strong> a contagem anterior somava junto 5 termos de rescisão de contratos já contados (44 registros, R$ 1.975.298,42). Corrigido na Fase 2: são <strong>39 contratos únicos, somando R$ 1.851.643,42</strong>. As rescisões continuam na lista completa abaixo, marcadas, fora das somas. <a href="#fase-2">Ver a investigação completa ↓</a></p>
+<p class="note"><strong>Correção de 21/12/2026:</strong> a contagem anterior somava junto 5 termos de rescisão de contratos já contados (44 registros, R$ 1.975.298,42). Corrigido na Fase 2: são <strong>39 contratos únicos, somando R$ 1.851.643,42</strong>. As rescisões continuam na lista completa abaixo, marcadas, fora das somas. <a href="#fase-2">Ver a Fase 2 ↓</a></p>
 <div class="panel">
 <div class="cols" style="margin-top:0">
 <div><h3>Licitações por ano e modalidade</h3><div id="mModal"></div></div>
@@ -386,7 +386,7 @@ TERMO.vereadores.forEach(function(v,i){
 <div class="cat" style="background:#ffe9d6;cursor:default"><b style="color:var(--orange)">R$ 0</b><h3>Despesas e pagamentos</h3><p>Empenhos, liquidações e pagamentos: nenhum dado, tudo zerado. Não dá para saber o que foi pago, nem para quem.</p></div>
 <div class="cat" style="background:#ffe1ef;cursor:default"><b style="color:var(--pink)">0</b><h3>Folha e salários</h3><p>Folha de pagamento e servidores: nenhum registro em 2025 e 2026.</p></div>
 <div class="cat" style="background:#e2eff6;cursor:default"><b style="color:var(--blue)">0</b><h3>Diárias</h3><p>Página vazia, sem atualização desde março de 2023.</p></div>
-<div class="cat" style="background:#dcf5ea;cursor:default"><b style="color:var(--green)">R$ 0</b><h3>Receitas e orçamento</h3><p>Receitas zeradas; duodécimo, PPA, LDO e LOA vazios ou sem página. Não dá para ver quanto a Câmara recebe.</p></div>
+<div class="cat" style="background:#dcf5ea;cursor:default"><b style="color:var(--green)">R$ 0</b><h3>Receitas e orçamento</h3><p>Receitas zeradas e duodécimo sem página no portal da Câmara. PPA, LDO e LOA constam no portal da Prefeitura — <a href="#orcamento-prefeitura">ver na Fase 2</a>.</p></div>
 <div class="cat" style="background:#e8edf2;cursor:default"><b style="color:var(--grey)">0</b><h3>Frota, imóveis e patrimônio</h3><p>Frota vazia, bens imóveis zerados e a página de patrimônio geral quebrada.</p></div>
 <div class="cat" style="background:#ffe9d6;cursor:default"><b style="color:var(--orange)">R$ 0</b><h3>Convênios e emendas</h3><p>Convênios, transferências e emendas: tudo zerado no portal.</p></div>
 <div class="cat" style="background:#e2eff6;cursor:default"><b style="color:var(--blue)">PDF</b><h3>Relatório de Gestão Fiscal</h3><p>O RGF existe, mas só em PDF: 3 relatórios de 2025 e 1 de 2026. Nada em tabela para conferir.</p></div>
@@ -398,7 +398,7 @@ TERMO.vereadores.forEach(function(v,i){
 .f2{margin-top:10px}.f2 .kicker{letter-spacing:.09em;font-weight:800;color:var(--pink);text-transform:uppercase;font-size:13px;margin:56px 0 0}
 .f2 h2{margin-top:6px}.f2 h3.sec{font-size:clamp(24px,3.4vw,34px);font-family:"Bricolage Grotesque","Public Sans",sans-serif;color:var(--accent);margin:44px 0 8px;line-height:1.15}
 .f2 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:14px 0}
-.f2 .card2{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fbfdff}.f2 .card2 b.num{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(28px,4vw,40px);color:var(--blue);line-height:1.05}
+.f2 .card2{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fbfdff}.f2 .card2 b.num{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(22px,2.6vw,30px);color:var(--blue);line-height:1.1;overflow-wrap:break-word}
 .f2 .card2 h4{margin:0 0 6px;font-size:17px}.f2 .card2 p{margin:0;color:#33454f}
 .f2 .tag2{display:inline-block;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800;letter-spacing:.03em;background:#ffe9d6;color:var(--orange)}
 .f2 .tag2.ok{background:#dcf5ea;color:var(--green)}.f2 .tag2.div{background:#ffe1ef;color:var(--pink)}.f2 .tag2.info{background:#e2eff6;color:var(--blue)}
@@ -456,25 +456,6 @@ TERMO.vereadores.forEach(function(v,i){
 </div>
 <p class="note" id="f2count"></p>
 <div id="f2forn"></div>
-<h3 class="sec">RMA Assessoria e Consultoria Contábil</h3>
-<p>A RMA (CNPJ 27.391.553/0001-79, confirmado na ficha oficial do contrato 038/2025) é o fornecedor que mais soma em contratos únicos: <strong>R$ 281.800,00 em quatro contratos de 2025</strong>. Um quinto registro, de rescisão do contrato 006/2025, repete o valor de R$ 60.000,00 e não entra na soma.</p>
-<div id="f2rma"></div>
-<p><strong>O contrato 006/2025</strong> (R$ 60.000,00, recursos humanos e folha de pagamento, 12 parcelas de R$ 5.000,00 conforme o instrumento) foi rescindido em 31/07/2025. No dia seguinte, 01/08/2025, começou o <strong>contrato 038/2025</strong> (R$ 25.000,00, também recursos humanos, Dispensa nº 216/2025, processo administrativo nº 226/2025), depois prorrogado por aditivo até 31/05/2026.</p>
-<p class="note">Documentos: <a href="https://sai.io.org.br/Handler.ashx?f=f&name=Contrato0062025.pdf&query=30122e67-b9dc-4abb-b3b8-8db3daea40df.pdf#page=1" target="_blank" rel="noopener">contrato 006/2025 (PDF) ↗</a> · <a href="https://sai.io.org.br/Handler.ashx?f=f&name=002-2025.pdf&query=8382c5d6-5cf0-404f-a9b6-09699c519d03.pdf#page=150" target="_blank" rel="noopener">Diário Oficial de 15/01/2025 (PDF) ↗</a> · <a href="https://sai.io.org.br/ba/camarasenhordobonfim/Site/Licitacao/143977?localConsulta=2&title=2" target="_blank" rel="noopener">ficha oficial do contrato 038/2025 ↗</a> · <a href="https://sai.io.org.br/Handler.ashx?f=f&name=CONT038-2025.pdf&query=d496e2ed-696b-4149-8688-ac9530582bb4.pdf#page=4" target="_blank" rel="noopener">documento do contrato 038/2025 (PDF) ↗</a></p>
-<h3 class="sec">Combustível</h3>
-<div id="f2comb"></div>
-<p>O pregão eletrônico de outubro de 2025 resultou no contrato de R$ 243.558,00, com vigência até outubro de 2026; o valor estimado do procedimento consta como orçamento sigiloso no portal. Antes dele houve contratos menores de combustível por dispensa.</p>
-<p>Contratos de combustível na tabela acima, com fornecedor, modalidade, vigência e valor como constam no registro oficial.</p>
-
-<h3 class="sec">Consultorias e serviços jurídicos</h3>
-<p>Contabilidade, advocacia, governança, sistemas e planejamento estão entre os maiores contratos. Para inexigibilidade, a lei exige fundamentação da escolha e do preço (arts. 72 e 74).</p>
-<div id="f2consult"></div>
-
-<h3 class="sec">Veículo</h3>
-<p>Em 10/11/2026 foi assinado o contrato nº 018/2026 com a <strong>Topvel Tropical Veículos e Peças LTDA</strong>, por <strong>R$ 130.500,00</strong>, via Pregão Eletrônico nº 001/2026 (valor estimado do procedimento: R$ 309.030,00). O objeto fala em “veículos automotores zero quilômetro”, no plural, para demandas operacionais e representações parlamentares. Vigência registrada até 29/12/2026.</p>
-<p>Marca e modelo não constam do registro do contrato.</p>
-<p><a href="https://pncp.gov.br/app/editais/16448888000160/2026/75" target="_blank" rel="noopener">Procedimento oficial do pregão 001/2026 no PNCP ↗</a> · <a href="https://pncp.gov.br/app/editais/16448888000160/2026/76" target="_blank" rel="noopener">Pregão 002/2026 no PNCP ↗</a></p>
-
 <h3 class="sec">O que diz a lei?</h3>
 <p class="lede">Artigos da Lei Federal nº 14.133/2021 aplicáveis a essas contratações.</p>
 <div class="grid"><div class="card2"><span class="tag2 info">Art. 18</span><h4 style="margin-top:8px">Planejamento</h4><p>A contratação exige definição da necessidade, estudo da solução e análise de riscos.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 23</span><h4 style="margin-top:8px">Estimativa do valor</h4><p>O preço estimado deve ser compatível com o mercado, pelos parâmetros da lei.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 72</span><h4 style="margin-top:8px">Contratação direta</h4><p>Dispensa e inexigibilidade precisam de processo instruído: justificativa, estimativa de despesa, razão da escolha e justificativa de preço, conforme o caso.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 74</span><h4 style="margin-top:8px">Inexigibilidade</h4><p>Cabe quando a competição é inviável, nas hipóteses da lei. Em serviço técnico especializado, escolha e preço exigem fundamentação.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 75</span><h4 style="margin-top:8px">Dispensa de licitação</h4><p>Dispensa por valor é hipótese legal, com limite. Em 2025, para compras e outros serviços (inciso II), o limite era R$ 62.725,59 (Decreto nº 12.343/2024) — o valor muda com o tempo, vale o da data da contratação. Para aferir o limite, somam-se as despesas do exercício com objetos da mesma natureza (mesmo ramo de atividade) — isso não significa somar automaticamente tudo que uma empresa fez.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 94</span><h4 style="margin-top:8px">Publicidade</h4><p>Contratos devem ser divulgados no Portal Nacional de Contratações Públicas (PNCP), observadas as regras e exceções da lei.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 117</span><h4 style="margin-top:8px">Fiscalização do contrato</h4><p>A execução deve ser acompanhada e fiscalizada por representante designado pela Administração.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Arts. 124 e 125</span><h4 style="margin-top:8px">Alterações contratuais</h4><p>Aditivos exigem hipótese legal, justificativa e respeito aos limites.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div></div>
@@ -506,7 +487,7 @@ TERMO.vereadores.forEach(function(v,i){
 <li>Atas de registro de preços, ordem cronológica de pagamentos, remuneração de servidores, verba indenizatória e balanço apresentaram falha de acesso.</li>
 </ul>
 <p>Módulo vazio não prova ausência de despesa, pagamento ou servidor. Dado ausente pode ser pedido pela Lei de Acesso à Informação.</p>
-<h4>Orçamento no portal da Prefeitura</h4>
+<h4 id="orcamento-prefeitura">Orçamento no portal da Prefeitura</h4>
 <p>Conferência em 21/12/2026 no portal oficial de acesso à informação da Prefeitura, seção <a href="https://acessoainformacao.senhordobonfim.ba.gov.br/documentos" target="_blank" rel="noopener">Documentos ↗</a> (atualizada em 18/12/2026): Plano Plurianual com 1 documento, Lei de Diretrizes Orçamentárias com 4 e Lei Orçamentária Anual com 4. A <a href="https://acessoainformacao.senhordobonfim.ba.gov.br/matriz-pntp" target="_blank" rel="noopener">matriz de transparência da Prefeitura ↗</a> indica onde cada lei está publicada.</p>
 <ul>
 <li><strong>PPA 2026–2029:</strong> aprovado pela Câmara em 02/10/2025 (Projeto de Lei do Executivo nº 039/2025). O PPA anterior, 2022–2025, é a Lei nº 1.620/2021.</li>
@@ -1182,7 +1163,7 @@ const ULTIMA_CONFERENCIA = "2026-12-21T22:58:00-03:00";
 })();
 </script>
 <script>
-var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"rma assessoria e consultoria contabil ltda": {"cnpj": "27.391.553/0001-79"}}, "linksRMA": {"contrato": "https://sai.io.org.br/Handler.ashx?f=f&name=Contrato0062025.pdf&query=30122e67-b9dc-4abb-b3b8-8db3daea40df.pdf#page=1", "diario": "https://sai.io.org.br/Handler.ashx?f=f&name=002-2025.pdf&query=8382c5d6-5cf0-404f-a9b6-09699c519d03.pdf#page=150", "ficha038": "https://sai.io.org.br/ba/camarasenhordobonfim/Site/Licitacao/143977?localConsulta=2&title=2", "doc038": "https://sai.io.org.br/Handler.ashx?f=f&name=CONT038-2025.pdf&query=d496e2ed-696b-4149-8688-ac9530582bb4.pdf#page=4"}};
+var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"rma assessoria e consultoria contabil ltda": {"cnpj": "27.391.553/0001-79"}}};
 (function(){
  if(typeof LIC==='undefined'||typeof CON==='undefined'||typeof ADI==='undefined')return;
  function esc2(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
@@ -1263,16 +1244,6 @@ var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"rma assessoria e consul
  }
  ['f2q','f2ano','f2mod'].forEach(function(id){document.getElementById(id).addEventListener('input',renderForn);document.getElementById(id).addEventListener('change',renderForn);});
  renderForn();
- /* destaques */
- function tabela(el,contratos){
-  document.getElementById(el).innerHTML='<table><thead><tr><th>Contrato</th><th>Objeto</th><th>Modalidade</th><th>Assinatura</th><th class="v">Valor assinado</th></tr></thead><tbody>'
-   +contratos.map(function(c){var lp=linkProc(c);return '<tr><td><strong>nº '+esc2(c[1])+'/'+c[0]+'</strong><br>'+esc2(c[2])+'</td><td>'+esc2(c[3].slice(0,220))+(c[3].length>220?'…':'')+(lp?' <a href="'+lp+'" target="_blank" rel="noopener">procedimento ↗</a>':'')+'</td><td>'+esc2(c[8])+' nº '+esc2(c[9])+'</td><td>'+dt(c[5])+'<br><span class="note">vigência '+dt(c[6])+' a '+dt(c[7])+'</span></td><td class="v">'+brl(c[4])+'</td></tr>';}).join('')
-   +'<tr><td colspan="4"><strong>Total dos contratos únicos acima (soma nossa)</strong></td><td class="v">'+brl(soma(contratos,function(c){return c[4];}))+'</td></tr></tbody></table>';
- }
- tabela('f2rma',UNIQ.filter(function(c){return norm2(c[2]).indexOf('rma ')===0;}).sort(function(a,b){return a[5]<b[5]?-1:1;}));
- tabela('f2comb',UNIQ.filter(function(c){return norm2(c[3]).indexOf('combust')>=0;}).sort(function(a,b){return a[5]<b[5]?-1:1;}));
- var consultKeys=['rma assessoria e consultoria contabil ltda','empenho consultoria e assessoria lida','trabuco e ribeiro advogados associados','santana advocacia assessoria e consultoria ltda','somar assessoria consultoria e servicos ltda','lucas martins - sociedade individual de advocacia','st consultoria ltda'];
- tabela('f2consult',UNIQ.filter(function(c){return consultKeys.indexOf(norm2(c[2]))>=0;}).sort(function(a,b){return b[4]-a[4];}));
  /* aditivos */
  document.getElementById('f2adi').innerHTML='<details class="forn"><summary><span class="fnome">Ver os 19 aditivos, um a um</span><span class="fval">'+brl(soma(ADI,function(a){return a[4];}))+' em acréscimos</span></summary><div class="fbody">'
   +ADI.slice().sort(function(a,b){return a[6]<b[6]?-1:1;}).map(function(a){
