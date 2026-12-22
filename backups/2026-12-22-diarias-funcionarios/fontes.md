@@ -1,0 +1,8 @@
+# Fontes — coleta de 22/12/2026 (diárias e funcionários)
+
+- Diárias: https://camarasb.leimunicipal.com/contas/pagamentos-de-di%C3%A1rias — tabela com 1.042 registros desde 2022; coletados 2025–2026 (518 processos, dos quais 507 são diárias e 11 são outros pagamentos). Beneficiário, processo e data da tabela; valor do empenho correspondente; motivo/destino/período do histórico do PDF de cada processo (link por item na página).
+- Empenhos: https://camarasb.leimunicipal.com/contas/despesas/empenho — valor por número de empenho/favorecido.
+- Servidores: https://camarasb.leimunicipal.com/administrativo/servidores — 62 servidores (41 comissionados, 21 efetivos), sem remuneração publicada.
+- Portarias: https://camarasb.leimunicipal.com/legislacao/portarias — atos de nomeação localizados para 27 dos 62 servidores.
+
+Endereço indicado pela própria Câmara em 22/12/2026, após cobrança por e-mail com base na Lei de Acesso à Informação (Lei nº 12.527/2011); resposta completa pendente, sem número de protocolo.

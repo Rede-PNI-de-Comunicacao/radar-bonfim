@@ -1,0 +1,26 @@
+{
+ "data": "2026-12-22",
+ "secoes_novas": [
+  "Diárias",
+  "Funcionários da Câmara"
+ ],
+ "diarias": {
+  "registros_2025_2026": 507,
+  "2025": 260,
+  "2026": 247,
+  "soma_2025": 186030.0,
+  "soma_2026": 170487.77,
+  "soma_total": 356517.77,
+  "beneficiarios": 24,
+  "excluidos_nao_diaria": 11,
+  "sem_motivo_extraido": 27
+ },
+ "funcionarios": {
+  "total": 62,
+  "comissionados": 41,
+  "efetivos": 21,
+  "com_ato_nomeacao_localizado": 27
+ },
+ "correcao": "Contagem anterior de diárias (119 em 2025, 80 em 2026) substituída pela coleta integral da tabela oficial: 260 em 2025 e 247 em 2026, fora 11 pagamentos que não são diária.",
+ "index_sha256": "56ab2cd646a22bd5e41194c00a2c820b0c352ff68ce51d6556a7a63e4b3ca90a"
+}
