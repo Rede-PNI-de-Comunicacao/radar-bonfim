@@ -1,0 +1,15 @@
+{
+  "data": "2026-12-22",
+  "mudanca": "Assessores de ex-vereadores no passado, foto em cinza; situação conferida sem presumir exoneração",
+  "jeorge_catatau": {
+    "assessora": "Daiane Freitas Batista",
+    "situacao": "ainda consta na lista atual de 62 servidores, mesmo gabinete publicado; exoneração não localizada"
+  },
+  "netinho_do_taxi": {
+    "assessores_localizados": 0
+  },
+  "funcionarios": 62,
+  "index_sha256": "e9a1c2e565a187eb09631d423acc298a1c438d9e1d728bc7fd5442024c5efae4",
+  "assessores_ex_vereadores_ainda_na_lista": 2,
+  "pagina_sha256": "065a20e14506df7368cf303b610af54fa5cc76de7b563b27a3173941b1723eb4"
+}
