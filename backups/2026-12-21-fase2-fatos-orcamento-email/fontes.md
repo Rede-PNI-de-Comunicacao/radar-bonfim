@@ -1,0 +1,13 @@
+# Fase 2 — fatos, orçamento e e-mail (21/12/2026)
+
+Quarta atualização da Fase 2, a pedido de Andre: revisão editorial focada nos fatos, orçamento da Prefeitura e contato de correção por e-mail (redacao@portaldopiemonte.com.br).
+
+Orçamento conferido em 21/12/2026 no portal oficial da Prefeitura:
+- Documentos: https://acessoainformacao.senhordobonfim.ba.gov.br/documentos (PPA 1 documento, LDO 4, LOA 4; atualizado em 18/12/2026)
+- Matriz de transparência: https://acessoainformacao.senhordobonfim.ba.gov.br/matriz-pntp
+- PPA 2026–2029 aprovado em 02/10/2025 (Projeto de Lei do Executivo nº 039/2025); PPA anterior 2022–2025, Lei nº 1.620/2021
+- LDO 2026: Lei nº 1.812/2025; LDO 2027: Lei nº 1.912/2026
+- LOA 2026: Lei nº 1.866/2025; LOA 2025: Lei nº 1.772/2024
+- Duodécimo: valor do repasse mensal não localizado nos documentos do portal da Prefeitura consultados
+
+Mesma coleta e mesmos números das cópias anteriores da Fase 2.
