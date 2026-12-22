@@ -13,7 +13,7 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 
 ## Regras
 
-- **Toda atualização ou conferência com mudança gera uma cópia datada nova** nesta pasta, no mesmo commit que atualiza a página (rotinas: terça/quinta pós-sessão, quarta/sexta conferência do resumo, segunda Termômetro das redes). Se já existir cópia da data, a nova coleta entra como `AAAA-MM-DD-2`, `-3` etc. — nunca sobrescreve.
+- **Toda atualização ou conferência com mudança gera uma cópia datada nova** nesta pasta, no mesmo commit que atualiza a página (rotinas: terça/quinta pós-sessão, quarta/sexta conferência do resumo, Termômetro das redes diário às 8h). Se já existir cópia da data, a nova coleta entra como `AAAA-MM-DD-2`, `-3` etc. — nunca sobrescreve.
 - **Cópias antigas nunca são apagadas nem editadas.** Correção de erro entra na cópia seguinte, com a correção declarada; a cópia antiga fica como registro do que foi publicado naquela data.
 - **Privacidade:** backup público não contém textos de comentários, autores de comentários nem dados pessoais. Do Termômetro das redes entram só os agregados por vereador e os posts-fonte. Contatos só os oficiais já publicados nas fichas da Câmara e exibidos na página.
 - Existe ainda um espelho local fora do GitHub, mantido pela rotina de atualização, para não depender de um único lugar.
@@ -39,3 +39,5 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-fase2-sem-destaques/` — Fase 2 sem as seções especiais de fornecedor/tema (RMA, combustível, consultorias, veículo), a pedido de Andre; contratos nas fichas gerais e na lista completa (21/12/2026).
 - `2026-12-21-fase2-cards-3x2/` — Fase 2 com "Os números gerais" em 3 colunas × 2 linhas e valores numéricos menores nos cards, a pedido de Andre (21/12/2026).
 - `2026-12-21-fase2-fornecedores-10/` — Fase 2 com a lista de fornecedores de 10 em 10 e botão "Ver mais 10", a pedido de Andre (21/12/2026).
+- `2026-12-21-lista-completa-10/` — "A lista completa" (licitações, contratos e aditivos) de 10 em 10, com botão "Ver mais 10", a pedido de Andre (21/12/2026).
+- `2026-12-22-termometro-diario/` — Termômetro diário às 8h, conferência de 22/12/2026 (post novo sem comentários; percentuais da leitura completa de 21/12 por limite do Instagram).
