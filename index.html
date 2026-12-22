@@ -81,6 +81,9 @@ h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-s
 .cats7>.cat:nth-child(n+5){grid-column:span 4}
 @media(max-width:900px){.cats7{grid-template-columns:1fr 1fr}.cats7>.cat,.cats7>.cat:nth-child(n+5){grid-column:auto}}
 @media(max-width:560px){.cats7{grid-template-columns:1fr}}
+.cats6{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.cats6{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cats6{grid-template-columns:1fr}}
 .cat{border:0;border-radius:18px;padding:18px;text-align:left;cursor:pointer;width:100%}
 .cat b{font-size:40px;font-weight:800;letter-spacing:-.02em;display:block}
 .cat h3{margin:4px 0 8px;font-size:17px}
@@ -381,7 +384,7 @@ TERMO.vereadores.forEach(function(v,i){
 <p class="note">Um aditivo aparece com assinatura em 30/12/2026, data depois da nossa coleta. Está como o portal publica.</p>
 
 <h3 style="margin:34px 0 8px;font-size:22px">O que a Câmara não publica</h3>
-<p class="lede" style="margin-bottom:14px">Conferimos o portal em 21 de dezembro de 2026. Estas páginas estão vazias ou zeradas:</p>
+<p class="lede" style="margin-bottom:14px">Conferimos os endereços oficiais da Câmara em 21 e 22 de dezembro de 2026. Estas páginas estão vazias, zeradas ou não foram localizadas:</p>
 <div class="cats cats7">
 <div class="cat" style="background:#ffe9d6;cursor:default"><b style="color:var(--orange)">R$ 0</b><h3>Despesas e pagamentos</h3><p>Empenhos, liquidações e pagamentos: nenhum dado, tudo zerado. Não dá para saber o que foi pago, nem para quem.</p></div>
 <div class="cat" style="background:#ffe1ef;cursor:default"><b style="color:var(--pink)">0</b><h3>Folha e salários</h3><p>Folha de pagamento e servidores: nenhum registro em 2025 e 2026.</p></div>
@@ -392,7 +395,16 @@ TERMO.vereadores.forEach(function(v,i){
 <div class="cat" style="background:#e2eff6;cursor:default"><b style="color:var(--blue)">PDF</b><h3>Relatório de Gestão Fiscal</h3><p>O RGF existe, mas só em PDF: 3 relatórios de 2025 e 1 de 2026. Nada em tabela para conferir.</p></div>
 </div>
 <p class="note" style="margin-top:12px">E algumas páginas do portal nem abrem: atas de registro de preços, ordem cronológica de pagamentos, remuneração de servidores, verba indenizatória e balanço.</p>
-<p class="note">Dado que a Câmara não publica pode ser pedido a ela pela Lei de Acesso à Informação.</p>
+<h4 style="margin:26px 0 10px;font-size:18px">Também não localizamos</h4>
+<div class="cats cats6">
+<div class="cat" style="background:#ffe1ef;cursor:default"><b style="color:var(--pink)">—</b><h3>Presença nas sessões</h3><p>Lista de presença dos vereadores: não localizada nos endereços oficiais conferidos em 22 de dezembro de 2026.</p></div>
+<div class="cat" style="background:#e2eff6;cursor:default"><b style="color:var(--blue)">—</b><h3>Voto de cada vereador</h3><p>Boletim de votação nominal: não localizado nos endereços oficiais conferidos em 22 de dezembro de 2026.</p></div>
+<div class="cat" style="background:#ffe9d6;cursor:default"><b style="color:var(--orange)">—</b><h3>Atas das sessões</h3><p>Atas das sessões da Câmara: não localizadas nos endereços oficiais conferidos em 22 de dezembro de 2026.</p></div>
+<div class="cat" style="background:#dcf5ea;cursor:default"><b style="color:var(--green)">—</b><h3>Diárias</h3><p>Relação de diárias concedidas: não localizada nos endereços oficiais conferidos em 22 de dezembro de 2026. A página antiga está sem atualização desde março de 2023.</p></div>
+<div class="cat" style="background:#e8edf2;cursor:default"><b style="color:var(--grey)">—</b><h3>Orçamento da Câmara</h3><p>PPA, LDO e LOA nos endereços da Câmara: não localizados na conferência de 22 de dezembro de 2026. Os documentos constam no portal da Prefeitura.</p></div>
+<div class="cat" style="background:#ffe9d6;cursor:default"><b style="color:var(--orange)">—</b><h3>Canal e-SIC</h3><p>Canal eletrônico do Serviço de Informação ao Cidadão: não localizado nos endereços oficiais conferidos em 22 de dezembro de 2026.</p></div>
+</div>
+<div class="panel" style="margin-top:16px;text-align:left"><p style="margin:0">Em 22 de dezembro de 2026, enviamos solicitação à Câmara com base na Lei de Acesso à Informação (Lei nº 12.527/2011), pedindo presença, votação, atas, despesas, folha, duodécimo e diárias. A Casa indicou um novo endereço de transparência — <a href="https://camarasb.leimunicipal.com/" target="_blank" rel="noopener">camarasb.leimunicipal.com</a>, conferido em 22 de dezembro de 2026. Presença, voto e atas continuam sem publicação localizada. Quando a resposta chegar, esta página é atualizada.</p></div>
 
 <style>
 .f2{margin-top:10px}.f2 .kicker{letter-spacing:.09em;font-weight:800;color:var(--pink);text-transform:uppercase;font-size:13px;margin:56px 0 0}

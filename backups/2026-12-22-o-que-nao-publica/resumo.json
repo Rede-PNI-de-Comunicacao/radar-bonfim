@@ -1,0 +1,35 @@
+{
+ "backup_data": "2026-12-22",
+ "copia": "2026-12-22-o-que-nao-publica",
+ "copia_gerada_em": "2026-12-22T13:35:33-03:00",
+ "pagina": "https://fiscaliza.portaldopiemonte.com/",
+ "ultima_conferencia_na_pagina": "2026-12-22T08:05:00-03:00",
+ "cobertura": "janeiro de 2025 a 21/12/2026, no que a Câmara publicou",
+ "contagens": {
+  "proposicoes": 696,
+  "licitacoes_procedimentos": 356,
+  "contratos_registros": 44,
+  "contratos_unicos": 39,
+  "rescisoes": 5,
+  "contratos_valores_assinados_unicos_brl": 1851643.42,
+  "aditivos": 19,
+  "fornecedores_contratos_unicos": 33,
+  "vereadores_nos_cartoes": 17,
+  "termometro_cartoes": 15,
+  "termometro_com_percentual": 6
+ },
+ "mudanca": "Seção \"O que a Câmara não publica\" enfatizada: cartões de presença, voto, atas, diárias, orçamento (PPA/LDO/LOA) e e-SIC não localizados nos endereços oficiais conferidos em 22/12/2026, com nota da solicitação enviada pela Lei de Acesso à Informação e link do endereço indicado pela Casa.",
+ "fontes": [
+  "https://www.camarasenhordobonfim.ba.gov.br/ (pautas e resumos)",
+  "https://portal.io.org.br/ba/camarasenhordobonfim/ (licitações, contratos, aditivos, Diário Oficial)",
+  "PNCP (links por procedimento/contrato na página)",
+  "Lei nº 14.133/2021 e Lei nº 4.320/1964 (Planalto)",
+  "fichas oficiais dos vereadores no site da Câmara; foto de Josemário Rocha: TSE 2024",
+  "Termômetro: posts públicos de terceiros no Instagram, só agregados",
+  "https://camarasb.leimunicipal.com/ (endereço indicado pela Câmara, conferido em 22/12/2026)"
+ ],
+ "privacidade": "Sem textos de comentários, sem autores de comentários, sem dados pessoais. Contatos apenas os oficiais publicados nas fichas da Câmara, já exibidos na página.",
+ "index_html_bytes": 1038122,
+ "index_html_sha256": "cc55bdbe15ac9b8c333c32f66e97f56a9e871f073a49821c2a7af9d31669fe08",
+ "sha256_index_html": "cc55bdbe15ac9b8c333c32f66e97f56a9e871f073a49821c2a7af9d31669fe08"
+}

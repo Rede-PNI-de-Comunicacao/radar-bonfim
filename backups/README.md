@@ -42,3 +42,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-lista-completa-10/` — "A lista completa" (licitações, contratos e aditivos) de 10 em 10, com botão "Ver mais 10", a pedido de Andre (21/12/2026).
 - `2026-12-22-termometro-diario/` — Termômetro diário às 8h, conferência de 22/12/2026 (post novo sem comentários; percentuais da leitura completa de 21/12 por limite do Instagram).
 - `2026-12-22-josemario-posse/` — mesma coleta, com a nota de posse de Josemário Rocha (6/10/2026, após Jeorge Catatau perder o mandato) e selo "titular após retotalização" no cartão dele.
+- `2026-12-22-o-que-nao-publica/` — seção "O que a Câmara não publica" enfatizada após solicitação pela Lei de Acesso à Informação e conferência do endereço indicado pela Casa (22/12/2026); mesmos números.
