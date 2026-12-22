@@ -38,3 +38,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-21-fase2-neutra/` — página pública como registro factual neutro, sem selos de alerta nem valores preliminares (21/12/2026).
 - `2026-12-21-fase2-sem-destaques/` — Fase 2 sem as seções especiais de fornecedor/tema (RMA, combustível, consultorias, veículo), a pedido de Andre; contratos nas fichas gerais e na lista completa (21/12/2026).
 - `2026-12-21-fase2-cards-3x2/` — Fase 2 com "Os números gerais" em 3 colunas × 2 linhas e valores numéricos menores nos cards, a pedido de Andre (21/12/2026).
+- `2026-12-21-fase2-fornecedores-10/` — Fase 2 com a lista de fornecedores de 10 em 10 e botão "Ver mais 10", a pedido de Andre (21/12/2026).

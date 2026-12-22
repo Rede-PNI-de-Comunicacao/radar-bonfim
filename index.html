@@ -459,6 +459,7 @@ TERMO.vereadores.forEach(function(v,i){
 </div>
 <p class="note" id="f2count"></p>
 <div id="f2forn"></div>
+<button class="more" id="f2more" type="button">Ver mais 10</button>
 <h3 class="sec">O que diz a lei?</h3>
 <p class="lede">Artigos da Lei Federal nº 14.133/2021 aplicáveis a essas contratações.</p>
 <div class="grid"><div class="card2"><span class="tag2 info">Art. 18</span><h4 style="margin-top:8px">Planejamento</h4><p>A contratação exige definição da necessidade, estudo da solução e análise de riscos.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 23</span><h4 style="margin-top:8px">Estimativa do valor</h4><p>O preço estimado deve ser compatível com o mercado, pelos parâmetros da lei.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 72</span><h4 style="margin-top:8px">Contratação direta</h4><p>Dispensa e inexigibilidade precisam de processo instruído: justificativa, estimativa de despesa, razão da escolha e justificativa de preço, conforme o caso.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 74</span><h4 style="margin-top:8px">Inexigibilidade</h4><p>Cabe quando a competição é inviável, nas hipóteses da lei. Em serviço técnico especializado, escolha e preço exigem fundamentação.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 75</span><h4 style="margin-top:8px">Dispensa de licitação</h4><p>Dispensa por valor é hipótese legal, com limite. Em 2025, para compras e outros serviços (inciso II), o limite era R$ 62.725,59 (Decreto nº 12.343/2024) — o valor muda com o tempo, vale o da data da contratação. Para aferir o limite, somam-se as despesas do exercício com objetos da mesma natureza (mesmo ramo de atividade) — isso não significa somar automaticamente tudo que uma empresa fez.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 94</span><h4 style="margin-top:8px">Publicidade</h4><p>Contratos devem ser divulgados no Portal Nacional de Contratações Públicas (PNCP), observadas as regras e exceções da lei.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Art. 117</span><h4 style="margin-top:8px">Fiscalização do contrato</h4><p>A execução deve ser acompanhada e fiscalizada por representante designado pela Administração.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div><div class="card2"><span class="tag2 info">Arts. 124 e 125</span><h4 style="margin-top:8px">Alterações contratuais</h4><p>Aditivos exigem hipótese legal, justificativa e respeito aos limites.</p><p style="margin-top:8px"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" target="_blank" rel="noopener">Texto oficial da Lei nº 14.133/2021 ↗</a></p></div></div>
@@ -1224,6 +1225,7 @@ var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"rma assessoria e consul
  var lista=Object.keys(grupos).map(function(k){var g=grupos[k];g.key=k;g.total=soma(g.contratos,function(c){return c[4];});return g;}).sort(function(a,b){return b.total-a.total;});
  var modSel=document.getElementById('f2mod');
  Array.from(new Set(UNIQ.map(function(c){return c[8];}))).sort().forEach(function(m){var o=document.createElement('option');o.textContent=m;modSel.appendChild(o);});
+ var f2shown=10;
  function renderForn(){
   var q=norm2(document.getElementById('f2q').value),ano=document.getElementById('f2ano').value,mod=modSel.value;
   var rows=lista.filter(function(g){
@@ -1231,8 +1233,10 @@ var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"rma assessoria e consul
    if(q&&norm2(g.nome+' '+(meta.cnpj||'')).indexOf(q)<0)return false;
    return g.contratos.some(function(c){return (!ano||c[0]===+ano)&&(!mod||c[8]===mod);});
   });
-  document.getElementById('f2count').textContent='Mostrando '+rows.length+' de '+lista.length+' fornecedores · '+brl(soma(rows,function(g){return g.total;}))+' em valores assinados neste recorte (soma nossa).';
-  document.getElementById('f2forn').innerHTML=rows.map(function(g){
+  var visiveis=Math.min(f2shown,rows.length);
+  document.getElementById('f2count').textContent='Mostrando '+visiveis+' de '+rows.length+' fornecedores · '+brl(soma(rows,function(g){return g.total;}))+' em valores assinados neste recorte inteiro (soma nossa).';
+  var abertos=Array.from(document.querySelectorAll('#f2forn details[open] .fnome')).map(function(el){return el.textContent;});
+  document.getElementById('f2forn').innerHTML=rows.slice(0,visiveis).map(function(g){
    var meta=FASE2.metaFornecedores[g.key]||{};
    var pct=totCon?100*g.total/totCon:0;
    var div='';
@@ -1244,8 +1248,13 @@ var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"rma assessoria e consul
     +(adis.length?'<p><strong>Aditivos ligados:</strong> '+adis.map(function(a){return 'aditivo '+esc2(a[2])+' ao contrato nº '+esc2(a[1])+' (assinado em '+dt(a[6])+(a[4]>0?', acréscimo de '+brl(a[4]):', sem acréscimo publicado')+')';}).join('; ')+'.</p>':'<p class="note">Sem aditivo ligado a estes contratos nos registros.</p>')
     +'</div></details>';
   }).join('')||'<p class="note">Nada aqui neste recorte.</p>';
+  Array.from(document.querySelectorAll('#f2forn details')).forEach(function(d){var n=d.querySelector('.fnome');if(n&&abertos.indexOf(n.textContent)>=0)d.open=true;});
+  var restam=rows.length-visiveis,btn=document.getElementById('f2more');
+  btn.style.display=restam>0?'block':'none';
+  btn.textContent='Ver mais '+Math.min(10,restam)+' (restam '+restam+')';
  }
- ['f2q','f2ano','f2mod'].forEach(function(id){document.getElementById(id).addEventListener('input',renderForn);document.getElementById(id).addEventListener('change',renderForn);});
+ ['f2q','f2ano','f2mod'].forEach(function(id){function reset(){f2shown=10;renderForn();}document.getElementById(id).addEventListener('input',reset);document.getElementById(id).addEventListener('change',reset);});
+ document.getElementById('f2more').onclick=function(){f2shown+=10;renderForn();};
  renderForn();
  /* aditivos */
  document.getElementById('f2adi').innerHTML='<details class="forn"><summary><span class="fnome">Ver os 19 aditivos, um a um</span><span class="fval">'+brl(soma(ADI,function(a){return a[4];}))+' em acréscimos</span></summary><div class="fbody">'
