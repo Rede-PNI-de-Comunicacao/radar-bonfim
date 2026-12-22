@@ -1,0 +1,26 @@
+{
+ "data": "2026-12-22",
+ "mudanca": "Vínculo assessor parlamentar ↔ vereador nas fichas de funcionários e contagem de assessores nos cartões dos vereadores",
+ "assessores_parlamentares": {
+  "total": 31,
+  "com_gabinete_identificado": 22,
+  "presidencia": 11,
+  "gabinete_vereador_nomeado": 11,
+  "sem_gabinete_publicado": 9,
+  "por_vereador": {
+   "Ary Urbano": 11,
+   "Biro Biro": 1,
+   "Cleber Nilton (Babão)": 1,
+   "Jeorge Catatau": 1,
+   "Cleiton Vieira": 1,
+   "Weslen Aquino": 1,
+   "Robson Bezerra": 1,
+   "Otávio Xisto (Tavinho)": 1,
+   "Socorro do Pelé": 1,
+   "Serjão": 1,
+   "Helson de Carvalho": 1
+  }
+ },
+ "funcionarios": 62,
+ "index_sha256": "5c9e7f1ac490c923165f46e1b701ee499447d4e1b2f8321541453445a141cd11"
+}
