@@ -39,7 +39,7 @@ p,li{text-align:left;hyphens:auto}
 .cover p{margin:0;color:#33454f;line-height:1.6;font-size:17px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0 8px}
 .stat{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px}
-.stat b{font-size:clamp(28px,4vw,42px);font-weight:800;color:var(--blue);letter-spacing:-.02em}
+.stat b{font-size:clamp(24px,3.2vw,34px);font-weight:800;color:var(--blue);letter-spacing:-.02em}
 .stat span{display:block;color:var(--mut);font-size:14px;line-height:1.3}
 .note{color:var(--mut);font-size:14.5px;line-height:1.6}
 h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-spacing:-.02em;margin:56px 0 10px;line-height:1.12;padding-bottom:10px;border-bottom:3px solid #c6dcee}
@@ -398,7 +398,10 @@ TERMO.vereadores.forEach(function(v,i){
 .f2{margin-top:10px}.f2 .kicker{letter-spacing:.09em;font-weight:800;color:var(--pink);text-transform:uppercase;font-size:13px;margin:56px 0 0}
 .f2 h2{margin-top:6px}.f2 h3.sec{font-size:clamp(24px,3.4vw,34px);font-family:"Bricolage Grotesque","Public Sans",sans-serif;color:var(--accent);margin:44px 0 8px;line-height:1.15}
 .f2 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:14px 0}
-.f2 .card2{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fbfdff}.f2 .card2 b.num{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(22px,2.6vw,30px);color:var(--blue);line-height:1.1;overflow-wrap:break-word}
+.f2 #f2stats{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.f2 #f2stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.f2 #f2stats{grid-template-columns:repeat(2,1fr);gap:10px}.f2 #f2stats .card2{padding:14px}.f2 #f2stats .card2 b.num{font-size:17px}}
+.f2 .card2{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fbfdff}.f2 .card2 b.num{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(20px,2.2vw,27px);color:var(--blue);line-height:1.1;letter-spacing:-.01em;white-space:nowrap}
 .f2 .card2 h4{margin:0 0 6px;font-size:17px}.f2 .card2 p{margin:0;color:#33454f}
 .f2 .tag2{display:inline-block;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800;letter-spacing:.03em;background:#ffe9d6;color:var(--orange)}
 .f2 .tag2.ok{background:#dcf5ea;color:var(--green)}.f2 .tag2.div{background:#ffe1ef;color:var(--pink)}.f2 .tag2.info{background:#e2eff6;color:var(--blue)}
