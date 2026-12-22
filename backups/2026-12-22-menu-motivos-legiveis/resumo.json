@@ -1,0 +1,21 @@
+{
+ "data": "2026-12-22",
+ "refinamento": [
+  "Menu hambúrguer com navegação por seções",
+  "Motivos das diárias legíveis (OCR bruto removido)"
+ ],
+ "diarias": {
+  "registros_2025_2026": 507,
+  "2025": 260,
+  "2026": 247,
+  "soma_total": 356517.77,
+  "motivos_legiveis": 476,
+  "motivo_no_documento_oficial": 31
+ },
+ "funcionarios": {
+  "total": 62,
+  "comissionados": 41,
+  "efetivos": 21
+ },
+ "index_sha256": "617fec9eadfa20e3a54649693cdfeea668595df56022f67b79c2d904fb44627a"
+}
