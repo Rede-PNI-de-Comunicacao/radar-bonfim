@@ -16,7 +16,7 @@ Cada proposição exibida linka a publicação oficial de onde foi coletada.
 - Mandato atual, de janeiro de 2025 a 21/12/2026, no que a Câmara publicou: **696 proposições** (350 de 2025 e 346 de 2026) — 442 pedidos de melhoria, 120 homenagens, 95 propostas de lei, 5 cobranças e 34 outros.
 - Lacunas de publicação declaradas na página: sem pauta/resumo localizado de janeiro a 10/03/2025, entre 10/12/2025 e 25/02/2026 e de 11 a 21/12/2026.
 - Classificação automática, com margem de erro declarada. Mesma proposição em pauta e resumo conta uma única vez, pela primeira aparição.
-- Dinheiro (janeiro de 2025 a 21/12/2026, coletado item a item do portal de transparência): **356 licitações** (281 em 2025 e 75 em 2026, 342 dispensas; valores estimados somam R$ 3.477.568,25, soma nossa, com valor homologado publicado como R$ 0,00), **44 contratos** (36 em 2025 e 8 em 2026; valores assinados somam R$ 1.975.298,42) e **19 aditivos** (16 em 2025 e 3 em 2026). Valor de contrato é o valor assinado, não prova de pagamento: despesas/pagamentos, folha, diárias, receitas e orçamento estão vazios ou zerados no portal, e a página declara isso.
+- Dinheiro (janeiro de 2025 a 21/12/2026, coletado item a item do portal de transparência): **356 licitações** (281 em 2025 e 75 em 2026, 342 dispensas; valores estimados somam R$ 3.477.568,25, soma nossa, com valor homologado publicado como R$ 0,00), **39 contratos únicos** (31 em 2025 e 8 em 2026; valores assinados somam R$ 1.851.643,42; a lista oficial traz 44 registros, dos quais 5 são termos de rescisão de contratos já contados — correção de 21/12/2026: a contagem anterior somava as rescisões junto, chegando a R$ 1.975.298,42) e **19 aditivos** (16 em 2025 e 3 em 2026). Valor de contrato é o valor assinado, não prova de pagamento: despesas/pagamentos, folha, diárias, receitas e orçamento estão vazios ou zerados no portal, e a página declara isso.
 
 ## Lacunas declaradas (não inventamos dado)
 
@@ -61,3 +61,7 @@ No topo da página há o selo "Ao vivo · dados conferidos há X horas". O cálc
 ## Backup dos dados
 
 Cópias datadas do que foi coletado das fontes oficiais ficam em [`backups/`](backups/), uma subpasta por coleta, com a página publicada, os dados estruturados, um resumo com contagens e a lista de fontes. É a preservação do dado público: se algo sair do ar ou mudar na fonte, a cópia do que foi coletado continua aqui, com fonte e data. Cópias antigas nunca são apagadas nem sobrescritas; toda atualização com mudança gera uma cópia nova. Detalhes e regras em [`backups/README.md`](backups/README.md).
+
+## Fase 2 — Para onde vai o dinheiro da Câmara?
+
+Publicada em 21/12/2026, com aprovação de Andre: investigação sobre contratos, fornecedores, modalidades, aditivos e transparência, com painel da Lei nº 14.133/2021 em linguagem simples, fichas de fornecedores com links oficiais, alertas classificados (documento confirmado, divergência documental, ponto a conferir) e a explicação de que contrato assinado não significa dinheiro pago. Números reconciliados dos registros oficiais coletados em 21/12/2026: 356 procedimentos, 39 contratos únicos somando R$ 1.851.643,42, 19 aditivos, 33 fornecedores. Divergências com levantamentos preliminares e lacunas (pagamentos, folha, consumo de combustível, entrega do veículo) estão declaradas na própria página, sem acusação sem prova documental.
