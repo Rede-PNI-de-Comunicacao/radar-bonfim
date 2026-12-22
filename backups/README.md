@@ -44,3 +44,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-22-josemario-posse/` — mesma coleta, com a nota de posse de Josemário Rocha (6/10/2026, após Jeorge Catatau perder o mandato) e selo "titular após retotalização" no cartão dele.
 - `2026-12-22-o-que-nao-publica/` — seção "O que a Câmara não publica" enfatizada após solicitação pela Lei de Acesso à Informação e conferência do endereço indicado pela Casa (22/12/2026); mesmos números.
 - `2026-12-22-correcao-leimunicipal/` — correção urgente após inspeção visual do endereço indicado pela Câmara: atas, diárias, duodécimo, despesas, RGF, Lei 1.894/2026 e salário estimado de R$ 14.502,41 desde jan/2026; limites e lacunas declarados (22/12/2026).
+- `2026-12-22-atualizado-apos-cobranca/` — nota informando que os dados foram atualizados em 22/12/2026 após cobrança por e-mail à Câmara (Lei de Acesso à Informação), com resposta completa pendente; mesmos números.
