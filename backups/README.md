@@ -47,3 +47,4 @@ Uma subpasta por coleta, nomeada pela data: `backups/AAAA-MM-DD/`, contendo:
 - `2026-12-22-atualizado-apos-cobranca/` — nota informando que os dados foram atualizados em 22/12/2026 após cobrança por e-mail à Câmara (Lei de Acesso à Informação), com resposta completa pendente; mesmos números.
 - `2026-12-22-diarias-funcionarios/` — 22/12/2026: seções Diárias (507 registros de 2025–2026) e Funcionários da Câmara (62 servidores, 27 com ato de nomeação localizado).
 - `2026-12-22-menu-motivos-legiveis/` — 22/12/2026: menu hambúrguer de navegação e motivos das diárias legíveis (476 resumidos dos documentos oficiais, 31 como "Motivo no documento oficial"); mesmos números.
+- `2026-12-22-despesa-pessoal/` — 22/12/2026: seção "Despesa com pessoal" junto aos Funcionários, com RGF por quadrimestre (2026-Q1: R$ 7.063.987,62 = 1,88% da RCL, limite 6%) e lacunas declaradas.
