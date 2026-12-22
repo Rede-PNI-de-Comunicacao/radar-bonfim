@@ -424,11 +424,11 @@ TERMO.vereadores.forEach(function(v,i){
 </style>
 
 <section class="f2" id="fase-2" aria-label="Fase 2 — Para onde vai o dinheiro da Câmara">
-<p class="kicker">Fase 2 · Investigação</p>
+<p class="kicker">Fase 2 · Contratos e fornecedores</p>
 <h2>Para onde vai o dinheiro da Câmara?</h2>
 <p class="lede">Quem a Câmara contratou, para fazer o quê e por quanto.</p>
 <p>Combustível, contabilidade, advocacia, limpeza, um veículo. São contratos pagos com dinheiro público, reunidos aqui a partir dos documentos oficiais da Câmara, com link para cada um.</p>
-<p class="note">Período: janeiro de 2025 a 21 de dezembro de 2026, data da última conferência. Fonte de cada número: portal oficial de transparência da Câmara e PNCP, com link em cada item. <span class="tag2 ok">DOCUMENTO CONFIRMADO</span> <span class="tag2 div">DIVERGÊNCIA DOCUMENTAL</span> <span class="tag2">PONTO A CONFERIR</span> <span class="tag2 info">ALERTA DE CONTROLE / SEM CONCLUSÃO</span> — classificações desta fase. Divergência documental não é conclusão de irregularidade.</p>
+<p class="note">Período: janeiro de 2025 a 21 de dezembro de 2026. Fontes: portal oficial de transparência da Câmara e PNCP, com link em cada item.</p>
 
 <h3 class="sec">Os números gerais</h3>
 <div class="grid" id="f2stats"></div>
@@ -448,49 +448,31 @@ TERMO.vereadores.forEach(function(v,i){
 
 <h3 class="sec">Quem recebeu contratos da Câmara?</h3>
 <p class="lede">Fornecedores dos 39 contratos únicos, agrupados pelo nome como publicado. Cada ficha traz contratos, objetos, modalidades, valores, vigências, aditivos e links oficiais.</p>
-<p class="note">A lista oficial traz 44 registros. Cinco são termos de <strong>rescisão</strong> de contratos já contados. Contratos únicos: <strong>39, somando R$ 1.851.643,42</strong> em valores assinados. As rescisões estão nas fichas, marcadas e fora das somas. CNPJ aparece só quando consta de ficha oficial ou do levantamento preliminar.</p>
+<p class="note">A lista oficial traz 44 registros. Cinco são termos de <strong>rescisão</strong> de contratos já contados. Contratos únicos: <strong>39, somando R$ 1.851.643,42</strong> em valores assinados. As rescisões estão nas fichas, marcadas e fora das somas. CNPJ aparece só quando consta de ficha oficial.</p>
 <div class="filters2">
-<input id="f2q" type="search" placeholder="Buscar por nome ou CNPJ" aria-label="Buscar fornecedor por nome ou CNPJ">
+<input id="f2q" type="search" placeholder="Buscar por nome do fornecedor" aria-label="Buscar fornecedor por nome">
 <select id="f2ano" aria-label="Filtrar por ano"><option value="">2025 e 2026</option><option value="2025">Só 2025</option><option value="2026">Só 2026</option></select>
 <select id="f2mod" aria-label="Filtrar por modalidade"><option value="">Todas as modalidades</option></select>
 </div>
 <p class="note" id="f2count"></p>
 <div id="f2forn"></div>
-<h4 style="margin:28px 0 6px;font-size:19px">Nomes do levantamento preliminar sem contrato localizado</h4>
-<p class="note">Quatro nomes do levantamento preliminar <strong>sem contrato na lista oficial</strong>. Valores preliminares não confirmados, fora das somas.</p>
-<div id="f2naoloc"></div>
-
 <h3 class="sec">RMA Assessoria e Consultoria Contábil</h3>
-<p><span class="tag2 info">ALERTA DE CONTROLE</span> <span class="tag2 div">DIVERGÊNCIA DOCUMENTAL</span></p>
 <p>A RMA (CNPJ 27.391.553/0001-79, confirmado na ficha oficial do contrato 038/2025) é o fornecedor que mais soma em contratos únicos: <strong>R$ 281.800,00 em quatro contratos de 2025</strong>. Um quinto registro, de rescisão do contrato 006/2025, repete o valor de R$ 60.000,00 e não entra na soma.</p>
 <div id="f2rma"></div>
 <p><strong>O contrato 006/2025</strong> (R$ 60.000,00, recursos humanos e folha de pagamento, 12 parcelas de R$ 5.000,00 conforme o instrumento) foi rescindido em 31/07/2025. No dia seguinte, 01/08/2025, começou o <strong>contrato 038/2025</strong> (R$ 25.000,00, também recursos humanos, Dispensa nº 216/2025, processo administrativo nº 226/2025), depois prorrogado por aditivo até 31/05/2026.</p>
-<div class="alert"><span class="tag2 div">DIVERGÊNCIA NA CLASSIFICAÇÃO DO PROCEDIMENTO</span>
-<h4>Dispensa ou inexigibilidade?</h4>
-<p>O registro do contrato 006/2025 consta como <strong>Dispensa nº 002/2025</strong>, processo administrativo nº 006/2025. O extrato publicado no Diário Oficial em 15/01/2025 é apontado como <strong>Inexigibilidade nº 005/2025</strong>. Os dois documentos estão linkados abaixo.</p>
-<p><a href="https://sai.io.org.br/Handler.ashx?f=f&name=Contrato0062025.pdf&query=30122e67-b9dc-4abb-b3b8-8db3daea40df.pdf#page=1" target="_blank" rel="noopener">Contrato oficial (PDF) ↗</a> · <a href="https://sai.io.org.br/Handler.ashx?f=f&name=002-2025.pdf&query=8382c5d6-5cf0-404f-a9b6-09699c519d03.pdf#page=150" target="_blank" rel="noopener">Diário Oficial (PDF) ↗</a> · <a href="https://sai.io.org.br/ba/camarasenhordobonfim/Site/Licitacao/143977?localConsulta=2&title=2" target="_blank" rel="noopener">Ficha oficial do contrato 038/2025 ↗</a> · <a href="https://sai.io.org.br/Handler.ashx?f=f&name=CONT038-2025.pdf&query=d496e2ed-696b-4149-8688-ac9530582bb4.pdf#page=4" target="_blank" rel="noopener">Documento do contrato 038/2025 (PDF) ↗</a></p></div>
-<div class="grid">
-<div class="card2"><h4>O que a lei determina</h4><p>Dispensa por valor (art. 75) tem limite — R$ 62.725,59 em 2025 para o inciso II — e a aferição considera as despesas do exercício com objetos da mesma natureza (art. 75, §1º). Inexigibilidade (art. 74) exige inviabilidade de competição fundamentada. Todo processo de contratação direta precisa de justificativa documentada (art. 72).</p></div>
-<div class="card2"><h4>O que os documentos mostram</h4><p>Quatro contratos em objetos diferentes: consultoria contábil por inexigibilidade (R$ 135.600,00), RH por dispensa (R$ 60.000,00, rescindido), consultoria no sistema SIGA por dispensa (R$ 61.200,00) e novo RH por dispensa (R$ 25.000,00). Objetos diferentes não se somam automaticamente para o limite — a análise depende da natureza de cada objeto, do exercício e da instrução de cada processo.</p></div>
-</div>
-<p><strong>Sem conclusão</strong> sobre fracionamento. A conferência é processo a processo: objeto, modalidade, justificativa e preço.</p>
-
-<h3 class="sec">Combustível: quanto a Câmara contratou?</h3>
-<p><span class="tag2">PONTO A CONFERIR</span> <span class="tag2 info">SEM CONCLUSÃO</span></p>
+<p class="note">Documentos: <a href="https://sai.io.org.br/Handler.ashx?f=f&name=Contrato0062025.pdf&query=30122e67-b9dc-4abb-b3b8-8db3daea40df.pdf#page=1" target="_blank" rel="noopener">contrato 006/2025 (PDF) ↗</a> · <a href="https://sai.io.org.br/Handler.ashx?f=f&name=002-2025.pdf&query=8382c5d6-5cf0-404f-a9b6-09699c519d03.pdf#page=150" target="_blank" rel="noopener">Diário Oficial de 15/01/2025 (PDF) ↗</a> · <a href="https://sai.io.org.br/ba/camarasenhordobonfim/Site/Licitacao/143977?localConsulta=2&title=2" target="_blank" rel="noopener">ficha oficial do contrato 038/2025 ↗</a> · <a href="https://sai.io.org.br/Handler.ashx?f=f&name=CONT038-2025.pdf&query=d496e2ed-696b-4149-8688-ac9530582bb4.pdf#page=4" target="_blank" rel="noopener">documento do contrato 038/2025 (PDF) ↗</a></p>
+<h3 class="sec">Combustível</h3>
 <div id="f2comb"></div>
 <p>O pregão eletrônico de outubro de 2025 resultou no contrato de R$ 243.558,00, com vigência até outubro de 2026; o valor estimado do procedimento consta como orçamento sigiloso no portal. Antes dele houve contratos menores de combustível por dispensa.</p>
-<p>Dois contratos estão no nome Auto Posto Vale LTDA: R$ 267.581,20. Um terceiro, de R$ 23.200,97, está grafado “AUTO POSTA VALE LTDA”. Somando os três: R$ 290.782,17. O CNPJ não consta dos registros, então a grafia diferente não foi fundida ao mesmo fornecedor.</p>
-<p>Frota, consumo e pagamentos não constam dos módulos acessíveis do portal da Câmara. Valor contratado não é valor consumido nem valor pago.</p>
+<p>Contratos de combustível na tabela acima, com fornecedor, modalidade, vigência e valor como constam no registro oficial.</p>
 
 <h3 class="sec">Consultorias e serviços jurídicos</h3>
 <p>Contabilidade, advocacia, governança, sistemas e planejamento estão entre os maiores contratos. Para inexigibilidade, a lei exige fundamentação da escolha e do preço (arts. 72 e 74).</p>
 <div id="f2consult"></div>
-<p class="note">Simões &amp; Gomes Advogados e Consultores Associados: valor preliminar de R$ 70.000,00, sem contrato na lista oficial. Fora das somas.</p>
 
-<h3 class="sec">Veículo contratado: R$ 130.500,00</h3>
-<p><span class="tag2 ok">DOCUMENTO CONFIRMADO</span> <span class="tag2">PONTO A CONFERIR</span></p>
+<h3 class="sec">Veículo</h3>
 <p>Em 10/11/2026 foi assinado o contrato nº 018/2026 com a <strong>Topvel Tropical Veículos e Peças LTDA</strong>, por <strong>R$ 130.500,00</strong>, via Pregão Eletrônico nº 001/2026 (valor estimado do procedimento: R$ 309.030,00). O objeto fala em “veículos automotores zero quilômetro”, no plural, para demandas operacionais e representações parlamentares. Vigência registrada até 29/12/2026.</p>
-<p>Marca, modelo, especificações, entrega e recebimento <strong>não constam</strong> dos registros. O Pregão Eletrônico nº 002/2026 é outro procedimento: veículo tipo SUV de 7 lugares, orçamento sigiloso, em andamento na coleta.</p>
+<p>Marca e modelo não constam do registro do contrato.</p>
 <p><a href="https://pncp.gov.br/app/editais/16448888000160/2026/75" target="_blank" rel="noopener">Procedimento oficial do pregão 001/2026 no PNCP ↗</a> · <a href="https://pncp.gov.br/app/editais/16448888000160/2026/76" target="_blank" rel="noopener">Pregão 002/2026 no PNCP ↗</a></p>
 
 <h3 class="sec">O que diz a lei?</h3>
@@ -508,12 +490,9 @@ TERMO.vereadores.forEach(function(v,i){
 </div>
 <p>Valor contratado não é dinheiro recebido pelo fornecedor. O valor homologado consta como <strong>R$ 0,00</strong> nas entradas do portal da Câmara. Fonte: <a href="https://www.planalto.gov.br/ccivil_03/leis/l4320.htm" target="_blank" rel="noopener">Lei nº 4.320/1964 no Planalto ↗</a>.</p>
 
-<h3 class="sec">Os contratos mudaram depois de assinados?</h3>
+<h3 class="sec">Aditivos</h3>
 <p>São <strong>19 aditivos</strong> nos registros. A maioria é prorrogação de prazo para 2026, assinada no fim de dezembro de 2025. Só dois trazem acréscimo de valor publicado: R$ 2.490,00 e R$ 2.895,00 (somando R$ 5.385,00). O campo “valor do contrato no aditivo”, quando aparece, repete o valor original.</p>
 <div id="f2adi"></div>
-<div class="alert"><span class="tag2 div">DIVERGÊNCIA DOCUMENTAL</span><h4>Aditivo datado depois da coleta</h4>
-<p>O aditivo ao contrato nº 016/2025 (fornecimento de água mineral) aparece assinado em <strong>30/12/2026</strong>, nove dias depois da nossa coleta, com vigência de 01/01/2026 a 31/12/2026. A data consta assim no portal. Cronologia a conferir, sem conclusão.</p></div>
-
 <h3 class="sec">Transparência: Câmara e Prefeitura</h3>
 <p>Módulos do portal da Câmara conferidos em 21/12/2026. Grade completa na Fase 1: <a href="#dinheiro">“O que a Câmara não publica”</a>.</p>
 <ul>
@@ -536,14 +515,10 @@ TERMO.vereadores.forEach(function(v,i){
 <li><strong>Duodécimo:</strong> valor do repasse mensal da Prefeitura à Câmara não localizado nos documentos do portal da Prefeitura consultados em 21/12/2026. Duodécimo repassado não é despesa da Câmara.</li>
 </ul>
 <h4 style="margin:24px 0 6px;font-size:19px">Gastos com pessoal</h4>
-<p>Despesa com pessoal consta do Relatório de Gestão Fiscal, em PDF. O valor preliminar ainda não foi conferido no documento oficial e não está publicado aqui. Despesa agregada não é folha nominal.</p>
-
-<h3 class="sec">Pontos que merecem atenção</h3>
-<div class="alert"><span class="tag2 div">DIVERGÊNCIA DOCUMENTAL</span><h4>Divergência na modalidade do contrato 006/2025 da RMA</h4><p>O registro do contrato consta como Dispensa nº 002/2025 (processo administrativo nº 006/2025); o extrato no Diário Oficial de 15/01/2025 é apontado como Inexigibilidade nº 005/2025. Os dois documentos estão linkados na seção da RMA para comparação.</p><p><strong>Lei:</strong> Arts. 72, 74 e 75 da Lei nº 14.133/2021: dispensa e inexigibilidade são hipóteses diferentes, com requisitos diferentes.</p><p><strong>A conferir:</strong> Os dois PDFs e a classificação no PNCP.</p><p class="note">Última conferência: 21 de dezembro de 2026. Documentos linkados acima.</p></div><div class="alert"><span class="tag2 info">ALERTA DE CONTROLE</span><h4>Recorrência de contratações da RMA</h4><p>Quatro contratos únicos em 2025, somando R$ 281.800,00, em objetos distintos (contábil, recursos humanos, sistema SIGA e novo contrato de RH após rescisão).</p><p><strong>Lei:</strong> Art. 75, §1º: o limite da dispensa considera despesas do exercício com objetos da mesma natureza. Objetos diferentes não se somam automaticamente.</p><p><strong>A conferir:</strong> Objeto, modalidade e justificativa de cada processo. Sem conclusão sobre fracionamento.</p><p class="note">Última conferência: 21 de dezembro de 2026. Documentos linkados acima.</p></div><div class="alert"><span class="tag2 div">PONTO A CONFERIR</span><h4>Valores do Auto Posto Vale em registros diferentes</h4><p>Dois contratos no nome Auto Posto Vale LTDA somam R$ 267.581,20. Há um terceiro contrato de combustível, de R$ 23.200,97, em nome grafado “AUTO POSTA VALE LTDA”. Somando os três: R$ 290.782,17.</p><p><strong>Lei:</strong> Art. 94: publicidade e identificação correta do contratado permitem conferir quem recebeu o contrato.</p><p><strong>A conferir:</strong> CNPJ da grafia diferente. Sem confirmação, os três não entram como um fornecedor só.</p><p class="note">Última conferência: 21 de dezembro de 2026. Documentos linkados acima.</p></div><div class="alert"><span class="tag2 info">SEM CONCLUSÃO</span><h4>Combustível: contratado, consumido e pago são três coisas</h4><p>Contratos de combustível somam R$ 290.782,17 nos três registros. Frota, consumo e pagamentos não constam dos módulos acessíveis.</p><p><strong>Lei:</strong> Lei nº 4.320/1964: empenho, liquidação e pagamento são etapas distintas do valor contratado.</p><p><strong>A conferir:</strong> Frota, critérios de abastecimento e pagamentos.</p><p class="note">Última conferência: 21 de dezembro de 2026. Documentos linkados acima.</p></div><div class="alert"><span class="tag2 info">PONTO A CONFERIR</span><h4>Consultorias e serviços jurídicos</h4><p>Contratos de consultoria e advocacia somam mais de R$ 800 mil em valores assinados, boa parte por inexigibilidade.</p><p><strong>Lei:</strong> Arts. 72 e 74: justificativa da escolha, do preço e da inviabilidade de competição.</p><p><strong>A conferir:</strong> Justificativas, objetos, preços, vigências, aditivos e fiscalização de cada contrato.</p><p class="note">Última conferência: 21 de dezembro de 2026. Documentos linkados acima.</p></div><div class="alert"><span class="tag2 info">PONTO A CONFERIR</span><h4>Veículo contratado por R$ 130.500,00</h4><p>Contrato nº 018/2026 com a Topvel, por pregão eletrônico, objeto descrito no plural (“veículos automotores”). Marca, modelo, entrega e recebimento não constam dos registros.</p><p><strong>Lei:</strong> Arts. 18, 23 e 117: planejamento, preço compatível e fiscalização da execução.</p><p><strong>A conferir:</strong> Especificação, homologação, entrega e recebimento do veículo.</p><p class="note">Última conferência: 21 de dezembro de 2026. Documentos linkados acima.</p></div><div class="alert"><span class="tag2 div">DIVERGÊNCIA DOCUMENTAL</span><h4>Aditivo com data posterior à coleta</h4><p>Um aditivo ao contrato nº 016/2025 aparece assinado em 30/12/2026 — depois da nossa coleta, em 21/12/2026 — com vigência de 01/01/2026 a 31/12/2026.</p><p><strong>Lei:</strong> Arts. 124 e 125: alterações precisam de justificativa e publicação coerente.</p><p><strong>A conferir:</strong> Data de assinatura, publicação e registro no portal.</p><p class="note">Última conferência: 21 de dezembro de 2026. Documentos linkados acima.</p></div>
+<p>Despesa com pessoal consta do Relatório de Gestão Fiscal da Câmara, em PDF (3 relatórios de 2025 e 1 de 2026).</p>
 
 <h3 class="sec">Fontes e método</h3>
 <p>Procedimentos no PNCP. Contratos e aditivos no portal oficial de transparência da Câmara. Legislação no Planalto. Orçamento (PPA, LDO, LOA) no portal da Prefeitura. Cada item tem link para a fonte.</p>
-<p>Valor preliminar divergente dos contratos fica fora das somas e marcado como ponto a conferir. Divergência documental não é conclusão de irregularidade.</p>
 <p class="note">Fase 2 conferida em 21 de dezembro de 2026. Achou um erro? Confira no link oficial do item e avise pelo e-mail <a href="mailto:redacao@portaldopiemonte.com.br">redacao@portaldopiemonte.com.br</a>.</p>
 </section>
 
@@ -1207,7 +1182,7 @@ const ULTIMA_CONFERENCIA = "2026-12-21T22:58:00-03:00";
 })();
 </script>
 <script>
-var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"auto posto vale ltda": {"cnpj": "34.119.792/0003-00", "prelim": 290800, "nomePrelim": "Auto Posto Vale LTDA"}, "rma assessoria e consultoria contabil ltda": {"cnpj": "27.391.553/0001-79", "prelim": 281800, "nomePrelim": "RMA Assessoria e Consultoria Contábil LTDA"}, "empenho consultoria e assessoria lida": {"cnpj": "23.752.997/0001-31", "prelim": 132000, "nomePrelim": "Empenho Consultoria e Assessoria LTDA"}, "topvel tropical veiculos e pecas ltda": {"cnpj": "34.177.030/0014-04", "prelim": 130500, "nomePrelim": "Topvel Tropical Veículos e Peças LTDA"}, "trabuco e ribeiro advogados associados": {"cnpj": "32.828.789/0001-60", "prelim": 120000, "nomePrelim": "Trabuco e Ribeiro Advogados Associados"}, "santana advocacia assessoria e consultoria ltda": {"cnpj": "14.371.763/0001-53", "prelim": 108000, "nomePrelim": "Santana Advocacia Assessoria e Consultoria LTDA"}, "somar assessoria consultoria e servicos ltda": {"cnpj": "35.806.640/0001-78", "prelim": 76600, "nomePrelim": "Somar Assessoria Consultoria e Serviços LTDA"}, "58.958.352 alfredo reis mulungu": {"cnpj": "58.958.352/0001-34", "prelim": 61200, "nomePrelim": "Alfredo Reis Mulungu"}, "lucas martins - sociedade individual de advocacia": {"cnpj": "26.672.481/0001-75", "prelim": 60000, "nomePrelim": "Lucas Martins Sociedade Individual de Advocacia"}, "tamires caetano de oliveira guimaraes": {"cnpj": "49.425.873/0001-35", "prelim": 60000, "nomePrelim": "Tamires Caetano de Oliveira Guimarães"}, "st consultoria ltda": {"cnpj": "04.706.403/0001-01", "prelim": 57500, "nomePrelim": "ST Consultoria LTDA"}}, "naoLocalizados": [{"nome": "ASCN Construtora LTDA", "cnpj": "33.957.361/0001-80", "prelim": 462400}, {"nome": "44.844.635 Walley Manoel Morgado dos Santos", "cnpj": "44.844.635/0001-40", "prelim": 104300}, {"nome": "Cooperativa de Trabalho da Área de Serviços", "cnpj": "28.479.752/0001-04", "prelim": 77700}, {"nome": "Simões & Gomes Advogados e Consultores Associados", "cnpj": "18.088.130/0001-93", "prelim": 70000}], "linksRMA": {"contrato": "https://sai.io.org.br/Handler.ashx?f=f&name=Contrato0062025.pdf&query=30122e67-b9dc-4abb-b3b8-8db3daea40df.pdf#page=1", "diario": "https://sai.io.org.br/Handler.ashx?f=f&name=002-2025.pdf&query=8382c5d6-5cf0-404f-a9b6-09699c519d03.pdf#page=150", "ficha038": "https://sai.io.org.br/ba/camarasenhordobonfim/Site/Licitacao/143977?localConsulta=2&title=2", "doc038": "https://sai.io.org.br/Handler.ashx?f=f&name=CONT038-2025.pdf&query=d496e2ed-696b-4149-8688-ac9530582bb4.pdf#page=4"}};
+var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"rma assessoria e consultoria contabil ltda": {"cnpj": "27.391.553/0001-79"}}, "linksRMA": {"contrato": "https://sai.io.org.br/Handler.ashx?f=f&name=Contrato0062025.pdf&query=30122e67-b9dc-4abb-b3b8-8db3daea40df.pdf#page=1", "diario": "https://sai.io.org.br/Handler.ashx?f=f&name=002-2025.pdf&query=8382c5d6-5cf0-404f-a9b6-09699c519d03.pdf#page=150", "ficha038": "https://sai.io.org.br/ba/camarasenhordobonfim/Site/Licitacao/143977?localConsulta=2&title=2", "doc038": "https://sai.io.org.br/Handler.ashx?f=f&name=CONT038-2025.pdf&query=d496e2ed-696b-4149-8688-ac9530582bb4.pdf#page=4"}};
 (function(){
  if(typeof LIC==='undefined'||typeof CON==='undefined'||typeof ADI==='undefined')return;
  function esc2(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
@@ -1277,13 +1252,9 @@ var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"auto posto vale ltda": 
    var meta=FASE2.metaFornecedores[g.key]||{};
    var pct=totCon?100*g.total/totCon:0;
    var div='';
-   if(meta.prelim!=null){
-    if(Math.abs(meta.prelim-g.total)<0.01)div='<p><span class="tag2 ok">DOCUMENTO CONFIRMADO</span> Valor preliminar confere com a soma dos contratos: '+brl(meta.prelim)+'.</p>';
-    else div='<p><span class="tag2">PONTO A CONFERIR</span> Preliminar: '+brl(meta.prelim)+'. Contratos: '+brl(g.total)+'. Diferença: '+brl(Math.abs(meta.prelim-g.total))+'.</p>';
-   }
    var adis=[];g.contratos.forEach(function(c){aditivosDe(c).forEach(function(a){if(adis.indexOf(a)<0)adis.push(a);});});
    return '<details class="forn"><summary><span class="fnome">'+esc2(g.nome)+'</span><span class="note">'+g.contratos.length+(g.contratos.length===1?' contrato':' contratos')+' · '+pct.toFixed(1).replace('.',',')+'% do total assinado</span><span class="fval">'+brl(g.total)+'</span></summary><div class="fbody">'
-    +(meta.cnpj?'<p class="note">CNPJ: '+esc2(meta.cnpj)+(g.key.indexOf('rma ')===0?' (confirmado na ficha oficial do contrato 038/2025)':' (do levantamento preliminar)')+'</p>':'<p class="note">CNPJ não consta dos registros.</p>')
+    +(g.key.indexOf('rma ')===0&&meta.cnpj?'<p class="note">CNPJ: '+esc2(meta.cnpj)+' (ficha oficial do contrato 038/2025)</p>':'')
     +div+g.contratos.slice().sort(function(a,b){return a[5]<b[5]?-1:1;}).map(function(c){return contratoHTML(c,false);}).join('')
     +g.rescisoes.map(function(c){return contratoHTML(c,true);}).join('')
     +(adis.length?'<p><strong>Aditivos ligados:</strong> '+adis.map(function(a){return 'aditivo '+esc2(a[2])+' ao contrato nº '+esc2(a[1])+' (assinado em '+dt(a[6])+(a[4]>0?', acréscimo de '+brl(a[4]):', sem acréscimo publicado')+')';}).join('; ')+'.</p>':'<p class="note">Sem aditivo ligado a estes contratos nos registros.</p>')
@@ -1292,9 +1263,6 @@ var FASE2={"coleta": "2026-12-21", "metaFornecedores": {"auto posto vale ltda": 
  }
  ['f2q','f2ano','f2mod'].forEach(function(id){document.getElementById(id).addEventListener('input',renderForn);document.getElementById(id).addEventListener('change',renderForn);});
  renderForn();
- document.getElementById('f2naoloc').innerHTML=FASE2.naoLocalizados.map(function(x){
-  return '<details class="forn"><summary><span class="fnome">'+esc2(x.nome)+'</span><span class="tag2">PONTO A CONFERIR</span><span class="fval">sem contrato localizado</span></summary><div class="fbody"><p class="note">CNPJ do levantamento preliminar: '+esc2(x.cnpj)+'.</p><p>Valor preliminar apontado: '+brl(x.prelim)+' — <strong>não confirmado</strong>. Não localizamos contrato deste fornecedor na lista oficial reunida em 21/12/2026. Pode estar em registro que não acessamos, com outra grafia, ou o levantamento pode estar errado. Sem documento, não entra em nenhuma soma desta página.</p></div></details>';
- }).join('');
  /* destaques */
  function tabela(el,contratos){
   document.getElementById(el).innerHTML='<table><thead><tr><th>Contrato</th><th>Objeto</th><th>Modalidade</th><th>Assinatura</th><th class="v">Valor assinado</th></tr></thead><tbody>'
