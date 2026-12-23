@@ -303,6 +303,22 @@ h2[id],h4[id]{scroll-margin-top:96px}
  .topnav .tn-sub a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14.5px;text-align:left}
  .topnav .tn-sub a:hover{background:var(--soft);color:var(--accent)}
 }
+
+.tablecard{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 2px 10px rgba(36,49,60,.06);padding:20px 22px 10px;margin:20px 0}
+.tablecard h4{margin:0 0 6px!important;font-size:19px;scroll-margin-top:96px}
+.tablecard .fonte{color:var(--mut);font-size:14.5px;margin:0 0 14px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -22px;padding:0 22px}
+.tablecard table{width:100%;min-width:640px;border-collapse:separate;border-spacing:0;font-size:14.5px;margin:0 0 6px}
+.tablecard th{background:var(--soft);color:var(--accent);font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;text-align:left;padding:10px 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tablecard th:first-child{border-left:1px solid var(--line);border-radius:12px 0 0 0}
+.tablecard th:last-child{border-right:1px solid var(--line);border-radius:0 12px 0 0}
+.tablecard td{padding:10px 12px;border-bottom:1px solid #eef1f4;vertical-align:top;text-align:left}
+.tablecard tbody tr:nth-child(even) td{background:#f7fafc}
+.tablecard tbody tr:last-child td{border-bottom:0}
+.tablecard td:first-child{font-weight:700;white-space:nowrap}
+.tablecard .valor{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tablecard .note{margin:8px 0 12px}
+@media(max-width:640px){.tablecard{padding:16px 16px 8px;border-radius:16px}.tablewrap{margin:0 -16px;padding:0 16px}}
 </style>
 </head>
 <body>
@@ -464,24 +480,26 @@ h2[id],h4[id]{scroll-margin-top:96px}
 <li><strong>LOA 2026:</strong> Lei nº 1.866/2025, de 16/12/2025. <strong>LOA 2025:</strong> Lei nº 1.772/2024, de 20/12/2024.</li>
 <li><strong>Duodécimo:</strong> repasses mensais da Prefeitura à Câmara publicados no endereço indicado pela Casa, conferidos em 22/12/2026 — tabela abaixo. Duodécimo repassado não é despesa da Câmara.</li>
 </ul>
-<h4 id="duodecimo" style="margin:24px 0 6px;font-size:19px">Duodécimo: quanto a Prefeitura repassou à Câmara</h4>
-<p>Fonte: <a href="https://camarasb.leimunicipal.com/contas/receitas" target="_blank" rel="noopener">receitas/repasse de duodécimo no endereço indicado pela Câmara ↗</a>, conferido em 22 de dezembro de 2026.</p>
-<div style="overflow-x:auto"><table>
+<div class="tablecard">
+<h4 id="duodecimo">Duodécimo: quanto a Prefeitura repassou à Câmara</h4>
+<p class="fonte">Fonte: <a href="https://camarasb.leimunicipal.com/contas/receitas" target="_blank" rel="noopener">receitas/repasse de duodécimo no endereço indicado pela Câmara ↗</a>, conferido em 22 de dezembro de 2026.</p>
+<div class="tablewrap"><table>
 <thead><tr><th>Período</th><th>Valor publicado</th><th>Observação</th></tr></thead>
 <tbody>
-<tr><td>Jan–fev/2025</td><td>R$ 700.000,00 por mês</td><td></td></tr>
-<tr><td>Mar/2025</td><td>R$ 800.000,00</td><td></td></tr>
-<tr><td>Abr–jul/2025</td><td>entre R$ 799.107,39 e R$ 799.107,90 por mês</td><td>Valores mensais nessa faixa.</td></tr>
-<tr><td>Ago/2025</td><td>—</td><td>Link quebrado: a página do arquivo retorna “Página não encontrada”.</td></tr>
-<tr><td>Set–out/2025</td><td>—</td><td>Os links abrem devoluções de R$ 100.000,00 cada à Prefeitura, não o repasse do mês.</td></tr>
-<tr><td>Nov/2025</td><td>R$ 799.107,90</td><td></td></tr>
-<tr><td>Dez/2025</td><td>R$ 197.318,61 + R$ 799.107,87</td><td>Dois registros no mês.</td></tr>
-<tr><td>Jan/2026</td><td>R$ 800.000,00</td><td></td></tr>
-<tr><td>Fev/2026</td><td>R$ 900.000,00</td><td></td></tr>
-<tr><td>Mar–nov/2026</td><td>R$ 921.843,94 por mês</td><td>Mais um repasse extra de R$ 143.687,87 em 08/07/2026.</td></tr>
-<tr><td>Dez/2026</td><td>—</td><td>Ainda ausente na conferência de 22/12/2026.</td></tr>
+<tr><td>Jan–fev/2025</td><td class="valor">R$ 700.000,00 por mês</td><td></td></tr>
+<tr><td>Mar/2025</td><td class="valor">R$ 800.000,00</td><td></td></tr>
+<tr><td>Abr–jul/2025</td><td class="valor">entre R$ 799.107,39 e R$ 799.107,90 por mês</td><td>Valores mensais nessa faixa.</td></tr>
+<tr><td>Ago/2025</td><td class="valor">—</td><td>Link quebrado: a página do arquivo retorna “Página não encontrada”.</td></tr>
+<tr><td>Set–out/2025</td><td class="valor">—</td><td>Os links abrem devoluções de R$ 100.000,00 cada à Prefeitura, não o repasse do mês.</td></tr>
+<tr><td>Nov/2025</td><td class="valor">R$ 799.107,90</td><td></td></tr>
+<tr><td>Dez/2025</td><td class="valor">R$ 197.318,61 + R$ 799.107,87</td><td>Dois registros no mês.</td></tr>
+<tr><td>Jan/2026</td><td class="valor">R$ 800.000,00</td><td></td></tr>
+<tr><td>Fev/2026</td><td class="valor">R$ 900.000,00</td><td></td></tr>
+<tr><td>Mar–nov/2026</td><td class="valor">R$ 921.843,94 por mês</td><td>Mais um repasse extra de R$ 143.687,87 em 08/07/2026.</td></tr>
+<tr><td>Dez/2026</td><td class="valor">—</td><td>Ainda ausente na conferência de 22/12/2026.</td></tr>
 </tbody></table></div>
 <p class="note">Somando os meses publicados de 2026 (janeiro a novembro, com o repasse extra de julho), são R$ 10.140.283,33 — soma nossa. Em 2025 não somamos: agosto está com link quebrado e setembro/outubro abrem devoluções.</p>
+</div>
 <h4 style="margin:24px 0 6px;font-size:19px">Despesa com pessoal</h4>
 <p>O total gasto com pessoal consta do Relatório de Gestão Fiscal da Câmara. A tabela por quadrimestre está <a href="#despesa-pessoal">junto à seção dos funcionários, nesta seção</a>.</p>
 <h3 class="sec">Fontes e método</h3>
@@ -499,15 +517,15 @@ h2[id],h4[id]{scroll-margin-top:96px}
 <div class="stat"><b>6%</b><span>limite máximo permitido pela lei para a Câmara</span></div>
 <div class="stat"><b>64 + 15</b><span>64 servidores identificados (62 na lista conferida em 22/12/2026: 41 comissionados e 21 efetivos; 1 nomeação no Diário Oficial fora dessa lista e 1 assessor informado à redação sem ato localizado, vínculos não publicados) e 15 vereadores</span></div>
 </div>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px">
-<thead><tr><th style="border-bottom:1px solid #eef1f4;padding:9px 8px;text-align:left">Quadrimestre</th><th style="border-bottom:1px solid #eef1f4;padding:9px 8px;text-align:left">Despesa total com pessoal</th><th style="border-bottom:1px solid #eef1f4;padding:9px 8px;text-align:left">% da receita corrente líquida</th><th style="border-bottom:1px solid #eef1f4;padding:9px 8px;text-align:left">Publicação</th></tr></thead>
+<div class="tablecard"><div class="tablewrap"><table>
+<thead><tr><th>Quadrimestre</th><th>Despesa total com pessoal</th><th>% da receita corrente líquida</th><th>Publicação</th></tr></thead>
 <tbody>
-<tr><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">1º quadrimestre de 2025 (jan–abr)</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">—</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">—</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">Relatório não localizado no endereço conferido.</td></tr>
-<tr><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">2º quadrimestre de 2025 (mai–ago)</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">R$ 6.138.431,79</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">1,96%</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">RGF publicado no endereço indicado pela Câmara.</td></tr>
-<tr><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">3º quadrimestre de 2025 (set–dez)</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">R$ 6.587.733,43</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">1,93%</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">Diário Oficial de 28/01/2026. Na tabela oficial, este e o anterior aparecem rotulados os dois como “2º Quadrimestre”.</td></tr>
-<tr><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">1º quadrimestre de 2026 (jan–abr)</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">R$ 7.063.987,62</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">1,88%</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">Diário Oficial de 29/05/2026.</td></tr>
-<tr><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">2º quadrimestre de 2026 (mai–ago)</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">—</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">—</td><td style="border-bottom:1px solid #eef1f4;padding:9px 8px">Ainda não publicado na conferência de 22/12/2026.</td></tr>
-</tbody></table></div>
+<tr><td>1º quadrimestre de 2025 (jan–abr)</td><td class="valor">—</td><td class="valor">—</td><td>Relatório não localizado no endereço conferido.</td></tr>
+<tr><td>2º quadrimestre de 2025 (mai–ago)</td><td class="valor">R$ 6.138.431,79</td><td class="valor">1,96%</td><td>RGF publicado no endereço indicado pela Câmara.</td></tr>
+<tr><td>3º quadrimestre de 2025 (set–dez)</td><td class="valor">R$ 6.587.733,43</td><td class="valor">1,93%</td><td>Diário Oficial de 28/01/2026. Na tabela oficial, este e o anterior aparecem rotulados os dois como “2º Quadrimestre”.</td></tr>
+<tr><td>1º quadrimestre de 2026 (jan–abr)</td><td class="valor">R$ 7.063.987,62</td><td class="valor">1,88%</td><td>Diário Oficial de 29/05/2026.</td></tr>
+<tr><td>2º quadrimestre de 2026 (mai–ago)</td><td class="valor">—</td><td class="valor">—</td><td>Ainda não publicado na conferência de 22/12/2026.</td></tr>
+</tbody></table></div></div>
 <p class="note">Fonte: <a href="https://camarasb.leimunicipal.com/contas/relatorios-fiscais" target="_blank" rel="noopener">relatórios fiscais no endereço indicado pela Câmara ↗</a>, conferido em 22 de dezembro de 2026. Também não há RREO publicado desde 2022 nesse endereço.</p>
 <p>O total não abre por pessoa. A folha com nome, cargo e remuneração de vereadores e servidores <strong>não é publicada</strong> — foi pedida à Câmara em 22 de dezembro de 2026, com base na Lei de Acesso à Informação, e a resposta segue pendente. O subsídio de cada vereador, estimado a partir da lei, é de R$ 14.502,41 por mês desde janeiro de 2026 (Lei nº 1.894/2026). Quem são os funcionários está na seção seguinte.</p>
 
