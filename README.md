@@ -27,7 +27,7 @@ Cada proposição exibida linka a publicação oficial de onde foi coletada.
 
 ## Como atualizar
 
-- `index.html` é a página publicada pelo GitHub Pages a partir da branch `main`.
+- Páginas publicadas pelo GitHub Pages a partir da branch `main`, uma por seção: `index.html` (início), `vereadores.html`, `termometro.html`, `dinheiro.html`, `diarias.html`, `funcionarios.html` (funcionários + organograma) e `transparencia.html`. Âncoras antigas da página única (ex.: `/#termometro`) redirecionam para a página correspondente.
 - A verificação de pautas novas da Câmara é diária; coleta incompleta ou estranha não republica o site: fica a última versão boa no ar.
 
 ## Achou um erro?
