@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-23",
+ "paginas": {
+  "index.html": {
+   "bytes": 1190669,
+   "sha256": "21eef849d4d5284856b77498b76d55d93c40a474bab24bdee6a1039aafd113ec"
+  },
+  "vereadores.html": {
+   "bytes": 1182722,
+   "sha256": "64d1ae3a538c6809cca4799f20c396e12b38457e54cc3f686963b8e18652e33c"
+  },
+  "termometro.html": {
+   "bytes": 1182005,
+   "sha256": "1451301faedaf609b88ced02c4d9cc4e9de4ea94081d1650f149632023c8c29d"
+  },
+  "dinheiro.html": {
+   "bytes": 1202456,
+   "sha256": "8879363cc381c4adee3120d39cd87e7ca81c63926352fbdb9343eb0efadb75ef"
+  },
+  "diarias.html": {
+   "bytes": 1182577,
+   "sha256": "ddccacda97b67b6deda9c7d45fff299239372a913913f8874d8b2da41c858dc0"
+  },
+  "funcionarios.html": {
+   "bytes": 1216952,
+   "sha256": "702b49c353bacfcd0f8d188c686da2519a81787dd1fe9b9e6fea4af16077e6ed"
+  },
+  "transparencia.html": {
+   "bytes": 1194941,
+   "sha256": "35046f4f98cf7f3c8905f26e82ee4e252378999316cf0a7e4a7c6b839aebc885"
+  }
+ },
+ "organograma_caixinhas": 66,
+ "organograma_com_ocupante": 52,
+ "fora_do_organograma": 23
+}
