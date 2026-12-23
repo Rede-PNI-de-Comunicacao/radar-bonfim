@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "Fabiana Martins Da Silva vinculada à vereadora Sarah do Niltão conforme informação da Câmara em 23/12/2026, com divergência da lista oficial declarada; ato de nomeação/transferência ainda não localizado",
+ "paginas": {
+  "index.html": {
+   "bytes": 1191784,
+   "sha256": "ce8c38ea25a98b421f068e1bb840989ffdf00f5cbe03b37a3d45b71344c1b726"
+  },
+  "vereadores.html": {
+   "bytes": 1183837,
+   "sha256": "45340aa485f86963ba9240d2431b40b009cac5a31f1470f674ded6ad0a2b4c22"
+  },
+  "termometro.html": {
+   "bytes": 1183120,
+   "sha256": "f6823035e66cdc5726c34ab790793a225e6549948f74ee5ae19fec85d0937cbb"
+  },
+  "dinheiro.html": {
+   "bytes": 1203571,
+   "sha256": "793e5a03a2966c6acebc3fe0b9a1e7f09c2620811766e79a780a8697314ce592"
+  },
+  "diarias.html": {
+   "bytes": 1183692,
+   "sha256": "9198eca033c4a28e9d6e21735b23be081ba0b8ec8c81f29aaaa463f9d98ea821"
+  },
+  "funcionarios.html": {
+   "bytes": 1218868,
+   "sha256": "71f66a00e03e9da6bc8b3906e2b35d42cb3635c5e7a674319b227fb22126dc81"
+  },
+  "transparencia.html": {
+   "bytes": 1196056,
+   "sha256": "10f0285403dafea7ba1acf9535b0cad2c2878f8f58bf5a8e5c77ba40bdc3d580"
+  }
+ },
+ "assessores_ex_vereadores_ainda_na_lista": 1,
+ "assessores_sem_gabinete_publicado": 9
+}
