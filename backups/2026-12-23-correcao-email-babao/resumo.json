@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "Correção da grafia do e-mail do vereador Babão para gabinetevereadorbabao@gmail.com em todas as páginas (cartão do vereador e popup Cobre uma resposta), a pedido da redação; fonte mantida: lista de contatos enviada pela Câmara em 23/12/2026.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1200721,
+   "sha256": "53933579b2b5beacd0fff558500c4d5ecb6f9fcf9bbec9c608caf634e3d6fd78"
+  },
+  "vereadores.html": {
+   "bytes": 1195824,
+   "sha256": "8ab273dfc207f22185a72bbd696c8b27cbf4078323c3f01c754df1f9c0a84f91"
+  },
+  "termometro.html": {
+   "bytes": 1190767,
+   "sha256": "6ba4fe3f56b3fcc60d7d14022d5657ebd139729716caa9129c773a5b5ab4aaf3"
+  },
+  "dinheiro.html": {
+   "bytes": 1212202,
+   "sha256": "bb0a93ca68a7f89f73ff56530263025f2169509fcc9e53e27bd733bef60ea473"
+  },
+  "diarias.html": {
+   "bytes": 1198741,
+   "sha256": "3456457c80537e151f9421bf1dd12e1106852c74dcddca382840d1c03e22a47e"
+  },
+  "funcionarios.html": {
+   "bytes": 1229807,
+   "sha256": "3085a6ce31959f693c09b2dfac4a9fe33e48cb250c16a18c9ef4d2232bdc7862"
+  },
+  "transparencia.html": {
+   "bytes": 1204597,
+   "sha256": "90796c7e3f1443ead9c0c4e46708f28b5851d3efcc858006c7b0a867f1bd69aa"
+  },
+  "leis.html": {
+   "bytes": 544931,
+   "sha256": "6e0cdacb126347488b29bf09cdf87e9abac845b3ed4224df823c2b054db83be4"
+  }
+ }
+}
