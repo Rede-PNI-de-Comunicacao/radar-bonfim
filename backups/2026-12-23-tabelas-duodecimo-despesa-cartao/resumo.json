@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "Ajuste visual pedido pelo Andre em 23/12/2026: tabelas do Duodécimo e da Despesa com pessoal em dinheiro.html dentro de cartões com cantos arredondados, cabeçalhos alinhados, linhas separadas, valores sem quebra e rolagem horizontal contida no celular; menu do rodapé das 7 páginas em cartão arredondado, colunas equilibradas e empilhamento no celular. Nenhum valor, observação, lacuna declarada, fonte, link ou texto do rodapé foi alterado.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1200198,
+   "sha256": "7201f7bd23bd021b9aed047e4971eeaad81dc93bdd6142d9abd742889c6aefcd"
+  },
+  "vereadores.html": {
+   "bytes": 1191273,
+   "sha256": "02c24d1def2b255c8ba81053b65ce0fef2ffae21ee9cd7c5fcad745b8307e5f5"
+  },
+  "termometro.html": {
+   "bytes": 1190556,
+   "sha256": "d321b2ffd62a0619852b89c33274c2314a4898cf05821cfa3fc9d06edb25b5cb"
+  },
+  "dinheiro.html": {
+   "bytes": 1211450,
+   "sha256": "328030f432d96c6391680eb897d82c57a57fde6931d99d9f721c514d26da04fc"
+  },
+  "diarias.html": {
+   "bytes": 1191128,
+   "sha256": "82c404220ad20349f5582967e4ef0c4cff2f7d70780895fdbb3404b3bc41bc5a"
+  },
+  "funcionarios.html": {
+   "bytes": 1229486,
+   "sha256": "b847cc751c27d88d08030ba296e82ddd95e3d5e755b27580f3e9d4a3560c5972"
+  },
+  "transparencia.html": {
+   "bytes": 1203651,
+   "sha256": "be177bee6650322261abe85897d0fe86e2e01b9b41ea2692c7166dd2f8802384"
+  }
+ }
+}
