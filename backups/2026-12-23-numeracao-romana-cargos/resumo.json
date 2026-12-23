@@ -1,0 +1,22 @@
+{
+ "backup_data": "2026-12-23",
+ "copia": "2026-12-23-numeracao-romana-cargos",
+ "copia_gerada_em": "2026-12-23T08:34:00-03:00",
+ "pagina": "https://fiscaliza.portaldopiemonte.com/",
+ "ultima_conferencia_na_pagina": "2026-12-23T08:34:00-03:00",
+ "contagens": {
+  "proposicoes": 696,
+  "licitacoes_procedimentos": 356,
+  "contratos_registros": 44,
+  "contratos_unicos": 39,
+  "aditivos": 19,
+  "termometro_cartoes": 15,
+  "termometro_com_percentual": 6
+ },
+ "mudanca": "Numeração romana dos cargos em maiúscula (Assessor Parlamentar II) na seção Funcionários, nos cartões dos vereadores e nos dados; selo de última conferência atualizado. Inclui a publicação pendente do Termômetro diário de 23/12/2026 e da conferência de terça à noite de 22/12/2026.",
+ "privacidade": "Sem textos de comentários, sem autores de comentários, sem dados pessoais. Do Termômetro, só agregados e posts-fonte.",
+ "index_html_bytes": 1232220,
+ "index_html_sha256": "beaac46c1c6e299e7603109d43e490da8346386f5c1aab1ff845444e0027fccd",
+ "sha256_index_html": "beaac46c1c6e299e7603109d43e490da8346386f5c1aab1ff845444e0027fccd",
+ "sha256_index": "fdb4a0b3fe2fc13e76cab9eaaf4aa755ba1228d963697354d649cde1c55b07f9"
+}

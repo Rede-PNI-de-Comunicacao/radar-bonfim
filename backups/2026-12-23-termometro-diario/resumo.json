@@ -1,0 +1,21 @@
+{
+ "backup_data": "2026-12-23",
+ "copia": "2026-12-23-termometro-diario",
+ "copia_gerada_em": "2026-12-23T08:02:15-03:00",
+ "pagina": "https://fiscaliza.portaldopiemonte.com/",
+ "ultima_conferencia_na_pagina": "2026-12-23T08:02:15-03:00",
+ "contagens": {
+  "proposicoes": 696,
+  "licitacoes_procedimentos": 356,
+  "contratos_registros": 44,
+  "contratos_unicos": 39,
+  "aditivos": 19,
+  "termometro_cartoes": 15,
+  "termometro_com_percentual": 6
+ },
+ "mudanca": "Termômetro das redes diário às 8h: conferência de 23/12/2026, posts novos da retrospectiva do @namidiabahianews (Weslen/Idailton, Ary/Cleiton, Serjão/Socorro/Robson) e comentários novos no post Helson/Babão, lidos e classificados; selo de última conferência atualizado (inclui a conferência de terça à noite de 22/12, que não tinha sido publicada).",
+ "privacidade": "Sem textos de comentários, sem autores de comentários, sem dados pessoais. Do Termômetro, só agregados e posts-fonte.",
+ "index_html_bytes": 1232220,
+ "index_html_sha256": "beaac46c1c6e299e7603109d43e490da8346386f5c1aab1ff845444e0027fccd",
+ "sha256_index_html": "beaac46c1c6e299e7603109d43e490da8346386f5c1aab1ff845444e0027fccd"
+}
