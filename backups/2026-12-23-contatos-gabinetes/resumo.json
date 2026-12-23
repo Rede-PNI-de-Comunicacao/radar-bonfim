@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "Contatos dos gabinetes atualizados com a lista enviada pela Câmara em 23/12/2026 após a cobrança: e-mail e telefone/WhatsApp de 14 dos 15 vereadores em exercício nos cartões e no popup Cobre uma resposta (botão WhatsApp do gabinete); Serjão não consta na lista enviada.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1200640,
+   "sha256": "8f0eea084c473e003bd8b78f81e2134ef07559eb168dca56ad919b40309dee1d"
+  },
+  "vereadores.html": {
+   "bytes": 1195677,
+   "sha256": "837c97282a1f868a8f32a93c71f8c3622f990ecb257d88855b81336a0f36360b"
+  },
+  "termometro.html": {
+   "bytes": 1190686,
+   "sha256": "688f2eebad1f3d04265a66f494b5873c129cabc07bdae54b5de8939714d2eb65"
+  },
+  "dinheiro.html": {
+   "bytes": 1212121,
+   "sha256": "3b30b7f2cd96def9cd592d45b2501d1cca57aa84279a9325e62f60c3cdbf293d"
+  },
+  "diarias.html": {
+   "bytes": 1198660,
+   "sha256": "ca8b952f739074bd98cede17ff3ebbb01c6da467e553dae8203297273b0309e3"
+  },
+  "funcionarios.html": {
+   "bytes": 1229726,
+   "sha256": "a19923dea027d28bd8f888520d08802e9d540369c1691359d9fbdd8a81b9ed48"
+  },
+  "transparencia.html": {
+   "bytes": 1204516,
+   "sha256": "9708706116aef8133e5f7fc9654c4399a481fd72cb0ec307f4e58becc6282c34"
+  },
+  "leis.html": {
+   "bytes": 544931,
+   "sha256": "6e0cdacb126347488b29bf09cdf87e9abac845b3ed4224df823c2b054db83be4"
+  }
+ }
+}
