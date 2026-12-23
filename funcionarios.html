@@ -852,9 +852,10 @@ q.addEventListener('input',function(){state.q=q.value.trim();state.classe=null;s
  document.getElementById('chips').appendChild(b);
 });
 /* problema que nao some: ruas repetidas calculadas dos itens + popup de cobranca */
-/* Contatos dos gabinetes: documento de contatos da Camara recebido em 23/12/2026 apos cobranca.
-   14 dos 15 vereadores em exercicio constam na lista; Serjao nao consta.
-   Telefone e e-mail transcritos como a Camara apresentou, exceto a grafia do e-mail de Babao, corrigida a pedido da redacao em 23/12/2026. */
+/* Contatos dos gabinetes: documento de contatos da Camara recebido em 23/12/2026 apos cobranca,
+   com 14 dos 15 vereadores em exercicio. O e-mail de Serjao foi informado a redacao em 23/12/2026;
+   telefone/WhatsApp dele nao informado. Telefone e e-mail transcritos como a Camara apresentou,
+   exceto a grafia do e-mail de Babao, corrigida a pedido da redacao em 23/12/2026. */
 var CONTATOS={
  'Ary Urbano':{email:'gabinetearyurbano@gmail.com',tel:'(74) 99932-8110',wa:'5574999328110'},
  'Anna Bonfim':{email:'casaperolaofc@gmail.com',tel:'(74) 98115-2584',wa:'5574981152584'},
@@ -869,7 +870,8 @@ var CONTATOS={
  'Rê do Sindicato':{email:'redosindicatocorreria@gmail.com',tel:'(74) 98116-6197',wa:'5574981166197'},
  'Robson Bezerra':{email:'robsonsantana77777@gmail.com',tel:'(74) 99901-9296',wa:'5574999019296'},
  'Sarah Daniela':{email:'gabinetesarahdoniltao@gmail.com',tel:'(74) 99197-4999',wa:'5574991974999'},
- 'Weslen Aquino':{email:'gabineteweslenaquino@gmail.com',tel:'(74) 99118-4746',wa:'5574991184746'}
+ 'Weslen Aquino':{email:'gabineteweslenaquino@gmail.com',tel:'(74) 99118-4746',wa:'5574991184746'},
+ 'Serjão':{email:'gabinetedoserjao@gmail.com',fonte:'redacao'}
 };
 var NOMES={'Sarah Daniela':'Sarah do Niltão','Cleber Nilton (Babão)':'Babão','Otávio Xisto (Tavinho)':'Tavinho','Robson Bezerra':'Robson Santana'};
 function nomeV(a){return NOMES[a]||a;}
@@ -958,7 +960,7 @@ function nomeV(a){return NOMES[a]||a;}
     mail.classList.add('disabled');mail.setAttribute('aria-disabled','true');mail.href='#';
    }
    if(c){
-    linha.innerHTML='Contato do gabinete informado pela Câmara em 23/12/2026: '
+    linha.innerHTML=(c.fonte==='redacao'?'Contato do gabinete informado à redação em 23/12/2026: ':'Contato do gabinete informado pela Câmara em 23/12/2026: ')
      +(c.email?'e-mail <a href="mailto:'+c.email+'">'+esc(c.email)+'</a>':'')
      +(c.email&&c.tel?' · ':'')
      +(c.tel?'telefone/WhatsApp <a href="https://wa.me/'+c.wa+'" target="_blank" rel="noopener">'+esc(c.tel)+'</a>':'')
@@ -1221,7 +1223,7 @@ function people(){
    +'<div class="pboxes"><div class="pbox"><b>R$ 14.502,41</b><span>salário por mês desde jan/2026 (estimativa pela Lei nº 1.894/2026)'+(inf.situacao?', enquanto no cargo':'')+'</span></div>'+votesBox+'</div>'
    +barra+rows
    +'<p class="just">Proposições de '+fmtDate(p.first)+' a '+fmtDate(p.last)+'.</p>'+nota+just+assBox
-   +(function(){var c=CONTATOS[p.name];if(inf.situacao)return '';if(!c)return '<div class="nopres"><strong>Contato do gabinete:</strong> não consta na lista de contatos enviada pela Câmara em 23/12/2026.</div>';return '<div class="nopres"><strong>Contato do gabinete</strong> <small>(informado pela Câmara em 23/12/2026)</small><br>E-mail: <a href="mailto:'+c.email+'">'+esc(c.email)+'</a><br>Telefone/WhatsApp: <a href="https://wa.me/'+c.wa+'" target="_blank" rel="noopener">'+esc(c.tel)+'</a></div>';})()
+   +(function(){var c=CONTATOS[p.name];if(inf.situacao)return '';if(!c)return '<div class="nopres"><strong>Contato do gabinete:</strong> não consta na lista de contatos enviada pela Câmara em 23/12/2026.</div>';return '<div class="nopres"><strong>Contato do gabinete</strong> <small>('+(c.fonte==='redacao'?'informado à redação em 23/12/2026':'informado pela Câmara em 23/12/2026')+')</small><br>E-mail: <a href="mailto:'+c.email+'">'+esc(c.email)+'</a>'+(c.tel?'<br>Telefone/WhatsApp: <a href="https://wa.me/'+c.wa+'" target="_blank" rel="noopener">'+esc(c.tel)+'</a>':'<br>Telefone/WhatsApp: não informado')+'</div>';})()
    +(inf.ficha?'<a class="ficha" href="'+inf.ficha+'" target="_blank" rel="noopener">Ficha oficial na Câmara, com foto ↗</a>':'')
    +'</div></article>';
  }).join('');
