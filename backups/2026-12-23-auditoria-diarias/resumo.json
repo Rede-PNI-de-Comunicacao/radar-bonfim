@@ -1,0 +1,169 @@
+{
+ "coleta": "2026-12-23",
+ "total": 507,
+ "relatorio_localizado": 507,
+ "relatorio_nao_localizado": 0,
+ "inconclusivos": 0,
+ "atestado_declaracao": 216,
+ "comprovante_gasto_localizado": 0,
+ "por_ano": {
+  "2025": {
+   "registros": 260,
+   "relatorio": 260,
+   "atestado": 135
+  },
+  "2026": {
+   "registros": 247,
+   "relatorio": 247,
+   "atestado": 81
+  }
+ },
+ "por_beneficiario": {
+  "Adewilson Roberto Nunes Da Silva": {
+   "registros": 99,
+   "relatorio": 99,
+   "atestado": 0,
+   "valor": 48367.65
+  },
+  "Hugu Franklin Cardoso Da Silva": {
+   "registros": 84,
+   "relatorio": 84,
+   "atestado": 0,
+   "valor": 32131.15
+  },
+  "Mateus Henrique Da Silva Martins": {
+   "registros": 63,
+   "relatorio": 63,
+   "atestado": 1,
+   "valor": 29765.28
+  },
+  "Otavio Xisto De Souza Junior": {
+   "registros": 22,
+   "relatorio": 22,
+   "atestado": 19,
+   "valor": 25282.4
+  },
+  "Cleiton Vieira Pinto": {
+   "registros": 24,
+   "relatorio": 24,
+   "atestado": 21,
+   "valor": 24650.0
+  },
+  "Sergio Antonio Pereira Dias": {
+   "registros": 28,
+   "relatorio": 28,
+   "atestado": 19,
+   "valor": 24482.4
+  },
+  "Cleber Nilton Lima": {
+   "registros": 20,
+   "relatorio": 20,
+   "atestado": 17,
+   "valor": 21970.0
+  },
+  "Idailton Jarle Santiago Do Nascimento": {
+   "registros": 19,
+   "relatorio": 19,
+   "atestado": 16,
+   "valor": 20810.0
+  },
+  "Robson Bezerra De Santana": {
+   "registros": 17,
+   "relatorio": 17,
+   "atestado": 15,
+   "valor": 18822.4
+  },
+  "Helson De Carvalho": {
+   "registros": 17,
+   "relatorio": 17,
+   "atestado": 8,
+   "valor": 15640.0
+  },
+  "Jeorge Carvalho Torres": {
+   "registros": 12,
+   "relatorio": 12,
+   "atestado": 10,
+   "valor": 13280.0
+  },
+  "Reinaldo Ferreira Santana": {
+   "registros": 11,
+   "relatorio": 11,
+   "atestado": 11,
+   "valor": 11140.0
+  },
+  "Weslen Tiago De Aquino": {
+   "registros": 13,
+   "relatorio": 13,
+   "atestado": 7,
+   "valor": 10765.0
+  },
+  "Joao Carlos Bernardes Pereira Junior": {
+   "registros": 11,
+   "relatorio": 11,
+   "atestado": 10,
+   "valor": 10140.0
+  },
+  "Joaquim Inacio De Sousa Neto": {
+   "registros": 10,
+   "relatorio": 10,
+   "atestado": 10,
+   "valor": 9800.0
+  },
+  "Ary Urbano Da Costa": {
+   "registros": 13,
+   "relatorio": 13,
+   "atestado": 11,
+   "valor": 9450.0
+  },
+  "Ana Claudia Nezio Bonfim": {
+   "registros": 9,
+   "relatorio": 9,
+   "atestado": 9,
+   "valor": 7940.0
+  },
+  "Mailson Santos De Oliveira": {
+   "registros": 15,
+   "relatorio": 15,
+   "atestado": 14,
+   "valor": 7435.35
+  },
+  "Sarah Daniela Do Nascimento Feitosa": {
+   "registros": 7,
+   "relatorio": 7,
+   "atestado": 5,
+   "valor": 4845.0
+  },
+  "Devid Siqueira Silva": {
+   "registros": 5,
+   "relatorio": 5,
+   "atestado": 5,
+   "valor": 3006.14
+  },
+  "Arinaldo Urbano Da Costa": {
+   "registros": 3,
+   "relatorio": 3,
+   "atestado": 3,
+   "valor": 2695.0
+  },
+  "Maria Do Socorro De Andrade": {
+   "registros": 2,
+   "relatorio": 2,
+   "atestado": 2,
+   "valor": 1960.0
+  },
+  "Emerson Darlan Costa Santos": {
+   "registros": 2,
+   "relatorio": 2,
+   "atestado": 2,
+   "valor": 1160.0
+  },
+  "Sarah Andrade Nascimento": {
+   "registros": 1,
+   "relatorio": 1,
+   "atestado": 1,
+   "valor": 980.0
+  }
+ },
+ "metodo": "PDF de cada processo baixado do documento oficial linkado; texto extraido e conferencia visual dos 26 casos em que o OCR embutido nao leu o formulario.",
+ "base_legal": "Lei Municipal 1.454/2018 citada nos relatorios, texto completo nao localizado nos enderecos oficiais conferidos em 23/12/2026; valores Anexo Unico atualizados Lei 1.751/2024 DO 05/04/2024; LAI 12.527/2011 art 8; LC 131/2009."
+}
