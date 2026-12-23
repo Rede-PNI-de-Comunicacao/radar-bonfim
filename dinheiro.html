@@ -728,12 +728,24 @@ q.addEventListener('input',function(){state.q=q.value.trim();state.classe=null;s
  document.getElementById('chips').appendChild(b);
 });
 /* problema que nao some: ruas repetidas calculadas dos itens + popup de cobranca */
-/* Contatos oficiais publicados nas fichas da Camara (coleta 21/12/2026).
-   Quem nao esta aqui nao tem e-mail/telefone de gabinete publicado na ficha oficial. */
+/* Contatos dos gabinetes: documento de contatos da Camara recebido em 23/12/2026 apos cobranca.
+   14 dos 15 vereadores em exercicio constam na lista; Serjao nao consta.
+   Telefone e e-mail transcritos como a Camara apresentou. */
 var CONTATOS={
- 'Cleiton Vieira':{email:'vereadorcleitonvieira25@gmail.com',tel:'(74) 99140-4069',telLabel:'celular da assessoria',fonte:'https://www.camarasenhordobonfim.ba.gov.br/2022/09/28/cleiton-vieira/'},
- 'Biro Biro':{email:'jocabiro@hotmail.com',tel:'(74) 99131-8988',telLabel:'telefone publicado na ficha',fonte:'https://www.camarasenhordobonfim.ba.gov.br/2022/09/29/biro-biro/'},
- 'Jeorge Catatau':{email:'jeorgecravalho@hotmail.com',tel:'(74) 99135-2603',telLabel:'telefone publicado na ficha',fonte:'https://www.camarasenhordobonfim.ba.gov.br/2022/09/28/jeorge-carvalho-2/'}
+ 'Ary Urbano':{email:'gabinetearyurbano@gmail.com',tel:'(74) 99932-8110',wa:'5574999328110'},
+ 'Anna Bonfim':{email:'casaperolaofc@gmail.com',tel:'(74) 98115-2584',wa:'5574981152584'},
+ 'Cleber Nilton (Babão)':{email:'gabientevereadorbabao@gmail.com',tel:'(74) 99121-4191',wa:'5574991214191'},
+ 'Cleiton Vieira':{email:'vereadorcleitonvieira25@gmail.com',tel:'(74) 99121-8382',wa:'5574991218382'},
+ 'Helson de Carvalho':{email:'gabinetehelson@gmail.com',tel:'(74) 99944-3815',wa:'5574999443815'},
+ 'Idailton Galeguinho':{email:'gabineteidailton@gmail.com',tel:'(74) 99117-7675',wa:'5574991177675'},
+ 'Biro Biro':{email:'jocabiro@hotmail.com',tel:'(74) 99131-8988',wa:'5574991318988'},
+ 'Josemário Rocha':{email:'gabinetedomarinho@gmail.com',tel:'(74) 99110-4874',wa:'5574991104874'},
+ 'Socorro do Pelé':{email:'socorrodopele2020@gmail.com',tel:'(74) 99110-3026',wa:'5574991103026'},
+ 'Otávio Xisto (Tavinho)':{email:'gabinetevereadortavinhopera@gmail.com',tel:'(74) 99956-7575',wa:'5574999567575'},
+ 'Rê do Sindicato':{email:'redosindicatocorreria@gmail.com',tel:'(74) 98116-6197',wa:'5574981166197'},
+ 'Robson Bezerra':{email:'robsonsantana77777@gmail.com',tel:'(74) 99901-9296',wa:'5574999019296'},
+ 'Sarah Daniela':{email:'gabinetesarahdoniltao@gmail.com',tel:'(74) 99197-4999',wa:'5574991974999'},
+ 'Weslen Aquino':{email:'gabineteweslenaquino@gmail.com',tel:'(74) 99118-4746',wa:'5574991184746'}
 };
 var NOMES={'Sarah Daniela':'Sarah do Niltão','Cleber Nilton (Babão)':'Babão','Otávio Xisto (Tavinho)':'Tavinho','Robson Bezerra':'Robson Santana'};
 function nomeV(a){return NOMES[a]||a;}
@@ -794,6 +806,7 @@ function nomeV(a){return NOMES[a]||a;}
    +'<label for="cobreQuem">Para quem</label><select id="cobreQuem">'+opts+'</select>'
    +'<label for="cobreMsg">Mensagem</label><textarea id="cobreMsg"></textarea>'
    +'<div class="cobrebtns"><a class="cbtn cbtn-mail" id="cobreMail" href="#">Enviar por e-mail</a>'
+   +'<a class="cbtn cbtn-wa" id="cobreWaGab" href="#" target="_blank" rel="noopener">WhatsApp do gabinete</a>'
    +'<a class="cbtn cbtn-wa" id="cobreWa" href="#" target="_blank" rel="noopener">Mandar no grupo do bairro</a>'
    +'<button class="cbtn" id="cobreCopy" type="button">Copiar mensagem</button></div>'
    +'<p class="contactline" id="cobreContato"></p></section>'
@@ -801,7 +814,7 @@ function nomeV(a){return NOMES[a]||a;}
    +sorted.map(pedidoHTML).join('');
   openPopup(esc(s.name),s.tema+' · pedido '+s.list.length+' vezes até agora'+(s.bairro?' · '+s.bairro:''),html);
   var sel=document.getElementById('cobreQuem'),ta=document.getElementById('cobreMsg'),
-      mail=document.getElementById('cobreMail'),wa=document.getElementById('cobreWa'),
+      mail=document.getElementById('cobreMail'),wa=document.getElementById('cobreWa'),wag=document.getElementById('cobreWaGab'),
       copy=document.getElementById('cobreCopy'),linha=document.getElementById('cobreContato');
   var editado=false;
   ta.addEventListener('input',function(){editado=true;atualizarBotoes();});
@@ -812,6 +825,8 @@ function nomeV(a){return NOMES[a]||a;}
   function atualizarBotoes(){
    var a=s.autores[+sel.value],c=CONTATOS[a.nome],txt=ta.value;
    wa.href='https://wa.me/?text='+encodeURIComponent(txt);
+   if(c&&c.wa){wag.classList.remove('disabled');wag.removeAttribute('aria-disabled');wag.href='https://wa.me/'+c.wa+'?text='+encodeURIComponent(txt);}
+   else{wag.classList.add('disabled');wag.setAttribute('aria-disabled','true');wag.href='#';}
    if(c&&c.email){
     mail.classList.remove('disabled');mail.removeAttribute('aria-disabled');
     mail.href='mailto:'+c.email+'?subject='+encodeURIComponent('Pedido de resposta: '+s.name+' ('+s.list.length+' pedidos na Câmara)')+'&body='+encodeURIComponent(txt);
@@ -819,13 +834,13 @@ function nomeV(a){return NOMES[a]||a;}
     mail.classList.add('disabled');mail.setAttribute('aria-disabled','true');mail.href='#';
    }
    if(c){
-    linha.innerHTML='Contato oficial publicado na ficha da Câmara: '
+    linha.innerHTML='Contato do gabinete informado pela Câmara em 23/12/2026: '
      +(c.email?'e-mail <a href="mailto:'+c.email+'">'+esc(c.email)+'</a>':'')
      +(c.email&&c.tel?' · ':'')
-     +(c.tel?esc(c.telLabel||'telefone')+' '+esc(c.tel):'')
-     +'. A Câmara não divulga WhatsApp deste gabinete.';
+     +(c.tel?'telefone/WhatsApp <a href="https://wa.me/'+c.wa+'" target="_blank" rel="noopener">'+esc(c.tel)+'</a>':'')
+     +'.';
    }else{
-    linha.textContent='A Câmara não divulga e-mail nem WhatsApp do gabinete de '+nomeV(a.nome)+' na ficha oficial. Dá para copiar a mensagem ou mandar no grupo do bairro.';
+    linha.textContent=nomeV(a.nome)+' não consta na lista de contatos enviada pela Câmara em 23/12/2026. Dá para copiar a mensagem ou mandar no grupo do bairro.';
    }
   }
   sel.addEventListener('change',function(){
@@ -1082,7 +1097,8 @@ function people(){
    +'<div class="pboxes"><div class="pbox"><b>R$ 14.502,41</b><span>salário por mês desde jan/2026 (estimativa pela Lei nº 1.894/2026)'+(inf.situacao?', enquanto no cargo':'')+'</span></div>'+votesBox+'</div>'
    +barra+rows
    +'<p class="just">Proposições de '+fmtDate(p.first)+' a '+fmtDate(p.last)+'.</p>'+nota+just+assBox
-   +(inf.ficha?'<a class="ficha" href="'+inf.ficha+'" target="_blank" rel="noopener">Ficha oficial na Câmara, com foto e contato ↗</a>':'')
+   +(function(){var c=CONTATOS[p.name];if(inf.situacao)return '';if(!c)return '<div class="nopres"><strong>Contato do gabinete:</strong> não consta na lista de contatos enviada pela Câmara em 23/12/2026.</div>';return '<div class="nopres"><strong>Contato do gabinete</strong> <small>(informado pela Câmara em 23/12/2026)</small><br>E-mail: <a href="mailto:'+c.email+'">'+esc(c.email)+'</a><br>Telefone/WhatsApp: <a href="https://wa.me/'+c.wa+'" target="_blank" rel="noopener">'+esc(c.tel)+'</a></div>';})()
+   +(inf.ficha?'<a class="ficha" href="'+inf.ficha+'" target="_blank" rel="noopener">Ficha oficial na Câmara, com foto ↗</a>':'')
    +'</div></article>';
  }).join('');
  Array.prototype.forEach.call(document.querySelectorAll('.prow'),function(el){
