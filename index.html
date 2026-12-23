@@ -303,6 +303,17 @@ h2[id],h4[id]{scroll-margin-top:96px}
  .topnav .tn-sub a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14.5px;text-align:left}
  .topnav .tn-sub a:hover{background:var(--soft);color:var(--accent)}
 }
+
+/* cartões Escolha por onde começar: 3x2 no desktop */
+.seccards{grid-template-columns:1fr;gap:14px;align-items:stretch}
+.seccard{position:relative;display:flex;flex-direction:column;height:100%;box-sizing:border-box;padding:22px 22px 44px;border-radius:16px;transition:border-color .18s,box-shadow .18s,transform .18s}
+.seccard b{font-size:21px;line-height:1.25;margin-bottom:8px}
+.seccard span{font-size:15px;line-height:1.55}
+.seccard .secnum{font-family:"Bricolage Grotesque","Public Sans",sans-serif;font-weight:800;font-size:30px;line-height:1;color:var(--accent);margin-bottom:10px}
+.seccard::after{content:"→";position:absolute;right:20px;bottom:14px;font-size:20px;font-weight:800;color:var(--accent)}
+.seccard:hover{box-shadow:0 10px 26px rgba(20,50,80,.12);transform:translateY(-2px)}
+@media(min-width:640px){.seccards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.seccards{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -374,12 +385,12 @@ h2[id],h4[id]{scroll-margin-top:96px}
 
 <h2>Escolha por onde começar</h2>
 <div class="seccards">
-<a class="seccard" href="vereadores.html"><b>Os 15 vereadores</b><span>696 proposições desde a posse, pedidos por bairro e o problema que não some. Toque e cobre uma resposta.</span></a>
-<a class="seccard" href="termometro.html"><b>Termômetro das redes</b><span>O clima nos comentários públicos do Instagram sobre cada vereador. Atualizado todo dia às 8h.</span></a>
-<a class="seccard" href="dinheiro.html"><b>Para onde vai o dinheiro</b><span>356 procedimentos, 39 contratos únicos, fornecedores, duodécimo e despesa com pessoal.</span></a>
-<a class="seccard" href="diarias.html"><b>Diárias</b><span>507 diárias em 2025 e 2026: quem viajou, para onde, por quê e quanto custou.</span></a>
-<a class="seccard" href="funcionarios.html"><b>Funcionários e organograma</b><span>63 servidores identificados, de quem cada assessor é assessor e quem ocupa cada cargo da estrutura.</span></a>
-<a class="seccard" href="transparencia.html"><b>Transparência</b><span>O que a Câmara publica, o que ainda falta e de onde vêm os números.</span></a>
+<a class="seccard" href="vereadores.html"><span class="secnum">696</span><b>Os 15 vereadores</b><span>696 proposições desde a posse, pedidos por bairro e o problema que não some. Toque e cobre uma resposta.</span></a>
+<a class="seccard" href="termometro.html"><span class="secnum">15</span><b>Termômetro das redes</b><span>O clima nos comentários públicos do Instagram sobre cada vereador. Atualizado todo dia às 8h.</span></a>
+<a class="seccard" href="dinheiro.html"><span class="secnum">39</span><b>Para onde vai o dinheiro</b><span>356 procedimentos, 39 contratos únicos, fornecedores, duodécimo e despesa com pessoal.</span></a>
+<a class="seccard" href="diarias.html"><span class="secnum">507</span><b>Diárias</b><span>507 diárias em 2025 e 2026: quem viajou, para onde, por quê e quanto custou.</span></a>
+<a class="seccard" href="funcionarios.html"><span class="secnum">63</span><b>Funcionários e organograma</b><span>63 servidores identificados, de quem cada assessor é assessor e quem ocupa cada cargo da estrutura.</span></a>
+<a class="seccard" href="transparencia.html"><span class="secnum">—</span><b>Transparência</b><span>O que a Câmara publica, o que ainda falta e de onde vêm os números.</span></a>
 </div><section class="indep" id="projeto" aria-label="Projeto independente">
 <span class="selo">Projeto independente</span>
 <h2>Sem dinheiro público. Mantido por você.</h2>
