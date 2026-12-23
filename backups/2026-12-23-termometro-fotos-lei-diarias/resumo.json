@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "Foto oficial redonda centralizada no topo dos 15 cartões do Termômetro; nota legal das Diárias mais precisa: texto completo da Lei nº 1.454/2018 não localizado nos endereços oficiais conferidos, sem afirmar exigência municipal de nota de hotel/alimentação/transporte.",
+ "paginas": {
+  "diarias.html": {
+   "bytes": 1196845,
+   "sha256": "744946e77d94881f1e33265c221f2fca20818ece632aded6edbd308deb857e6f"
+  },
+  "dinheiro.html": {
+   "bytes": 1210306,
+   "sha256": "c4d8a2827c6bd14fd9974ebd64f7b5e2a6e5ce409c876fac1b6dcefe84125ebb"
+  },
+  "funcionarios.html": {
+   "bytes": 1227911,
+   "sha256": "26f95959ace88b875a95776c3b34ef3e71cae66685b792708abd898235bee71b"
+  },
+  "index.html": {
+   "bytes": 1198825,
+   "sha256": "7e4e15d03e21c8a4ee541d2df671d593b1fe6abc0b024839aced6b4eb860233f"
+  },
+  "leis.html": {
+   "bytes": 544931,
+   "sha256": "6e0cdacb126347488b29bf09cdf87e9abac845b3ed4224df823c2b054db83be4"
+  },
+  "termometro.html": {
+   "bytes": 1188839,
+   "sha256": "5ebe7a67a9397a7d50ce90cc445f2d47f8ecdd0db0b8941b269e3448fd32ac59"
+  },
+  "transparencia.html": {
+   "bytes": 1202262,
+   "sha256": "285164c5fe715e95bb063458c32c7383ff16d2685276faac313a27f74f6fbd8a"
+  },
+  "vereadores.html": {
+   "bytes": 1193551,
+   "sha256": "9ff4f0b425f72d6db722ce5194bc9b8b631af0e585b58ed53fb871a6c482b75b"
+  }
+ }
+}
