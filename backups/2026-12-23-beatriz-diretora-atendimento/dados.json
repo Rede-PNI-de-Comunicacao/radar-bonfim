@@ -1,0 +1,1267 @@
+{
+ "coleta": "2026-12-23",
+ "estrutura": [
+  "index.html",
+  "vereadores.html",
+  "termometro.html",
+  "dinheiro.html",
+  "diarias.html",
+  "funcionarios.html",
+  "transparencia.html"
+ ],
+ "organograma": {
+  "caixinhas": 66,
+  "com_ocupante_localizado": 52,
+  "sem_ocupante_localizado": 14,
+  "cargos": [
+   {
+    "orgao": "Plenário / Mesa Diretora",
+    "cargo": "Presidente",
+    "tipo": "mesa",
+    "ocupantes": [],
+    "nota": "Ary Urbano"
+   },
+   {
+    "orgao": "Plenário / Mesa Diretora",
+    "cargo": "Vice-Presidente",
+    "tipo": "mesa",
+    "ocupantes": [],
+    "nota": "Biro Biro"
+   },
+   {
+    "orgao": "Plenário / Mesa Diretora",
+    "cargo": "Primeiro Secretário",
+    "tipo": "mesa",
+    "ocupantes": [],
+    "nota": "Robson Santana"
+   },
+   {
+    "orgao": "Plenário / Mesa Diretora",
+    "cargo": "Segundo Secretário",
+    "tipo": "mesa",
+    "ocupantes": [],
+    "nota": "Babão"
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Motorista",
+    "tipo": "efetivo",
+    "ocupantes": [
+     "Hugu Franklin Cardoso Da Silva"
+    ],
+    "nota": "Cargo na lista: Motorista (efetivo), departamento Frota."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Chefe de Gabinete da Presidência",
+    "tipo": "comissionado",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026. Há 1 “Chefe De Gabinete” na lista sem gabinete publicado (ver divergências)."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Adriano Dantas Da Silva Júnior"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Antônio Marcos Dos Santos"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Arquimedes Evangelista Da Silva Araújo"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Cefas Oliveira Dos Anjos"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Edmilson De Moura Oliveira"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Elaine Alves Da Silva Nascimento"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Guilherme Batista Miranda"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Matheus Reis Lima"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessora Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Nadjara Ribeiro Gomes"
+    ],
+    "nota": "Departamento publicado: Gabinete Da Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Stephanie Raissa Rodrigues Da Silva"
+    ],
+    "nota": "Departamento publicado: Gabinete Presidência."
+   },
+   {
+    "orgao": "Gabinete da Presidência",
+    "cargo": "Assessor Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Veruska Regane Nascimento Carvalho De Lima"
+    ],
+    "nota": "Departamento publicado: Assessora Presidência."
+   },
+   {
+    "orgao": "Diretoria Legislativa",
+    "cargo": "Diretor Legislativo",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Ricardo Miranda De Aquino"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Diretoria Legislativa",
+    "cargo": "Assessor das Comissões Permanentes",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Jadson Felipe De Souza Mangabeira"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Diretoria Legislativa",
+    "cargo": "Assessor das Comissões Permanentes",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Luiz Souza E Silva Neto"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Diretoria Legislativa",
+    "cargo": "Assessor das Comissões Permanentes",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Thauan Maia Kuhin"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Comunicação",
+    "cargo": "Assessor de Comunicação",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Cleber José Vieira"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Secretaria Geral",
+    "cargo": "Chefe de Secretaria Geral",
+    "tipo": "comissionado",
+    "ocupantes": [],
+    "nota": "Na lista oficial o cargo consta como “Diretor De Secretaria Geral”: Devid Siqueira Silva."
+   },
+   {
+    "orgao": "Secretaria Geral",
+    "cargo": "Motorista",
+    "tipo": "efetivo",
+    "ocupantes": [
+     "Hugu Franklin Cardoso Da Silva"
+    ],
+    "nota": "Mesmo servidor do Gabinete da Presidência/Frota na lista."
+   },
+   {
+    "orgao": "Secretaria Geral",
+    "cargo": "Copeiro",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Secretaria Geral",
+    "cargo": "Auxiliar Administrativo",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026. Há “Assistente Administrativo” na lista (ver divergências)."
+   },
+   {
+    "orgao": "Secretaria Geral",
+    "cargo": "Telefonista",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Assessoria Jurídica",
+    "cargo": "Assessoria Jurídica (contratados)",
+    "tipo": "contratado",
+    "ocupantes": [],
+    "nota": "Nenhum ocupante na lista de 62 servidores. Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Assessoria Jurídica",
+    "cargo": "Assessoria Jurídica ao Parlamentar (contratados)",
+    "tipo": "contratado",
+    "ocupantes": [],
+    "nota": "Nenhum ocupante na lista de 62 servidores. Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Diretor Administrativo",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Mailson Santos De Oliveira"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Secretária",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Agente Administrativo",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Auxiliar Administrativo",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Office-Boy",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Rúbia Vitor Duarte"
+    ],
+    "nota": "Na lista: “Office Girl”, efetiva, departamento Frota — vínculo e nome do cargo divergem do desenho."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Auxiliar de Contabilidade",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026. Contabilidade na lista tem diretora e coordenadora (ver divergências)."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Vigilante",
+    "tipo": "efetivo",
+    "ocupantes": [
+     "Edilson Gonçalves Soares"
+    ],
+    "nota": "Na lista: “Vigia” (efetivo), Vigilância."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Vigilante",
+    "tipo": "efetivo",
+    "ocupantes": [
+     "Laio Tarciso Santos Santana Reis"
+    ],
+    "nota": "Na lista: “Vigia” (efetivo), Vigilância."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Vigilante",
+    "tipo": "efetivo",
+    "ocupantes": [
+     "Moisés Odilon Neto"
+    ],
+    "nota": "Na lista: “Vigia” (efetivo), Vigilância."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Zelador",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026. Há 5 auxiliares de serviços gerais na lista (ver divergências)."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Assistente de Tecnologia da Informação",
+    "tipo": "efetivo",
+    "ocupantes": [
+     "Andrés Silva Francisco"
+    ],
+    "nota": "Na lista: “Auxiliar Da Tecnologia Da Informação” (efetivo), TI."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Chefe de Patrimônio",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Carina Batista Coelho Dos Santos"
+    ],
+    "nota": "Na lista: “Diretor De Patrimônio”, efetiva — vínculo e nome do cargo divergem do desenho."
+   },
+   {
+    "orgao": "Diretoria Administrativa / Departamento Administrativo",
+    "cargo": "Assessor de Patrimônio",
+    "tipo": "comissionado",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Departamento de Pessoal",
+    "cargo": "Coordenador de Departamento de Pessoal",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Fernanda Simões Rodrigues"
+    ],
+    "nota": "Na lista: “Diretora De Departamento Pessoal”, efetiva — vínculo e nome do cargo divergem do desenho."
+   },
+   {
+    "orgao": "Departamento de Pessoal",
+    "cargo": "Auxiliar Administrativo",
+    "tipo": "efetivo",
+    "ocupantes": [],
+    "nota": "Ocupante não localizado na lista oficial conferida em 23/12/2026."
+   },
+   {
+    "orgao": "Controle Interno",
+    "cargo": "Diretor de Controle Interno",
+    "tipo": "misto",
+    "ocupantes": [
+     "Carlos Adalto Moreira Da Silva"
+    ],
+    "nota": "Na lista: efetivo."
+   },
+   {
+    "orgao": "Controle Interno",
+    "cargo": "Assessor de Controle Interno",
+    "tipo": "misto",
+    "ocupantes": [
+     "Francisco De Assis Silva Neto"
+    ],
+    "nota": "Na lista: efetivo."
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Adriano Dantas Da Silva Júnior"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Antônio Marcos Dos Santos"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Arquimedes Evangelista Da Silva Araújo"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Cefas Oliveira Dos Anjos"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Edmilson De Moura Oliveira"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Elaine Alves Da Silva Nascimento"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Guilherme Batista Miranda"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Matheus Reis Lima"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessora Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Nadjara Ribeiro Gomes"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar II",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Stephanie Raissa Rodrigues Da Silva"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Ary Urbano",
+    "cargo": "Assessor Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Veruska Regane Nascimento Carvalho De Lima"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Biro Biro",
+    "cargo": "Assessor Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "André Luiz Da Silva Nascimento"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Robson Santana",
+    "cargo": "Assessora Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Maria Lidiane Evangelista De Carvalho"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Babão",
+    "cargo": "Assessor Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Beatriz Pereira De Oliveira"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Weslen Aquino",
+    "cargo": "Assessora Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Joana Clara Silva Santiago"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Helson de Carvalho",
+    "cargo": "Assessor Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Renata Passos Maia"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Cleiton Vieira",
+    "cargo": "Assesora Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Isabela Soares De Aráujo Palmeira"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Socorro do Pelé",
+    "cargo": "Assessor Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Meirevane De Araújo Viana Andrade"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Serjão",
+    "cargo": "Assessora Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Nayara Conceição De Souza Santos"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete de Vereador — Tavinho",
+    "cargo": "Assessora Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Meire Jaiane Cruz Da Silva"
+    ],
+    "nota": ""
+   },
+   {
+    "orgao": "Gabinete da vereadora Sarah do Niltão",
+    "cargo": "Assessor Parlamentar I",
+    "tipo": "comissionado",
+    "ocupantes": [
+     "Fabiana Martins Da Silva"
+    ],
+    "nota": "Na lista oficial conferida em 22/12/2026 constava no gabinete de Lúcia Cerqueira; em 23/12/2026 a Câmara informou que ela é assessora da vereadora Sarah do Niltão. Ato de nomeação/transferência ainda não localizado nas publicações oficiais — solicitado."
+   }
+  ],
+  "fora_do_organograma": [
+   {
+    "nome": "Adewilson Roberto Nunes Da Silva",
+    "cargo": "Coordenador De Frota",
+    "vinculo": "Comissionado",
+    "departamento": "Frota",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Amanda Da Silva Wanderley Ramos",
+    "cargo": "Assessora Parlamentar II",
+    "vinculo": "Comissionado",
+    "departamento": "Assessoria",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Antonina Da Silva Ribeiro",
+    "cargo": "Auxiliar De Serviços Gerais",
+    "vinculo": "Efetivo",
+    "departamento": "Serviços Gerais",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Bernadete Lourdes Dos Santos Neta",
+    "cargo": "Coordenadora Administrativa",
+    "vinculo": "Efetivo",
+    "departamento": "Administrativo",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Edineide Maria Dos Santos",
+    "cargo": "Assistente Administrativo",
+    "vinculo": "Efetivo",
+    "departamento": "Administrativo",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Edneuton Vieira De Sá",
+    "cargo": "Assessora Parlamentar II",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Franklin De Souza Silva",
+    "cargo": "Auxiliar De Serviços Gerais",
+    "vinculo": "Efetivo",
+    "departamento": "Serviços Gerais",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Graycielle Francisca Evangelista Da Silva",
+    "cargo": "Assessor Parlamentar II",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Julliana De Mendes Angelim Martins",
+    "cargo": "Diretora De Contabilidade",
+    "vinculo": "Comissionado",
+    "departamento": "Contabilidade",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Kassia Isabelly Lopes Da Silva",
+    "cargo": "Chefe De Gabinete",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Gabinete não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Kely Soares Oliveira",
+    "cargo": "Assessor Parlamentar II",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Luiza Amélia Mendes Agelim Dos Santos",
+    "cargo": "Assessora Parlamentar I",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Maria Do Socorro Borges De Almeida",
+    "cargo": "Assessora Parlamentar I",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Mateus Henrique Da Silva Martins",
+    "cargo": "Diretor De Frota",
+    "vinculo": "Efetivo",
+    "departamento": "Frota",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Rafael Davi Da Silva",
+    "cargo": "Auxiliar De Serviços Gerais",
+    "vinculo": "Efetivo",
+    "departamento": "Serviços Gerais",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Renata Da Silva Santana",
+    "cargo": "Assessora Parlamentar II",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Rita De Cássia Pereira De Jesus",
+    "cargo": "Assessora Parlamentar II",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Rita De Cássia Veras Rodrigues",
+    "cargo": "Auxiliar De Serviços Gerais",
+    "vinculo": "Efetivo",
+    "departamento": "Serviços Gerais",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Robério Tadeu Rodrigues Do Vale",
+    "cargo": "Diretor Do Setor De Apoio",
+    "vinculo": "Efetivo",
+    "departamento": "Diretoria",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Rosângela Carvalho Dos Reis",
+    "cargo": "Diretora De Atendimento",
+    "vinculo": "Efetivo",
+    "departamento": "Diretoria",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Saullo Da Silva Dias",
+    "cargo": "Assessor Parlamentar II",
+    "vinculo": "Comissionado",
+    "departamento": "",
+    "vinculo_vereador": "Vereador não localizado nas publicações oficiais"
+   },
+   {
+    "nome": "Soraia Santos Da Silva",
+    "cargo": "Coordenadora De Contabilidade",
+    "vinculo": "Efetivo",
+    "departamento": "Administrativo",
+    "vinculo_vereador": ""
+   },
+   {
+    "nome": "Vivian Jéssica De Souza Bastos",
+    "cargo": "Auxiliar De Serviços Gerais",
+    "vinculo": "Efetivo",
+    "departamento": "Serviços Gerais",
+    "vinculo_vereador": ""
+   }
+  ],
+  "fonte": "Estrutura reproduzida do organograma apresentado ao Fiscaliza; nomes da lista oficial de servidores em https://camarasb.leimunicipal.com/administrativo/servidores conferida em 22-23/12/2026. Mesma imagem não localizada no site oficial da Câmara na conferência de 23/12/2026."
+ },
+ "funcionarios": [
+  {
+   "nome": "Adewilson Roberto Nunes Da Silva",
+   "cargo": "Coordenador De Frota",
+   "vinculo": "Comissionado",
+   "departamento": "Frota",
+   "admissao": "01/02/2001"
+  },
+  {
+   "nome": "Adriano Dantas Da Silva Júnior",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "06/03/2025"
+  },
+  {
+   "nome": "Amanda Da Silva Wanderley Ramos",
+   "cargo": "Assessora Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Assessoria",
+   "admissao": "20/02/2025"
+  },
+  {
+   "nome": "André Luiz Da Silva Nascimento",
+   "cargo": "Assessor Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador João Carlos Bernardes",
+   "admissao": "03/07/2023"
+  },
+  {
+   "nome": "Andrés Silva Francisco",
+   "cargo": "Auxiliar Da Tecnologia Da Informação",
+   "vinculo": "Efetivo",
+   "departamento": "Ti",
+   "admissao": "02/08/2016"
+  },
+  {
+   "nome": "Antonina Da Silva Ribeiro",
+   "cargo": "Auxiliar De Serviços Gerais",
+   "vinculo": "Efetivo",
+   "departamento": "Serviços Gerais",
+   "admissao": "30/06/2016"
+  },
+  {
+   "nome": "Antônio Marcos Dos Santos",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "03/03/2020"
+  },
+  {
+   "nome": "Arquimedes Evangelista Da Silva Araújo",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "16/04/2025"
+  },
+  {
+   "nome": "Beatriz Pereira De Oliveira",
+   "cargo": "Assessor Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador Cléber Nilton (Babão)",
+   "admissao": "15/01/2021"
+  },
+  {
+   "nome": "Beatriz Souza de Carvalho Oliveira",
+   "cargo": "Diretora de Atendimento",
+   "vinculo": "Vínculo não publicado",
+   "departamento": "",
+   "admissao": "23/11/2026",
+   "ato_nomeacao": "Portaria nº 107/2026, de 23/11/2026, Diário Oficial do Legislativo, Ano XIV, nº 1712, p. 3",
+   "fonte": "Documento apresentado à redação em 23/12/2026; edição online não localizada na conferência",
+   "divergencia": "Não constava na lista oficial de 62 servidores conferida em 22/12/2026; nessa lista, Rosângela Carvalho dos Reis constava como Diretora de Atendimento, efetiva, departamento Diretoria. Vínculo, departamento e salário não constam no ato conferido."
+  },
+  {
+   "nome": "Bernadete Lourdes Dos Santos Neta",
+   "cargo": "Coordenadora Administrativa",
+   "vinculo": "Efetivo",
+   "departamento": "Administrativo",
+   "admissao": "06/08/2018"
+  },
+  {
+   "nome": "Carina Batista Coelho Dos Santos",
+   "cargo": "Diretor De Patrimônio",
+   "vinculo": "Efetivo",
+   "departamento": "Diretoria",
+   "admissao": "27/12/2016"
+  },
+  {
+   "nome": "Carlos Adalto Moreira Da Silva",
+   "cargo": "Diretor De Controle Interno",
+   "vinculo": "Efetivo",
+   "departamento": "Diretoria",
+   "admissao": "01/08/1996"
+  },
+  {
+   "nome": "Cefas Oliveira Dos Anjos",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "03/02/2025"
+  },
+  {
+   "nome": "Cleber José Vieira",
+   "cargo": "Assessor De Comunicação",
+   "vinculo": "Comissionado",
+   "departamento": "Assessoria",
+   "admissao": "14/02/2025"
+  },
+  {
+   "nome": "Daiane Freitas Batista",
+   "cargo": "Assessora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador Jeorge Catatau",
+   "admissao": "14/01/2025",
+   "nota": "Posição da Câmara em 23/12/2026: segundo o servidor Devid Siqueira, ela foi exonerada quando o vereador perdeu o mandato e o nome ainda consta pelo pagamento posterior das verbas rescisórias; nas próximas listas não deve aparecer. Ato de exoneração ainda não localizado nas publicações oficiais conferidas — solicitado à Câmara."
+  },
+  {
+   "nome": "Devid Siqueira Silva",
+   "cargo": "Diretor De Secretaria Geral",
+   "vinculo": "Comissionado",
+   "departamento": "Diretoria",
+   "admissao": "01/01/2009"
+  },
+  {
+   "nome": "Edilson Gonçalves Soares",
+   "cargo": "Vigia",
+   "vinculo": "Efetivo",
+   "departamento": "Vigilância",
+   "admissao": "07/06/2018"
+  },
+  {
+   "nome": "Edineide Maria Dos Santos",
+   "cargo": "Assistente Administrativo",
+   "vinculo": "Efetivo",
+   "departamento": "Administrativo",
+   "admissao": "30/06/2016"
+  },
+  {
+   "nome": "Edmilson De Moura Oliveira",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "02/04/2025"
+  },
+  {
+   "nome": "Edneuton Vieira De Sá",
+   "cargo": "Assessora Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "05/03/2026"
+  },
+  {
+   "nome": "Elaine Alves Da Silva Nascimento",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "01/04/2025"
+  },
+  {
+   "nome": "Fabiana Martins Da Silva",
+   "cargo": "Assessor Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Ver Lúcia Cerqueira",
+   "admissao": "09/02/2017",
+   "vereador": "Sarah Daniela",
+   "fonte_vinculo": "Na lista oficial conferida em 22/12/2026 constava no gabinete de Lúcia Cerqueira; em 23/12/2026 a Câmara informou que ela é assessora da vereadora Sarah do Niltão. Ato de nomeação/transferência ainda não localizado nas publicações oficiais — solicitado.",
+   "vinculo_gabinete": "Assessora de Sarah do Niltão"
+  },
+  {
+   "nome": "Fernanda Simões Rodrigues",
+   "cargo": "Diretora De Departamento Pessoal",
+   "vinculo": "Efetivo",
+   "departamento": "Diretoria",
+   "admissao": "30/06/2016"
+  },
+  {
+   "nome": "Francisco De Assis Silva Neto",
+   "cargo": "Assessor De Controle Interno",
+   "vinculo": "Efetivo",
+   "departamento": "Controle Interno",
+   "admissao": "01/08/1996"
+  },
+  {
+   "nome": "Franklin De Souza Silva",
+   "cargo": "Auxiliar De Serviços Gerais",
+   "vinculo": "Efetivo",
+   "departamento": "Serviços Gerais",
+   "admissao": "30/06/2016"
+  },
+  {
+   "nome": "Graycielle Francisca Evangelista Da Silva",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "05/03/2026"
+  },
+  {
+   "nome": "Guilherme Batista Miranda",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "25/02/2025"
+  },
+  {
+   "nome": "Hugu Franklin Cardoso Da Silva",
+   "cargo": "Motorista",
+   "vinculo": "Efetivo",
+   "departamento": "Frota",
+   "admissao": "27/12/2016"
+  },
+  {
+   "nome": "Isabela Soares De Aráujo Palmeira",
+   "cargo": "Assesora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador Cleiton Vieira",
+   "admissao": "08/01/2025"
+  },
+  {
+   "nome": "Jadson Felipe De Souza Mangabeira",
+   "cargo": "Assessor Das Comissões Permanentes",
+   "vinculo": "Comissionado",
+   "departamento": "Diretoria Legislativa",
+   "admissao": "15/02/2019"
+  },
+  {
+   "nome": "Joana Clara Silva Santiago",
+   "cargo": "Assessora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador Wesley Aquino",
+   "admissao": "08/01/2025"
+  },
+  {
+   "nome": "Julliana De Mendes Angelim Martins",
+   "cargo": "Diretora De Contabilidade",
+   "vinculo": "Comissionado",
+   "departamento": "Contabilidade",
+   "admissao": "05/02/2013"
+  },
+  {
+   "nome": "Kassia Isabelly Lopes Da Silva",
+   "cargo": "Chefe De Gabinete",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "15/12/2025"
+  },
+  {
+   "nome": "Kely Soares Oliveira",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "24/09/2025"
+  },
+  {
+   "nome": "Laio Tarciso Santos Santana Reis",
+   "cargo": "Vigia",
+   "vinculo": "Efetivo",
+   "departamento": "Vigilância",
+   "admissao": "30/06/2016"
+  },
+  {
+   "nome": "Luiz Souza E Silva Neto",
+   "cargo": "Assessor Das Comissões Permanentes",
+   "vinculo": "Comissionado",
+   "departamento": "Assessoria",
+   "admissao": "16/04/2025"
+  },
+  {
+   "nome": "Luiza Amélia Mendes Agelim Dos Santos",
+   "cargo": "Assessora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "04/12/2025"
+  },
+  {
+   "nome": "Mailson Santos De Oliveira",
+   "cargo": "Diretor Administrativo",
+   "vinculo": "Comissionado",
+   "departamento": "Administrativo",
+   "admissao": "15/10/2024"
+  },
+  {
+   "nome": "Maria Do Socorro Borges De Almeida",
+   "cargo": "Assessora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "06/03/2026"
+  },
+  {
+   "nome": "Maria Lidiane Evangelista De Carvalho",
+   "cargo": "Assessora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador Robson Bezerra",
+   "admissao": "08/01/2025"
+  },
+  {
+   "nome": "Mateus Henrique Da Silva Martins",
+   "cargo": "Diretor De Frota",
+   "vinculo": "Efetivo",
+   "departamento": "Frota",
+   "admissao": "09/10/2018"
+  },
+  {
+   "nome": "Matheus Reis Lima",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "01/04/2025"
+  },
+  {
+   "nome": "Meire Jaiane Cruz Da Silva",
+   "cargo": "Assessora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador Otávio Xisto",
+   "admissao": "08/01/2025"
+  },
+  {
+   "nome": "Meirevane De Araújo Viana Andrade",
+   "cargo": "Assessor Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereadora Socorro Do Pelé",
+   "admissao": "15/01/2021"
+  },
+  {
+   "nome": "Moisés Odilon Neto",
+   "cargo": "Vigia",
+   "vinculo": "Efetivo",
+   "departamento": "Vigilância",
+   "admissao": "05/062018"
+  },
+  {
+   "nome": "Nadjara Ribeiro Gomes",
+   "cargo": "Assessora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Da Presidência",
+   "admissao": "15/01/2025"
+  },
+  {
+   "nome": "Nayara Conceição De Souza Santos",
+   "cargo": "Assessora Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador Sérgio Dias",
+   "admissao": "08/01/2025"
+  },
+  {
+   "nome": "Rafael Davi Da Silva",
+   "cargo": "Auxiliar De Serviços Gerais",
+   "vinculo": "Efetivo",
+   "departamento": "Serviços Gerais",
+   "admissao": "30/06/2016"
+  },
+  {
+   "nome": "Renata Da Silva Santana",
+   "cargo": "Assessora Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "01/04/2025"
+  },
+  {
+   "nome": "Renata Passos Maia",
+   "cargo": "Assessor Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Vereador Helson De Carvalho",
+   "admissao": "15/01/2021"
+  },
+  {
+   "nome": "Ricardo Miranda De Aquino",
+   "cargo": "Diretor Legislativo",
+   "vinculo": "Comissionado",
+   "departamento": "Diretoria",
+   "admissao": "01/07/2025"
+  },
+  {
+   "nome": "Rita De Cássia Pereira De Jesus",
+   "cargo": "Assessora Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "05/03/2026"
+  },
+  {
+   "nome": "Rita De Cássia Veras Rodrigues",
+   "cargo": "Auxiliar De Serviços Gerais",
+   "vinculo": "Efetivo",
+   "departamento": "Serviços Gerais",
+   "admissao": "30/06/2016"
+  },
+  {
+   "nome": "Robério Tadeu Rodrigues Do Vale",
+   "cargo": "Diretor Do Setor De Apoio",
+   "vinculo": "Efetivo",
+   "departamento": "Diretoria",
+   "admissao": "01/08/1996"
+  },
+  {
+   "nome": "Rosângela Carvalho Dos Reis",
+   "cargo": "Diretora De Atendimento",
+   "vinculo": "Efetivo",
+   "departamento": "Diretoria",
+   "admissao": "01/08/1996"
+  },
+  {
+   "nome": "Rúbia Vitor Duarte",
+   "cargo": "Office Girl",
+   "vinculo": "Efetivo",
+   "departamento": "Frota",
+   "admissao": "30/06/2016"
+  },
+  {
+   "nome": "Saullo Da Silva Dias",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "",
+   "admissao": "06/02/2026"
+  },
+  {
+   "nome": "Soraia Santos Da Silva",
+   "cargo": "Coordenadora De Contabilidade",
+   "vinculo": "Efetivo",
+   "departamento": "Administrativo",
+   "admissao": "12/04/2022"
+  },
+  {
+   "nome": "Stephanie Raissa Rodrigues Da Silva",
+   "cargo": "Assessor Parlamentar II",
+   "vinculo": "Comissionado",
+   "departamento": "Gabinete Presidência",
+   "admissao": "14/03/2025"
+  },
+  {
+   "nome": "Thauan Maia Kuhin",
+   "cargo": "Assessor Das Comissões Permanentes",
+   "vinculo": "Comissionado",
+   "departamento": "Assessoria",
+   "admissao": "20/02/2025"
+  },
+  {
+   "nome": "Veruska Regane Nascimento Carvalho De Lima",
+   "cargo": "Assessor Parlamentar I",
+   "vinculo": "Comissionado",
+   "departamento": "Assessora Presidência",
+   "admissao": "15/01/2021"
+  },
+  {
+   "nome": "Vivian Jéssica De Souza Bastos",
+   "cargo": "Auxiliar De Serviços Gerais",
+   "vinculo": "Efetivo",
+   "departamento": "Serviços Gerais",
+   "admissao": "30/06/2016"
+  }
+ ],
+ "posicao_camara_daiane": {
+  "data": "2026-12-23",
+  "fonte": "áudio do servidor Devid Siqueira enviado ao Andre",
+  "texto": "Posição da Câmara em 23/12/2026: segundo o servidor Devid Siqueira, ela foi exonerada quando o vereador perdeu o mandato e o nome ainda consta pelo pagamento posterior das verbas rescisórias; nas próximas listas não deve aparecer. Ato de exoneração ainda não localizado nas publicações oficiais conferidas — solicitado à Câmara.",
+  "ato_exoneracao_localizado": false
+ },
+ "informacao_camara_fabiana": {
+  "data": "2026-12-23",
+  "servidora": "Fabiana Martins Da Silva",
+  "vinculo_informado": "Assessora de Sarah do Niltão",
+  "lista_oficial_22_12_2026": "Gabinete Ver Lúcia Cerqueira",
+  "ato_nomeacao_transferencia": "ainda não localizado nas publicações oficiais — solicitado"
+ },
+ "assessores_sem_gabinete_publicado": [
+  {
+   "nome": "Amanda Da Silva Wanderley Ramos",
+   "cargo": "Assessora Parlamentar II",
+   "admissao": "20/02/2025"
+  },
+  {
+   "nome": "Edneuton Vieira De Sá",
+   "cargo": "Assessora Parlamentar II",
+   "admissao": "05/03/2026"
+  },
+  {
+   "nome": "Graycielle Francisca Evangelista Da Silva",
+   "cargo": "Assessor Parlamentar II",
+   "admissao": "05/03/2026"
+  },
+  {
+   "nome": "Kely Soares Oliveira",
+   "cargo": "Assessor Parlamentar II",
+   "admissao": "24/09/2025"
+  },
+  {
+   "nome": "Luiza Amélia Mendes Agelim Dos Santos",
+   "cargo": "Assessora Parlamentar I",
+   "admissao": "04/12/2025"
+  },
+  {
+   "nome": "Maria Do Socorro Borges De Almeida",
+   "cargo": "Assessora Parlamentar I",
+   "admissao": "06/03/2026"
+  },
+  {
+   "nome": "Renata Da Silva Santana",
+   "cargo": "Assessora Parlamentar II",
+   "admissao": "01/04/2025"
+  },
+  {
+   "nome": "Rita De Cássia Pereira De Jesus",
+   "cargo": "Assessora Parlamentar II",
+   "admissao": "05/03/2026"
+  },
+  {
+   "nome": "Saullo Da Silva Dias",
+   "cargo": "Assessor Parlamentar II",
+   "admissao": "06/02/2026"
+  }
+ ],
+ "nomeacao_beatriz_diretora_atendimento": {
+  "nome": "Beatriz Souza de Carvalho Oliveira",
+  "cargo": "Diretora de Atendimento",
+  "ato_nomeacao": "Portaria nº 107/2026, de 23/11/2026, Diário Oficial do Legislativo, Ano XIV, nº 1712, p. 3",
+  "fonte": "Documento apresentado à redação em 23/12/2026; edição online não localizada na conferência",
+  "divergencia": "Não constava na lista oficial de 62 servidores conferida em 22/12/2026; nessa lista, Rosângela Carvalho dos Reis constava como Diretora de Atendimento, efetiva, departamento Diretoria. Vínculo, departamento e salário não constam no ato conferido."
+ }
+}

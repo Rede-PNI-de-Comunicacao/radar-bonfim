@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "Beatriz Souza de Carvalho Oliveira incluída como Diretora de Atendimento pela Portaria nº 107/2026, de 23/11/2026, Diário Oficial do Legislativo Ano XIV nº 1712 p. 3, documento apresentado à redação; não constava na lista oficial de 62 servidores conferida em 22/12/2026, na qual Rosângela Carvalho dos Reis constava no mesmo cargo como efetiva. Total: 63 servidores identificados (62 na lista + 1 nomeação fora dela), vínculo/departamento/salário não publicados no ato. Na mesma entrega: linha de links removida da página inicial, menu de topo no desktop e menu no rodapé em todas as páginas, hambúrguer mantido no celular. Na mesma entrega: linha de links removida da página inicial, menu de topo no desktop e menu no rodapé em todas as páginas, hambúrguer mantido no celular. Na mesma entrega: linha de links removida da página inicial, menu de topo no desktop e menu no rodapé em todas as páginas, hambúrguer mantido no celular.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1198340,
+   "sha256": "4444fadc7939296fa66ad08fac878760b9fc06dc0b7d38f6adcaf10f227d1924"
+  },
+  "vereadores.html": {
+   "bytes": 1189415,
+   "sha256": "47eae4c0c18a96e782fca95dd11c19c4ffcd3aff19605a87548e7ad52ce6a8ef"
+  },
+  "termometro.html": {
+   "bytes": 1188698,
+   "sha256": "97b89927e77cb1dd23ddae71d8f779ff7d5f3e1191acc315d4b6f36822681f1b"
+  },
+  "dinheiro.html": {
+   "bytes": 1209280,
+   "sha256": "d9ea2beeb1bff5a81a907a2415cad79582ae8f959ed57f27838a4e06a4244add"
+  },
+  "diarias.html": {
+   "bytes": 1189270,
+   "sha256": "82749ed5fdd19d0c739ebc4d37c135840f54959e5d500867760e0da54ef42f4e"
+  },
+  "funcionarios.html": {
+   "bytes": 1226130,
+   "sha256": "6b8d55a8b59b4524a3f1cc51e67e6397d143f233e83b9891228b51bf8352d234"
+  },
+  "transparencia.html": {
+   "bytes": 1201740,
+   "sha256": "6fccb7bed52283145837efbb3e9751e5576ab2fc7ee983283aae5c1e80f52f26"
+  }
+ },
+ "servidores_identificados": 63,
+ "servidores_lista_oficial_22_12_2026": 62,
+ "assessores_ex_vereadores_ainda_na_lista": 1,
+ "assessores_sem_gabinete_publicado": 9
+}
