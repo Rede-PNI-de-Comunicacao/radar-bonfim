@@ -1,0 +1,34 @@
+{
+  "data": "2026-12-23",
+  "alteracao": "Ajuste pedido pelo Andre em 23/12/2026: removido o menu/bloco de links do rodapé das 7 páginas. Mantidos a linha final de crédito a André Luís Miranda, o projeto independente/Pix, o menu de topo no desktop e o hambúrguer no celular. Nenhum dado, valor ou texto de conteúdo foi alterado. Na mesma entrega, removida toda menção visível a \"Fase 2\" das 7 páginas; a seção passou a ser chamada \"Para onde vai o dinheiro da Câmara?\", com âncora #para-onde-vai-o-dinheiro e redirecionamento da âncora antiga.",
+  "paginas": {
+    "index.html": {
+      "bytes": 1197664,
+      "sha256": "6d4543ddb93b6c9fe40a14d6b8573d6bb41ba165b6888186d5eb695ebf4f422b"
+    },
+    "vereadores.html": {
+      "bytes": 1188739,
+      "sha256": "08ac6aa8b1a9a6e872daf4d712aac5f9e40c55c9f7a9e203049fdbbdf92fb369"
+    },
+    "termometro.html": {
+      "bytes": 1188022,
+      "sha256": "cc7991456907e15146a0585403add8e3ac46dc8e13316a87a0a15e1afc1727cc"
+    },
+    "dinheiro.html": {
+      "bytes": 1208961,
+      "sha256": "ab7b51f5944f9ac7ab021303eb2503b63e0e5c956e4d68c05a2efaf82513433c"
+    },
+    "diarias.html": {
+      "bytes": 1188594,
+      "sha256": "9bb0c2bf36c4d9ee52e5b1f00cfc083d57e3a5cfc1044eba5aa8a68f075ae8a7"
+    },
+    "funcionarios.html": {
+      "bytes": 1226952,
+      "sha256": "7785a7fb0d1bba0e3c6991f8fefeb0ec28b5249bd9baa161a5283ebd14107467"
+    },
+    "transparencia.html": {
+      "bytes": 1201125,
+      "sha256": "f804d65b47027ba0d81cb95439f2769ec28d8832768e43658fa448f593dd009e"
+    }
+  }
+}
