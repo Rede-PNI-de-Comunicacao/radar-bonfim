@@ -300,6 +300,7 @@ h2[id],h4[id]{scroll-margin-top:96px}
 }
 
 footer{margin-top:26px}
+.badge-rel{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;background:#e3f4e5;color:#176b2a;border:1px solid #9fd3a8}.badge-sem{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;background:#fde3e3;color:#a11212;border:1px solid #f0a3a3}.badge-atest{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;background:#e8eef7;color:#24507e;border:1px solid #b9cbe4}
 </style>
 </head>
 <body>
@@ -360,13 +361,21 @@ footer{margin-top:26px}
 <div class="stat"><b>R$ 356.517,77</b><span>somando 2025 e 2026 · 507 registros (soma nossa)</span></div>
 <div class="stat"><b>24</b><span>beneficiários no período. Quem mais somou: Adewilson Roberto Nunes Da Silva, R$ 48.367,65 em 99 registros.</span></div>
 </div>
+<div class="stats" id="auditoria-diarias">
+<div class="stat"><b>507 de 507</b><span>processos com relatório de viagem localizado no documento publicado</span></div>
+<div class="stat"><b>0</b><span>sem relatório localizado no processo publicado</span></div>
+<div class="stat"><b>216</b><span>com atestado ou declaração de presença/comparecimento anexado</span></div>
+<div class="stat"><b>0</b><span>com nota de hotel, alimentação ou transporte localizada</span></div>
+</div>
+<p class="note"><strong>Auditoria dos 507 processos, em 23 de dezembro de 2026.</strong> Abrimos o PDF de cada diária: em todos há o formulário “Relatório de Viagem” preenchido, com destino, objetivo, órgão ou pessoa visitada, datas, roteiro e atividades. Em 216 há também atestado, declaração de presença ou certificado. Não localizamos nota de hotel, alimentação ou transporte: a diária é valor fechado por dia, e a comprovação localizada é da viagem e da agenda, não do gasto item a item. Por ano: 260 de 260 com relatório em 2025 e 247 de 247 em 2026; atestado/declaração em 135 processos de 2025 e 81 de 2026.</p>
+<p class="note"><strong>Como a diária é justificada.</strong> Os relatórios citam a <a href="https://www.camarasenhordobonfim.ba.gov.br/2026/04/09/3257/" target="_blank" rel="noopener">Lei Municipal nº 1.454/2018 ↗</a>, que regula as diárias do Poder Legislativo; o texto completo e atual dessa lei não foi localizado nos endereços oficiais conferidos em 23/12/2026. Os valores do Anexo Único foram atualizados pela Lei nº 1.751/2024 (Diário Oficial de 05/04/2024): vereador R$ 490 e servidor R$ 290 em municípios distantes, à época. Sendo exigido o relatório, ele deve constar no processo publicado no portal de transparência: a <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm" target="_blank" rel="noopener">Lei de Acesso à Informação, Lei nº 12.527/2011, art. 8º ↗</a>, manda divulgar de ofício as despesas, e a <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp131.htm" target="_blank" rel="noopener">Lei Complementar nº 131/2009 ↗</a> manda publicar a execução da despesa em tempo real, com beneficiário, valor e objeto. O selo em cada item registra o que está no processo publicado; ausência no publicado não prova que a viagem não ocorreu.</p>
 <p class="note">Fonte: <a href="https://camarasb.leimunicipal.com/contas/pagamentos-de-di%C3%A1rias" target="_blank" rel="noopener">pagamentos de diárias no endereço indicado pela Câmara ↗</a>, coletado em 22 de dezembro de 2026, após a cobrança por e-mail com base na Lei de Acesso à Informação. A tabela da Casa tem 1.042 registros no total, desde 2022; aqui mostramos 2025 e 2026. Na tabela entraram também 11 pagamentos que não são diária (INSS, combustível, peças e outros) — ficaram fora desta lista. Os motivos foram transcritos e resumidos dos documentos oficiais — o texto original é digitalizado e nem sempre legível. Quando a leitura não foi segura, o cartão indica “Motivo no documento oficial”. O documento completo está no link de cada item. Valor é o do empenho do processo. A resposta completa ao pedido pela Lei de Acesso à Informação segue pendente.</p>
 <h3 style="margin:26px 0 8px;font-size:20px">Resumo por beneficiário</h3>
 <p class="note">Toque num nome para ver só as diárias daquela pessoa na lista abaixo.</p>
 <div id="dben"></div>
 <h3 style="margin:26px 0 8px;font-size:20px">Todas as diárias de 2025 e 2026</h3>
 <div class="search"><input id="dq" type="search" placeholder="Buscar por nome, destino ou motivo — ex.: Salvador, conduzir vereador" aria-label="Buscar diárias"></div>
-<div class="chips" id="dano"><button type="button" class="chip" data-ano="">2025 e 2026</button><button type="button" class="chip" data-ano="2025">Só 2025</button><button type="button" class="chip" data-ano="2026">Só 2026</button></div>
+<div class="chips" id="dano"><button type="button" class="chip" data-ano="">2025 e 2026</button><button type="button" class="chip" data-ano="2025">Só 2025</button><button type="button" class="chip" data-ano="2026">Só 2026</button><button type="button" class="chip" id="dsemrel">Só sem relatório localizado (0)</button></div>
 <p class="note" id="dcount"></p>
 <div id="dlist"></div>
 <button class="more" id="dmore" type="button">Ver mais 10</button>
@@ -388,6 +397,8 @@ var F=[["Adewilson Roberto Nunes Da Silva","Coordenador De Frota","Comissionado"
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
 function brl(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});}
 function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+var AUD=[[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,1],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,1],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,1],[1,1],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,1],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,0],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1],[1,0],[1,1],[1,0],[1,1],[1,0],[1,1],[1,1],[1,0],[1,1],[1,1],[1,1],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1],[1,0],[1,1],[1,1],[1,0],[1,0],[1,0],[1,1],[1,0],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,1],[1,1],[1,1],[1,0],[1,0],[1,1],[1,1],[1,1],[1,0],[1,1],[1,0],[1,1],[1,0],[1,1],[1,0],[1,0],[1,1],[1,1]];
+D.forEach(function(o,i){o._aud=AUD[i];});
 // resumo por beneficiario
 var ben={};
 D.forEach(function(o){if(!ben[o[0]])ben[o[0]]={n:0,t:0};ben[o[0]].n++;ben[o[0]].t+=o[2]||0;});
@@ -396,10 +407,10 @@ document.getElementById('dben').innerHTML=nomes.map(function(n){
  return '<div class="rank"><span><a href="#diarias" data-ben="'+esc(n)+'" style="font-weight:700;text-decoration:none">'+esc(n)+'</a> · '+ben[n].n+' registros</span><b>'+brl(ben[n].t)+'</b></div>';
 }).join('');
 // lista de diarias
-var dq=document.getElementById('dq'), dano='', dshow=10;
+var dq=document.getElementById('dq'), dano='', dsem=false, dshow=10;
 function dfilter(){
  var q=norm(dq.value);
- return D.filter(function(o){return (!dano||String(o[4])===dano)&&(!q||norm(o[0]+' '+o[5]+' '+o[7]).indexOf(q)>=0);});
+ return D.filter(function(o){return (!dano||String(o[4])===dano)&&(!dsem||!(o._aud&&o._aud[0]))&&(!q||norm(o[0]+' '+o[5]+' '+o[7]).indexOf(q)>=0);});
 }
 function drender(){
  var rows=dfilter(), total=rows.reduce(function(s,o){return s+(o[2]||0);},0);
@@ -408,7 +419,7 @@ function drender(){
   var meta=[o[1],o[5]?('destino: '+o[5]):'',o[6]?('viagem: '+o[6]):'',o[9],'pago em '+o[3]].filter(Boolean).join(' · ');
   return '<div class="item"><p><span class="author">'+esc(o[0])+'</span> — '+brl(o[2]||0)+'</p>'
    +(o[7]?'<p style="font-weight:400">'+esc(o[7])+'</p>':'<p style="font-weight:400;color:var(--mut)">Motivo no documento oficial — confira no PDF.</p>')
-   +'<div class="meta"><span>'+esc(meta)+'</span><a class="src" href="'+esc(o[8])+'" target="_blank" rel="noopener">Documento oficial ↗</a></div></div>';
+   +'<div class="meta"><span>'+esc(meta)+'</span><span>'+(o._aud&&o._aud[0]?'<span class="badge-rel">Relatório no processo</span>':'<span class="badge-sem">Relatório não localizado no processo publicado</span>')+(o._aud&&o._aud[1]?' <span class="badge-atest">Atestado/declaração anexado</span>':'')+'</span><a class="src" href="'+esc(o[8])+'" target="_blank" rel="noopener">Documento oficial ↗</a></div></div>';
  }).join('')||'<p class="note">Nenhum registro com essa busca.</p>';
  document.getElementById('dmore').style.display=rows.length>dshow?'':'none';
 }
@@ -417,6 +428,7 @@ document.getElementById('dano').addEventListener('click',function(e){
  var b=e.target.closest('[data-ano]');if(!b)return;dano=b.getAttribute('data-ano');dshow=10;drender();
 });
 document.getElementById('dmore').addEventListener('click',function(){dshow+=10;drender();});
+document.getElementById('dsemrel').addEventListener('click',function(){dsem=!dsem;this.classList.toggle('on',dsem);dshow=10;drender();});
 document.getElementById('dben').addEventListener('click',function(e){
  var a=e.target.closest('[data-ben]');if(!a)return;e.preventDefault();
  dq.value=a.getAttribute('data-ben');dano='';dshow=10;drender();
