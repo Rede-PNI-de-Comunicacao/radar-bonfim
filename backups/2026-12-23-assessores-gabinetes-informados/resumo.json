@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "Gabinetes dos 9 assessores parlamentares que estavam sem gabinete publicado foram informados pela Câmara em 23/12/2026 (áudio do servidor Devid Siqueira trazido pelo Andre), com documentação solicitada e aguardada: Amanda Wanderley Ramos–Serjão, Edneuton Vieira De Sá–Sarah do Niltão, Kely Soares Oliveira–Presidência, Graycielle Evangelista Da Silva–Anna Bonfim, Luiza Amélia Agelim Dos Santos–Rê do Sindicato, Maria Do Socorro Borges De Almeida–Anna Bonfim, Renata Da Silva Santana–Helson de Carvalho, Rita De Cássia Pereira De Jesus–Rê do Sindicato, Saullo Da Silva Dias–Socorro do Pelé. Fichas, organograma e cartões dos vereadores atualizados com foto/link e nota atribuída; 31 de 31 assessores com vínculo identificado; lista de sem gabinete publicado zerada.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1198522,
+   "sha256": "797e43832348f4fb370847272a6dee47a2ae1f8abcbe92462f18141d9376f9cc"
+  },
+  "vereadores.html": {
+   "bytes": 1189597,
+   "sha256": "412ab878c1d55957fa030a550959759125fd2b94c5404f66d7d0eb5a4e19a739"
+  },
+  "termometro.html": {
+   "bytes": 1188880,
+   "sha256": "04fd148e8374c50043141b1cdbcf47ef3506dd27b1104cc471d470fb0717b28a"
+  },
+  "dinheiro.html": {
+   "bytes": 1209462,
+   "sha256": "dc443b0897964a23e549ca611a14ec6ac680b6f4f39fe21cb1c462a3fcd40f2b"
+  },
+  "diarias.html": {
+   "bytes": 1189452,
+   "sha256": "4425cf33c190aeb886bee9831c5ff5d176e69a17cc4413276101e10bd76163a6"
+  },
+  "funcionarios.html": {
+   "bytes": 1226726,
+   "sha256": "3b076cc77c1d96b7fcfc78f8b2ff68586686df7dc0fd5ff4137815ec39a1c95a"
+  },
+  "transparencia.html": {
+   "bytes": 1201922,
+   "sha256": "43f1eb3d0a2d13e5bb067e0da053fe78580aff7bcb4f28fb88b0c3f9f5027d18"
+  }
+ }
+}
