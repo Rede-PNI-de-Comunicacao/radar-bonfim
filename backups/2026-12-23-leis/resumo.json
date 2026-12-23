@@ -1,0 +1,42 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "Nova página Leis aprovada pelo Andre em 23/12/2026: leis municipais localizadas com ementa e link oficial, busca/filtro/paginação 10 em 10, destaques Câmara/orçamento, entrada Leis nos menus e cartão na inicial. Varredura de links de leis obrigatórias (LAI, LC 131/2009, LC 101/2000, Constituição, leis municipais) nas páginas. Auditoria de diárias preservada.",
+ "leis_publicadas": 1414,
+ "fonte_camara_total_22_12_2026": 1445,
+ "sem_data": 1146,
+ "sem_ementa": 5,
+ "paginas": {
+  "index.html": {
+   "bytes": 1198369,
+   "sha256": "3c5172086ec6af089584c1be71a6fd3769fe40ffc623e2b284f205eaf0c4c003"
+  },
+  "vereadores.html": {
+   "bytes": 1193095,
+   "sha256": "ee1b728a1ce5f4c6ec4c0922231b36ef3d2038ed73e4ff00e5ebc5d15348895b"
+  },
+  "termometro.html": {
+   "bytes": 1188382,
+   "sha256": "dbf337b8a3d291fff3cb4e6633b16317bdc11b9363e81d3715a6432a59bc419f"
+  },
+  "dinheiro.html": {
+   "bytes": 1209850,
+   "sha256": "69e73389dfde0226f6620b3c9bfe91ad544829ce393b3a2fedbb1ac95bfe697c"
+  },
+  "diarias.html": {
+   "bytes": 1195412,
+   "sha256": "a896329163ec6d786b37d173ad4d03d44d282fb61723486cfb3b5b60c00aa49d"
+  },
+  "funcionarios.html": {
+   "bytes": 1227455,
+   "sha256": "f100946081da6c8460ad4057dcb0af8559e8694a716741d0a2eb30bf4e6f2d84"
+  },
+  "transparencia.html": {
+   "bytes": 1201806,
+   "sha256": "6beea7c3c9a737a7bfc8b83413ed5267c92e021a1bc60eaf15fab36c98b650fe"
+  },
+  "leis.html": {
+   "bytes": 544754,
+   "sha256": "0e1e5124d5c6874f9728d423856d3fbe41fb8b73a7dd33c6855d1423cf2dffaf"
+  }
+ }
+}
