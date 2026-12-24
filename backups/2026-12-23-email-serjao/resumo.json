@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-23",
+ "alteracao": "E-mail do gabinete de Serjão (gabinetedoserjao@gmail.com) informado à redação em 23/12/2026 adicionado ao cartão do vereador e ao popup Cobre uma resposta; agora 15 de 15 vereadores em exercício com e-mail. Telefone/WhatsApp de Serjão não informado. Lista da Câmara segue com 14 nomes.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1201057,
+   "sha256": "e6b8e5db850e4e4b294f9d3a80b24556e3921c29015098a17dab745733caef3d"
+  },
+  "vereadores.html": {
+   "bytes": 1196317,
+   "sha256": "e356f43b12c4d202019e3a7f9349c1fbbb4e16ee20652e394af0f85f1ac0a466"
+  },
+  "termometro.html": {
+   "bytes": 1191103,
+   "sha256": "4d2d62d50ee8594854f0e3240b66f4029243103e96ff1fc31bc1e1d5ebc47846"
+  },
+  "dinheiro.html": {
+   "bytes": 1212538,
+   "sha256": "6be0099eae595d4a1fa04b2e7ceb1e2b0efa48208203cd8e915389c4a5135278"
+  },
+  "diarias.html": {
+   "bytes": 1199077,
+   "sha256": "c381497adb50ab747044e1ce25e16efe4c185317775b1a697ec360f3cf1453e2"
+  },
+  "funcionarios.html": {
+   "bytes": 1230143,
+   "sha256": "793ab43e435407000f27c82d428e5e2d0865549d076f7c10a844cd5dbfb674e9"
+  },
+  "transparencia.html": {
+   "bytes": 1205235,
+   "sha256": "c0681c244bde7fff9c231f983afc23efb7da7036b39fa7ae7ba52718c94f047c"
+  },
+  "leis.html": {
+   "bytes": 544931,
+   "sha256": "6e0cdacb126347488b29bf09cdf87e9abac845b3ed4224df823c2b054db83be4"
+  }
+ }
+}
