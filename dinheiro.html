@@ -54,6 +54,30 @@ h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;color:var(--accent);letter-s
 .big{font-size:clamp(42px,7vw,66px);font-weight:800;color:var(--blue);letter-spacing:-.02em;line-height:1}
 .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin-top:18px}
 .cols h3,.panel h3{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);margin:0 0 12px}
+/* Popup do Termômetro — temas em cartão (24/12/2026) */
+.tpop-pcts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:2px 0 12px}
+.tpop-pct{border-radius:14px;padding:10px 8px;text-align:center;border:1px solid transparent}
+.tpop-pct b{display:block;font-size:22px;line-height:1.1;font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif}
+.tpop-pct span{display:block;font-size:12.5px;font-weight:700;margin-top:2px}
+.tpop-pct small{display:block;font-size:12px;color:var(--mut);margin-top:1px}
+.tpop-pos{background:#e6f4ee;border-color:#bfe3d2}.tpop-pos b,.tpop-pos span{color:#067a52}
+.tpop-neu{background:#eef1f4;border-color:#d8dfe6}.tpop-neu b,.tpop-neu span{color:#5f6b7a}
+.tpop-neg{background:#fdecec;border-color:#f3c2c2}.tpop-neg b,.tpop-neg span{color:#c62828}
+.tpop-sem{background:#eef4f8;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:2px 0 12px;color:var(--ink);font-weight:700}
+.tpop-sem small{display:block;color:var(--mut);font-weight:400;margin-top:2px}
+.tpop-note{color:var(--mut);font-size:14.5px;line-height:1.6;margin:0 0 12px}
+.tpop-note b{color:var(--ink)}
+.temas-card{background:linear-gradient(180deg,#eef6fb,#e8f1f8);border:1px solid #c6dcee;border-radius:18px;padding:16px 16px 12px;margin:4px 0 16px}
+.temas-card h4{margin:0 0 10px;font-size:16.5px;color:var(--accent);font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;letter-spacing:-.01em}
+.temas-card ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.temas-card li{background:rgba(255,255,255,.72);border:1px solid rgba(198,220,238,.9);border-radius:12px;padding:9px 12px 9px 18px;font-weight:650;color:var(--ink);line-height:1.45;position:relative}
+.temas-card li::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:99px;background:var(--accent)}
+.tpop-posts-title{font-weight:800;color:var(--ink);margin:0 0 4px;font-size:15px}
+.tpost{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 2px;border-bottom:1px solid #eef1f4;font-size:15px}
+.tpost span{color:var(--ink)}
+.tpost a{font-weight:800;white-space:nowrap}
+.tpop-aviso{background:#f7f9fb;border:1px solid #e3eaf0;border-radius:14px;padding:11px 14px;color:var(--mut);font-size:13.5px;line-height:1.55;margin:14px 0 2px}
+@media(max-width:520px){.tpop-pct b{font-size:19px}.temas-card{padding:14px 12px 10px;border-radius:16px}}
 .rank{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #eef1f4;font-size:15px}
 .rank b{white-space:nowrap}
 .bar{height:6px;background:#e8edf2;border-radius:99px;margin:2px 0 8px}.bar i{display:block;height:100%;background:var(--blue);border-radius:99px}
@@ -1405,10 +1429,10 @@ TERMO.vereadores.forEach(function(v,i){
  var foto=inf&&inf.foto?'<img class="tfoto" src="'+inf.foto+'" alt="Foto de '+v.nome+'" loading="lazy">':'';
  b.innerHTML=foto+'<b>'+v.nome+'</b><span class="tbar">'+bar+'</span><span class="tmeta">'+pct+'<br>'+v.posts_analisados+' post(s) de terceiros · '+v.comentarios_observados+' comentários nesses posts · n='+tot+' classificados</span>';
  b.onclick=function(){
-   var rows=v.posts.length?v.posts.map(function(p){return '<div class="rank"><span>'+p.data.split('-').reverse().join('/')+' · '+p.autor+'</span><b><a href="'+p.url+'" target="_blank" rel="noopener">ver post</a></b></div>'}).join(''):'<p class="note">Nenhum post público de terceiros citando este vereador foi localizado na janela.</p>';
-   var temas=v.temas&&v.temas.length?'<p class="note">Temas que mais apareceram: '+v.temas.join('; ')+'.</p>':'';
-   var temas=v.temas&&v.temas.length?'<p class="note">Temas que mais apareceram: '+v.temas.join('; ')+'.</p>':'';
-   openPopup(v.nome,'Termômetro das redes · 25/09 a 24/12/2026','<p class="note">'+pct+'. Comentários classificados: '+tot+' (positivo '+c.positivo+', neutro '+c.neutro+', negativo '+c.negativo+'). Percentual só com n≥10.</p><p class="note">Posts-fonte de terceiros analisados: '+v.posts_analisados+', com '+v.comentarios_observados+' comentários no total. Comentários lidos um a um nesta coleta; repetidos do mesmo perfil contam uma vez.</p>'+temas+rows+'<p class="note">Clima nos comentários públicos do Instagram. Não é pesquisa de opinião nem mede aprovação da cidade.</p>');
+   var rows=v.posts.length?'<p class="tpop-posts-title">Posts-fonte</p>'+v.posts.map(function(p){return '<div class="tpost"><span><b>'+p.data.split('-').reverse().join('/')+'</b> · '+esc(p.autor)+'</span><a href="'+p.url+'" target="_blank" rel="noopener">ver post</a></div>'}).join(''):'<p class="tpop-note">Nenhum post público de terceiros citando este vereador foi localizado na janela.</p>';
+   var temas=v.temas&&v.temas.length?'<div class="temas-card"><h4>Temas que mais apareceram</h4><ul>'+v.temas.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></div>':'';
+   var pctBox=tot>=10?'<div class="tpop-pcts"><div class="tpop-pct tpop-pos"><b>'+Math.round(100*c.positivo/tot)+'%</b><span>positivo</span><small>'+c.positivo+' comentários</small></div><div class="tpop-pct tpop-neu"><b>'+Math.round(100*c.neutro/tot)+'%</b><span>neutro</span><small>'+c.neutro+' comentários</small></div><div class="tpop-pct tpop-neg"><b>'+Math.round(100*c.negativo/tot)+'%</b><span>negativo</span><small>'+c.negativo+' comentários</small></div></div>':'<div class="tpop-sem">Sem amostra suficiente neste período<small>Comentários classificados: '+tot+' (positivo '+c.positivo+', neutro '+c.neutro+', negativo '+c.negativo+'). Percentual só com n≥10.</small></div>';
+   openPopup(v.nome,'Termômetro das redes · 25/09 a 24/12/2026',pctBox+'<p class="tpop-note"><b>'+v.posts_analisados+' post(s)-fonte</b> de terceiros analisados, com <b>'+v.comentarios_observados+' comentários</b> no total · <b>n='+tot+' classificados</b>. Comentários lidos um a um nesta coleta; repetidos do mesmo perfil contam uma vez. Percentual só com n≥10.</p>'+temas+rows+'<p class="tpop-aviso">Clima nos comentários públicos do Instagram. Não é pesquisa de opinião nem mede aprovação da cidade.</p>');
  };
  el.appendChild(b);
 });})();
