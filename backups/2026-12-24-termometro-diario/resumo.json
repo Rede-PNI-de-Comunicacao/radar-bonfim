@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-24",
+ "alteracao": "Termômetro das redes diário das 8h, janela 25/09 a 24/12/2026. Oito vereadores com percentual (n≥10): Ary Urbano, Babão, Cleiton Vieira, Idailton Galeguinho, Josemário Rocha, Rê do Sindicato, Sarah do Niltão e Weslen Aquino. Anna Bonfim e Tavinho ganharam os primeiros comentários classificados, ainda sem percentual. Selo de última conferência atualizado para 24/12/2026 às 08:02.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1203735,
+   "sha256": "7913ec651bba2cbe43568aa524edd9a62588c0eb5213105d9a1fbc6f26d0fe75"
+  },
+  "vereadores.html": {
+   "bytes": 1198995,
+   "sha256": "f0299cbe6955b38809699f126398d6f7cd2e911469b9a6cfce874a810cd6702c"
+  },
+  "termometro.html": {
+   "bytes": 1193767,
+   "sha256": "8368d8bb8259ff60ae8f4af1304cadf81d01347ea9094cde8cbc82747d16287a"
+  },
+  "dinheiro.html": {
+   "bytes": 1215216,
+   "sha256": "ec007e312becfd8d0e1dfbc0613712120eeb58f0a3ccd7455d227c771fc116a3"
+  },
+  "diarias.html": {
+   "bytes": 1201755,
+   "sha256": "36906ad218cc2939f12aabaa95b1c2379fc4ab44ffa4a84c68675f792de7e719"
+  },
+  "funcionarios.html": {
+   "bytes": 1232821,
+   "sha256": "5f08e3d0445ffb01d0fb71169ac427e63f9ac25d00ede1c9282d0447a393fe85"
+  },
+  "transparencia.html": {
+   "bytes": 1207913,
+   "sha256": "801ef6c53b3ea843c2ee33489fa2988fc632e1e49d964a0e8361ea0c3075a1ea"
+  },
+  "leis.html": {
+   "bytes": 544931,
+   "sha256": "6e0cdacb126347488b29bf09cdf87e9abac845b3ed4224df823c2b054db83be4"
+  }
+ }
+}
