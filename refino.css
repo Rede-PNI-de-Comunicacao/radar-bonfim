@@ -1,0 +1,31 @@
+/* Fiscaliza Bonfim — acabamento editorial compartilhado. */
+:root{--ui-paper:#f5f7fa;--ui-ink:#192c40;--ui-muted:#4c6175;--ui-line:#dce4eb;--ui-navy:#17374f;--ui-focus:#1266a8}
+body{background:var(--ui-paper);color:var(--ui-ink)}
+body .topbar{background:#fff;border-bottom:1px solid var(--ui-line);box-shadow:0 2px 8px rgba(25,44,64,.06)}
+body .topnav .tn-top{border-radius:7px}
+body .topnav .tn-top[aria-current="page"]{background:#e5eef5;color:#17374f;box-shadow:inset 0 -2px 0 #3f789d}
+body .topnav .tn-sub{border-color:var(--ui-line);border-radius:9px;box-shadow:0 12px 28px rgba(25,44,64,.12)}
+body .livepill{max-width:100%;box-sizing:border-box;border-radius:7px;padding:8px 12px;gap:8px;background:#edf3f7;border:1px solid #d9e5ee;color:#334e64;font-size:12.5px;font-weight:650;line-height:1.45;box-shadow:none;white-space:normal;align-items:baseline}
+body .livedot{flex:0 0 7px;width:7px;height:7px;background:#537d99;box-shadow:none;animation:none}
+body .logorow .logo{font-size:clamp(35px,5.2vw,68px);line-height:1.06;white-space:normal;letter-spacing:-.035em;overflow-wrap:normal}
+body .logorow .flag{border-radius:6px;box-shadow:0 2px 8px rgba(25,44,64,.09)}
+main.wrap h2{letter-spacing:-.025em;line-height:1.15}
+main.wrap .lede{line-height:1.65;max-width:85ch}
+main.wrap .note{line-height:1.65}
+body .salary{background:var(--ui-navy);border-radius:12px;box-shadow:0 4px 14px rgba(25,44,64,.10)}
+body .salary small{font-weight:650;letter-spacing:.015em;text-transform:none}
+body .salary .val{font-variant-numeric:tabular-nums;letter-spacing:-.025em;line-height:1.1;overflow-wrap:anywhere}
+body .salary p{line-height:1.65}
+body .salary a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+main.wrap .seccard,main.wrap .sumcard,main.wrap .stat,main.wrap .tablecard{border-radius:10px;border-color:var(--ui-line);box-shadow:0 2px 8px rgba(25,44,64,.04)}
+main.wrap .seccard{background:#fff;padding:20px 20px 42px}
+main.wrap .seccard .secdate{display:block;margin-top:14px;padding-top:10px;border-top:1px solid var(--ui-line);font-size:12px;font-weight:600;line-height:1.4;color:var(--ui-muted)}
+main.wrap .seccard:hover,main.wrap .sumcard:hover{border-color:#7196ad;box-shadow:0 4px 15px rgba(25,44,64,.08)}
+main.wrap .sumcard{background:#fff}
+main.wrap .cat,main.wrap .person,main.wrap .mcard,main.wrap .panel,main.wrap .item{border-radius:10px}
+main.wrap .tablewrap{scrollbar-width:thin}
+main.wrap table th{line-height:1.35}
+main.wrap table td{line-height:1.5}
+body a:focus-visible,body button:focus-visible,body input:focus-visible,body select:focus-visible,body summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--ui-focus);outline-offset:3px}
+@media(max-width:600px){body .logorow{gap:10px}body .logorow .logo{font-size:clamp(31px,8vw,43px)}body .logorow .flag{height:32px}main.wrap .seccard{padding:16px 16px 36px}body .salary .val{font-size:clamp(28px,9vw,44px)}body .livepill{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

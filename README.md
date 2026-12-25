@@ -42,21 +42,27 @@ Clima nos comentários públicos do Instagram sobre cada vereador, janela móvel
 
 Rodada de 21/12/2026 com comentários lidos um a um: 15 cartões (incluídos Anna Bonfim e Josemário Rocha, o Dr. Marinho); percentuais publicados para Ary Urbano, Babão, Cleiton Vieira, Idailton Galeguinho, Josemário Rocha e Weslen Aquino; os demais sem amostra suficiente no período. Jeorge Catatau e Netinho do Táxi não entram no Termômetro por não serem mais vereadores, mas permanecem no restante da página.
 
-## O problema que não some — ver pedidos e cobrar
+## Demandas recorrentes — ver pedidos e cobrar
 
 Os cartões de locais com pedidos repetidos abrem um popup com os pedidos um por um (ementa, categoria, data, número, autor e link para a publicação oficial) e um bloco "Cobre uma resposta": mensagem pronta e editável para o vereador que mais pediu para aquele local, com envio por e-mail, compartilhamento no WhatsApp (grupo do bairro) e copiar mensagem.
 
 Contatos usados são somente os publicados nas fichas oficiais dos vereadores no site da Câmara, conferidas em 21/12/2026. Só três fichas publicam e-mail/telefone: Cleiton Vieira, Biro Biro e Jeorge Catatau (este último apenas para pedidos históricos). Para os demais, a página declara que a Câmara não divulga e-mail nem WhatsApp do gabinete na ficha oficial — nenhum número é inventado e nenhum contato pessoal de rede social é usado. WhatsApp de gabinete não é divulgado em nenhuma ficha conferida; o botão de WhatsApp compartilha a mensagem para o grupo do bairro.
 
-## Homenagem ou trabalho? — popup por categoria
+## Prioridades da atuação legislativa — popup por categoria
 
 Ao tocar em um grupo (pedidos de melhoria nos bairros, homenagens, propostas de lei, perguntas e cobranças e outros), abre um popup com cabeçalho na cor da categoria, filtros em pílulas por subcategoria e a lista de cartões da mais recente para a mais antiga, cada um com ementa, subcategoria, data, tipo/número, autor e link para a publicação oficial.
 
 As subcategorias são automáticas: nos pedidos de melhoria, pelo tema já classificado; nas demais categorias, por palavras-chave da ementa. A soma das subcategorias fecha com o total de cada categoria (442 + 120 + 95 + 5 + 34 = 696). Não há selo de "aprovado": a página não tem esse dado item a item, e estar na pauta não prova aprovação.
 
-## Selo "Ao vivo" e carimbo de conferência
+## Datas de conferência por painel
 
-No topo da página há o selo "Ao vivo · dados conferidos há X horas". O cálculo usa a constante `ULTIMA_CONFERENCIA` no fim do `index.html`. **Toda rotina de atualização deve atualizar esse carimbo a cada conferência** (terça/quinta pós-sessão, quarta/sexta conferência do resumo, segunda Termômetro das redes), mesmo quando não houver novidade — o selo diz "dados conferidos", não "dados alterados".
+Cada painel informa as datas específicas das fontes consultadas, sem selo de “ao vivo”. Atualize o texto de `#liveWhen`, a data de cobertura e os cartões da página inicial quando as respectivas fontes forem conferidas, inclusive se não houver novos registros. O Termômetro usa a data de conferência indicada no seu texto introdutório. A constante antiga `ULTIMA_CONFERENCIA` não representa a atualização de todas as fontes.
+
+## Precisão editorial
+
+Subsídios calculados pela legislação são estimativas, não pagamentos comprovados. Contratos firmados são registrados pelo valor assinado, que não prova pagamento. Demandas repetidas não comprovam que o problema continue sem solução. Quantidade de proposições não mede isoladamente desempenho legislativo. Cada RGF apresenta despesa com pessoal acumulada em 12 meses (art. 18, § 2º, da LRF); não some os quadrimestres, pois as janelas se sobrepõem.
+
+O refinamento visual compartilhado está em `refino.css`. Preserve links, âncoras, dados e documentos originais durante atualizações.
 
 ## Backup dos dados
 
