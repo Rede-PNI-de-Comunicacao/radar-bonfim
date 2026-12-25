@@ -1,0 +1,39 @@
+{
+  "data": "2026-12-24",
+  "alteracao": "Ajuste visual no popup do Termômetro das redes, a pedido de Andre: temas em cartão arredondado com fundo em tom suave, título e temas em destaque, percentuais positivo/neutro/negativo em caixas coloridas, posts-fonte em linhas limpas e aviso final discreto. Sem alteração de números, n, datas, links, temas ou metodologia (janela 25/09 a 24/12/2026).",
+  "paginas": {
+    "index.html": {
+      "bytes": 1206793,
+      "sha256": "31b6fda26457232a416d85dfb508ec8fee60e3e21902de979fe150d376c69488"
+    },
+    "vereadores.html": {
+      "bytes": 1202053,
+      "sha256": "07be66e00498330c53f824a36155d8d51142ecb040f6a66ce6aaaed6d17a1fa5"
+    },
+    "termometro.html": {
+      "bytes": 1196825,
+      "sha256": "bb2662dae8998ea68785b5e13c33ce7b41a40ab8b2f7a9dea732216414b4e224"
+    },
+    "dinheiro.html": {
+      "bytes": 1218274,
+      "sha256": "6672a85e67f57eda519ceb34c91b1ab6d4637f5014ae6a1e563307bbec3dc3eb"
+    },
+    "diarias.html": {
+      "bytes": 1204813,
+      "sha256": "89340aa0e5383d0195c1d542536435cec2f26195cdfefa0aecec746133c80fb4"
+    },
+    "funcionarios.html": {
+      "bytes": 1235879,
+      "sha256": "d701976750c4b820e176ecc1d75f9e92d20313e59970029e7d71400312f735b6"
+    },
+    "transparencia.html": {
+      "bytes": 1210971,
+      "sha256": "435b9963094b85b0eeb83190a9c82391c6a55ca58c1a97ef2ed6ff1ae86e3cb7"
+    },
+    "leis.html": {
+      "bytes": 544931,
+      "sha256": "6e0cdacb126347488b29bf09cdf87e9abac845b3ed4224df823c2b054db83be4"
+    }
+  },
+  "ajuste_2026_12_24": "Removido o traço azul lateral dos itens de Temas que mais apareceram no popup do Termômetro, a pedido de Andre. Só visual."
+}
