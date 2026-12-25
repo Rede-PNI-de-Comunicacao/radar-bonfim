@@ -1,0 +1,38 @@
+{
+  "data": "2026-12-24",
+  "alteracao": "Conferência de quinta à noite (24/12/2026, 21h51–21h57 America/Bahia): sem pauta ou resumo novo posterior a 10/12/2026, sem anúncio oficial de dezembro/2026 de recesso, sessão extraordinária ou retorno, e totais do portal de transparência iguais aos publicados (356 licitações, 44 registros de contrato, 19 aditivos). Só o selo de última conferência atualizado para 24/12/2026 às 21h57.",
+  "paginas": {
+    "index.html": {
+      "bytes": 1206631,
+      "sha256": "85278fb9c88ec38aa44fd35f50b1c8143b9ec1ef099482e768087d2d4da6e813"
+    },
+    "vereadores.html": {
+      "bytes": 1201891,
+      "sha256": "0a2aee4230cc11b43066e186e898ca2768a9d33a31463409b710ecd15489d1f8"
+    },
+    "termometro.html": {
+      "bytes": 1196663,
+      "sha256": "741b81e5776773337c0d9461f19095da9ffd67ac4b32d580dd898611fb11d804"
+    },
+    "dinheiro.html": {
+      "bytes": 1218112,
+      "sha256": "0663cb408f546ebfb6ea517535f7dc5f5e6b0b67ffd2e43992824de03f192a95"
+    },
+    "diarias.html": {
+      "bytes": 1204651,
+      "sha256": "1eedae9bd5db61a823938d6e9df5009e0135347de613f73d6d8bc193384ba429"
+    },
+    "funcionarios.html": {
+      "bytes": 1235717,
+      "sha256": "740cfcf0de6ccbbf6000184cd1ca37c9f3bb2803455ff71a5a9ccb87350fcecb"
+    },
+    "transparencia.html": {
+      "bytes": 1210809,
+      "sha256": "de6316703c650ca57f6161a00d717ca016cec8c23644fa61c2c6a4a4bd83428e"
+    },
+    "leis.html": {
+      "bytes": 544931,
+      "sha256": "6e0cdacb126347488b29bf09cdf87e9abac845b3ed4224df823c2b054db83be4"
+    }
+  }
+}
