@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-26",
+ "alteracao": "Termômetro das redes diário das 8h, janela 27/09 a 26/12/2026. Nenhum post novo de terceiro citando vereador desde 25/12; post da retrospectiva Helson/Babão (@namidiabahianews, 22/12) ganhou 1 comentário negativo novo para cada citado (Babão n=161, 71% positivo; Helson n=4, sem percentual). Os dois posts de 26/09/2026 sobre Weslen Aquino saíram da janela de 90 dias e a amostra dele foi recalculada relendo os 6 posts-fonte restantes (n=431, 73% positivo, 21% neutro, 6% negativo). Oito vereadores com percentual (n≥10); os demais sem amostra suficiente. Selo de última conferência atualizado para 26/12/2026 às 08:04.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1205981,
+   "sha256": "5c11495de20a0a6613e94f40ecdb4a7b14d2028e5a63da311e6c9281f28c93ee"
+  },
+  "vereadores.html": {
+   "bytes": 1200879,
+   "sha256": "29301e9a400365f2b20b1e0c4ead133e3afbc55d0909bbf58976408cb3e45496"
+  },
+  "termometro.html": {
+   "bytes": 1195789,
+   "sha256": "b078d7f2645fa3b1847fa099e7b49df8a7b2c3170bbfe0b5b993a771912d256f"
+  },
+  "dinheiro.html": {
+   "bytes": 1217735,
+   "sha256": "a375f028fba03b925c213987f69f54c3c139318071312ea6f9e5be15ee9fd59a"
+  },
+  "diarias.html": {
+   "bytes": 1203491,
+   "sha256": "640492aa8591e75fad4ec1aebca8567682b527a10a836d36808c764a72d1dbb8"
+  },
+  "funcionarios.html": {
+   "bytes": 1234548,
+   "sha256": "1a9db0bfc54bc54d694e0c3d29e08be4d564c51fd8a9e40c7cf06acfebb7c509"
+  },
+  "transparencia.html": {
+   "bytes": 1209730,
+   "sha256": "1d69fe578275dbe44774ff9805b3bb013b3ff4f9f5d2783a020a5037912ba864"
+  },
+  "leis.html": {
+   "bytes": 545055,
+   "sha256": "4bc47d3e1acf7e7a97506d1de9c6080392fd766f511561d40699486524ed2a1d"
+  }
+ }
+}
