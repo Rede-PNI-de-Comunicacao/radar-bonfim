@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-27",
+ "alteracao": "Termômetro das redes diário das 8h, janela 28/09 a 27/12/2026. Nenhum post novo de terceiro citando vereador desde 26/12 e nenhum comentário novo classificado; percentuais e amostras iguais aos de 26/12. Oito vereadores com percentual (n≥10); os demais sem amostra suficiente. Post de posse de Josemário Rocha com total da plataforma de 270 para 271, sem comentário novo localizado. Posts @sertao_360webtv (Babão) e @soareserandi (Idailton Galeguinho) não abriram nesta conferência; leitura anterior mantida no segundo. Selo de última conferência atualizado para 27/12/2026 às 08:05.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1205917,
+   "sha256": "574c9a7483ea28dcb604827a7513be795ae81236e4b3abd49423a1d068202257"
+  },
+  "vereadores.html": {
+   "bytes": 1200815,
+   "sha256": "816bd0d254d99fa92b848a52d01a6d458fa7611c28d1fd23e4d4b736c92e46c1"
+  },
+  "termometro.html": {
+   "bytes": 1195539,
+   "sha256": "82f0e9381a511a37b40c4795a05afb1a6d43af50a19a2fb04b02e6c10f840d6b"
+  },
+  "dinheiro.html": {
+   "bytes": 1217671,
+   "sha256": "6825935a0bec689d33f8833d9c45a7dcebe0996b38c4222b6107ee646c8b524c"
+  },
+  "diarias.html": {
+   "bytes": 1203427,
+   "sha256": "4a404f17844e73427892fdf810b49db97af010ef7fbf65efd99c98e8db1a4d60"
+  },
+  "funcionarios.html": {
+   "bytes": 1234484,
+   "sha256": "60a85dce07e8de98f1255281b60228736045e338813d82663e17d8beed8aa167"
+  },
+  "transparencia.html": {
+   "bytes": 1209666,
+   "sha256": "7dbea420a09c95ab2621e3b19dac4cf216f36d03bd6961c59d4926ac2378c3d5"
+  },
+  "leis.html": {
+   "bytes": 607017,
+   "sha256": "695aa5c9cf4be942c17871309f02865cff300b0f434092bf76b51b81c3a8b76c"
+  }
+ }
+}
