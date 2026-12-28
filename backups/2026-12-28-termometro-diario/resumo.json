@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-28",
+ "alteracao": "Termômetro das redes diário das 8h, janela 29/09 a 28/12/2026. Nenhum post novo de terceiro citando vereador desde 27/12. No post de cobrança sobre o Hospital Estadual Dom Antônio Monteiro (@namidiabahianews, 23/12/2026), +2 comentários novos classificados como neutros para Weslen Aquino (n=433, 72% positivo), Sarah do Niltão (n=17, 59% negativo), Rê do Sindicato (n=16, 63% negativo) e Cleiton Vieira (n=40, 55% positivo). Demais percentuais sem mudança; oito vereadores com percentual (n≥10). Posts @sertao_360webtv (Babão) e @soareserandi (Idailton Galeguinho) não abriram nesta conferência; leitura anterior mantida no segundo. Selo de última conferência atualizado para 28/12/2026 às 08:05.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1206097,
+   "sha256": "ea824894913d6e22b717b6d6c7f3fdc86cc5303d5c8606df6bb82a687e11e9d2"
+  },
+  "vereadores.html": {
+   "bytes": 1200995,
+   "sha256": "fd1db65dbd95cc8f115ca7fde7aaf42554b5b8dd409f04d0a6796e16dd0bc5cb"
+  },
+  "termometro.html": {
+   "bytes": 1195857,
+   "sha256": "3e5ca55cd1c27fd3cbbed533fc547e30ebcdb6f2ca2171ab248f3475b7d56dc2"
+  },
+  "dinheiro.html": {
+   "bytes": 1217851,
+   "sha256": "ad7751ca53dec97e90c954e2d402bfa8adc3b9c8b7cb6d950dc943e6a3d507e8"
+  },
+  "diarias.html": {
+   "bytes": 1203607,
+   "sha256": "5584a58b5cf1d9e35935bb7089f72728da5823b3a1de948853f54404c200cd94"
+  },
+  "funcionarios.html": {
+   "bytes": 1234664,
+   "sha256": "760ac016b0fc123895596f22b1b2c2cc61e67dfd4e1d4678bfd6144876bc8674"
+  },
+  "transparencia.html": {
+   "bytes": 1209846,
+   "sha256": "fe3d8fbb56c61e760b09ada0501a97dda500e5fc02476d03289203d8aeca1060"
+  },
+  "leis.html": {
+   "bytes": 607017,
+   "sha256": "695aa5c9cf4be942c17871309f02865cff300b0f434092bf76b51b81c3a8b76c"
+  }
+ }
+}
