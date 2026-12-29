@@ -1,0 +1,38 @@
+{
+ "data": "2026-12-29",
+ "alteracao": "Termômetro das redes diário das 8h, janela 30/09 a 29/12/2026. Post novo sobre Cleiton Vieira (@portalpindobacu, 28/12/2026, disputa pela Prefeitura em 2028), ainda sem comentários; reel do @nonatonoticia sobre a mesma entrevista não abriu e os comentários não foram lidos. Post de 29/09/2026 sobre Weslen Aquino fora da janela de 90 dias e amostra recalculada sem ele: n=433 para n=406, segue 72% positivo (efeito da janela). Demais posts-fonte sem comentários novos; oito vereadores com percentual (n≥10). Posts @sertao_360webtv (Babão) e @soareserandi (Idailton Galeguinho) não abriram nesta conferência; leitura anterior mantida no segundo. Selo de última conferência atualizado para 29/12/2026 às 08:05.",
+ "paginas": {
+  "index.html": {
+   "bytes": 1206321,
+   "sha256": "38c7a57d701ef563e1040af899e1b59ec3d15fba8efa348740d35a912aad58fa"
+  },
+  "vereadores.html": {
+   "bytes": 1201219,
+   "sha256": "7846792efa2ddf4f0b478389dd94909de98de0f9f56ba84a6b4d6e2356d38767"
+  },
+  "termometro.html": {
+   "bytes": 1196306,
+   "sha256": "1f1bf6ff61c2a455b9bfe5aef01778098bcb991dbaf7942a278a742e418cef53"
+  },
+  "dinheiro.html": {
+   "bytes": 1218075,
+   "sha256": "14e8046831f23e6326fbc4bcc1a5d8637cd4eccca014ad4c530f22e0f582b716"
+  },
+  "diarias.html": {
+   "bytes": 1203831,
+   "sha256": "28d9c091d180eb412e853f211e0389eaeadade329f49040119cda444f11aa355"
+  },
+  "funcionarios.html": {
+   "bytes": 1234888,
+   "sha256": "2b0a10ac2758545540a6aebfb810e5a368b13b8089a4da40a8d20f2dbece436e"
+  },
+  "transparencia.html": {
+   "bytes": 1210070,
+   "sha256": "0d7e233ba2bd56c85ce1c998ab5ea18a1b5f311a230dfbb1228c2cdce43a67d8"
+  },
+  "leis.html": {
+   "bytes": 607017,
+   "sha256": "695aa5c9cf4be942c17871309f02865cff300b0f434092bf76b51b81c3a8b76c"
+  }
+ }
+}
